@@ -1,11 +1,12 @@
 # Release history
 
-**[Current public release, Public Alpha 11.13.1](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.13.1)**. Use the named Workbench ZIP and matching checksum. The [installation guide](../../workbench/docs/installation.md) covers manual installation and the signed companion required by Settings → Updates.
+**[Current public release, Public Alpha 11.14.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.14.0)**. Use the named Workbench ZIP and matching checksum. The [installation guide](../../workbench/docs/installation.md) covers manual installation and the signed companion required by Settings → Updates.
 
 ## Public releases and exact documentation
 
 | Release | Main change | Preserved documents |
 | --- | --- | --- |
+| [11.14.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.14.0) | Movie completion, Atlas/hardware qualification and study-review tools | [Changelog](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.0/CHANGELOG.md) · [Build report](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.0/BUILD_REPORT.md) · [Execution validation](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.0/RELEASE_VALIDATION.json) |
 | [11.13.1](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.13.1) | Gamma and Decoder Gate credits, theory and implementation guides, Opto-PING source review | [Changelog](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.13.1/CHANGELOG.md) · [Build report](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.13.1/BUILD_REPORT.md) · [Attribution erratum](../attribution/README.md#11130-erratum) |
 | [11.13.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.13.0) | Corrected endpoint support, persistent Results provenance, Gamma/API-A review and Windows workflow repairs | [Release changelog](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.13.0/CHANGELOG.md) · [Build report](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.13.0/BUILD_REPORT.md) · [Installation and workflow](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.13.0/INSTALL_WORKFLOW.md) · [Delivery checklist](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.13.0/COMBINED_CHECKLIST.md) |
 | [11.12.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.12.0) | Literary Reading and Memory Pilot v3, CET-R, model evidence review and combined Cerelog/Cyton pilot workflows | [Release changelog](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.12.0/CHANGELOG.md) · [Build report](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.12.0/BUILD_REPORT.md) · [Installation guide](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.12.0/INSTALL_WORKFLOW.md) · [Research integration](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.12.0/RESEARCH_INTEGRATION.md) |
@@ -20,6 +21,11 @@
 | [10.5.2](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_A10.5.2) | Gamma Scalpel 2.0 and optical exploration | [Guides and validation records](../../workbench/docs/releases/alpha-10.5.2/README.md) |
 
 This is a selected reading index. [All GitHub releases](https://github.com/hbanks87/praycg-open/releases), the [cumulative Workbench changelog](../../workbench/CHANGELOG.md) and the [complete snapshot directory](../../workbench/docs/releases/) retain the wider history. Packaged build reports describe the checks performed before their publication; later publication signatures and download verification are separate records.
+
+## Research releases
+
+- [Gamma Scalpel methods v1.2](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-methods-v1.2-20261125) provides the methods manuscript, supplement and reproduction package.
+- [CET-R Research Snapshot v0.1](https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.1-20261128) was promoted to a standard research release on 29 November 2026. Its three downloads and original tag identify the report and evidence archive.
 
 ## Earlier applications and documents
 

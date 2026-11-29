@@ -1,5 +1,25 @@
 # PRAYCG Workbench changelog
 
+## Public Alpha 11.14.0 — workflow reliability and study review
+
+Released 29 November 2026.
+
+- Repairs natural movie completion through PsychoPy's public playback API and records the runner source fingerprint.
+- Identifies historical Atlas instruments, adds Literary v3 Athena compatibility, distinguishes runnable protocols from prospective orders, and explains changed extension files.
+- Presents stream presence, board timing, physical-display timing and pending on-body response tests as separate hardware qualification findings.
+- Adds read-only visit ledgers, standalone Identical Ending import previews, qualification records, versioned exploratory definitions, matched-time Gamma comparisons and simpler theory comparator records.
+- Retains completed Analysis Forge reports alongside unavailable estimates and dependency outcomes. Carries forward the corrected Gamma, Decoder Gate, optical and upstream credits.
+- Publishes the signed update offer, checksums, execution validation and both cleared stimulus companions with this release.
+
+The exact public ZIP is **47,425,580 bytes**, SHA-256 `7cf903cce028925e36b322897f73ecca88f224d74fa6d1ae3fcdfc04552aea00`. The release validation includes a saved Athena workflow, real movie decoding/cue callbacks and the recorded regression groups. AI handoff checks used labeled offline fixtures. The native public workflow recorded a brief GUI heartbeat gap of about 2.45 seconds. On-body Cerelog qualification, human materials testing and independent-person replay need further observations.
+
+[Download and release notes](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.14.0) · [Validation record](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.0/RELEASE_VALIDATION.json)
+
+## CET-R Research Snapshot v0.1 — standard research release
+
+On 29 November 2026, promoted the existing snapshot from prerelease to a standard GitHub research release. Its portable report, source notices, archival evidence and checksums remain identified by the original v0.1 tag. [CET-R release](https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.1-20261128)
+
+
 ## Repository documentation — 28 November 2026
 
 - Simplifies the project README and removes the obsolete Docs reorganization/update folders and standalone ladder index.

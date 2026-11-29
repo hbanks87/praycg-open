@@ -1,12 +1,14 @@
 # PRAYCG — Master Citations and Attribution
 
-**Current public PRAYCG Workbench release: [Public Alpha 11.13.1](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.13.1)**
+**Current public PRAYCG Workbench release: [Public Alpha 11.14.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.14.0)**
 
-**Latest optical-credit correction: Public Alpha 11.4.1, retained in 11.13.1. Earlier source reviews retain their stated version and date.**
+**Latest optical-credit correction: Public Alpha 11.4.1, retained in 11.14.0. Earlier source reviews retain their stated version and date.**
 
-**Document revision:** 2.12 · **Updated:** 21 November 2026
+**Document revision:** 2.13 · **Updated:** 29 November 2026
 
 **PRAYCG development and protocol adaptation:** Hoyt Banks
+
+Public 11.14.0 carries the verified 11.13.1 active attribution registry and all 234 third-party notice files byte for byte. The [release attribution check](docs/attribution/README.md#11140-credit-carry-forward) identifies the inspected ZIP and scope.
 
 PRAYCG brings together original project software, scientific methods, public research paradigms and independently maintained software. This page credits those contributions and gives researchers a single reference for citing the parts of PRAYCG they use.
 

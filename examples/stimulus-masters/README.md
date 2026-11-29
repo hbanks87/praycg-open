@@ -4,10 +4,10 @@ The public installer offers the seven cleared film editions and the original Lan
 
 ## Download the public packs
 
-| Public Workbench 11.13.1 companion | Verify the exact edition |
+| Public Workbench 11.14.0 companion | Verify the exact edition |
 | --- | --- |
-| [Seven original film masters](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.13.1/PRAYCG_OPTIONAL_MASTER_STIMULI_7_20261013.zip) | [Manifest](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.13.1/PRAYCG_OPTIONAL_MASTER_STIMULI_7_20261013.manifest.json) · [SHA-256](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.13.1/PRAYCG_OPTIONAL_MASTER_STIMULI_7_20261013.zip.sha256) |
-| [Original Lantern Bridge installer pack](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.13.1/PRAYCG_ORIGINAL_LANTERN_INSTALLER_20261014.zip) | [Manifest](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.13.1/PRAYCG_ORIGINAL_LANTERN_INSTALLER_20261014.manifest.json) · [SHA-256](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.13.1/PRAYCG_ORIGINAL_LANTERN_INSTALLER_20261014.zip.sha256) |
+| [Seven original film masters](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.0/PRAYCG_OPTIONAL_MASTER_STIMULI_7_20261013.zip) | [Manifest](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.0/PRAYCG_OPTIONAL_MASTER_STIMULI_7_20261013.manifest.json) · [SHA-256](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.0/PRAYCG_OPTIONAL_MASTER_STIMULI_7_20261013.zip.sha256) |
+| [Original Lantern Bridge installer pack](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.0/PRAYCG_ORIGINAL_LANTERN_INSTALLER_20261014.zip) | [Manifest](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.0/PRAYCG_ORIGINAL_LANTERN_INSTALLER_20261014.manifest.json) · [SHA-256](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.0/PRAYCG_ORIGINAL_LANTERN_INSTALLER_20261014.zip.sha256) |
 
 The [optional installer](../../workbench/docs/releases/alpha-11.2.2/STIMULUS_INSTALLATION.md) uses the original pinned 11.2.2 URLs for these same bytes. The standardized masters use padded 1920×1080 video at 24 fps with H.264/yuv420p and 48 kHz AAC stereo. The [release companion procedure](../../docs/release-history/stimulus-companions.md) covers attaching the packs and their verification files.
 

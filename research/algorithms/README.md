@@ -1,6 +1,6 @@
 # Algorithms
 
-Use the named implementation version to reproduce a calculation, and its latest research review to interpret the result. The public Workbench is 11.13.1. The November 28 theory reviews introduce measurement proposals and interpretation corrections that require their own software versions before adoption.
+Use the named implementation version to reproduce a calculation, and its latest research review to interpret the result. The public Workbench is 11.14.0. Its study-review tools retain versioned definitions and comparator records alongside the named numerical workers. The November 28 theory reviews introduce measurement proposals and interpretation corrections that require their own software versions before adoption.
 
 | Calculation | Current research interpretation | Definition and evidence |
 | --- | --- | --- |

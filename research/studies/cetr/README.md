@@ -2,7 +2,7 @@
 
 ## Research snapshot v0.1
 
-The 28 November 2026 research prerelease adds a portable 44-page HTML/PDF/text account, 22 unchanged archival originals, code and supporting evidence, source notices and checksums. Its research results run through 10 November, with the 18 and 21 November interpretation corrections incorporated. The package contains selected derived evidence and records the resources needed for further replay. [Research snapshot and downloads](https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.1-20261128)
+The research snapshot, published on 28 November and promoted to a standard release on 29 November 2026, provides a portable 44-page HTML/PDF/text account, 22 unchanged archival originals, code and supporting evidence, source notices and checksums. Its research results run through 10 November, with the 18 and 21 November interpretation corrections incorporated. The package contains selected derived evidence and records the resources needed for further replay. [Research snapshot and downloads](https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.1-20261128)
 
 The tested models have yet to establish dependable sensory subtraction that transfers across the movie recordings. Contact A2/A3 residuals retain their meaning as activity unexplained by the fitted models. [Current theory account](../../theory/cetr/README.md)
 

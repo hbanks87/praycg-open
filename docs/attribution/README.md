@@ -1,8 +1,12 @@
 # Attribution guide
 
-**[Public Workbench 11.13.1](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.13.1)** · [Software citation](../../CITATION.cff)
+**[Public Workbench 11.14.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.14.0)** · [Software citation](../../CITATION.cff)
 
 Use this guide to find the references for the software, methods and materials actually used in a study. The [master attribution record](../../CITATIONS_AND_ATTRIBUTION.md) contains the project citation and retained source reviews; the [research bibliography](../../research/bibliography/README.md) supplies method and software references.
+
+## 11.14.0 credit carry-forward
+
+The checked 11.14.0 public archive is 47,425,580 bytes with SHA-256 `7cf903cce028925e36b322897f73ecca88f224d74fa6d1ae3fcdfc04552aea00`. Its active attribution registry and all 234 bundled third-party notice files match the verified 11.13.1 archive byte for byte. The Gamma and Decoder Gate corrections, NeuroKit2 and EEGLAB references, and corrected optical citation therefore carry into this release. Credit a result's executed methods and instrument version using its own output records. [Build report](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.0/BUILD_REPORT.md)
 
 ## 11.13.0 erratum
 
@@ -20,8 +24,8 @@ The NeuroKit2 0.2.13 release pin and Makowski et al. citation, Delorme and Makei
 
 | Record | Purpose and scope |
 | --- | --- |
-| [Public Alpha 11.13.0 release](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.13.0) | Current archive and method revisions. [11.13.0 attribution continuity](../../CITATIONS_AND_ATTRIBUTION.md#public-alpha-11130-attribution-continuity) records the retained notices and source credits; [verification](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.13.0/BUILD_REPORT.md) records software checks and limitations. |
-| [Public Alpha 11.12.0 release](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.12.0) and [release attribution ledger](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.12.0/RELEASE_11_12_0_ATTRIBUTION.md) | Current archive, adaptation boundaries and Literary Pilot v3 provenance. The [11.12.0 bibliography](../../research/bibliography/README.md#public-alpha-11120-citation-scope) identifies retained software credits and all four literary source editions. |
+| [Public Alpha 11.13.0 release](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.13.0) | Versioned archive and method revisions. [11.13.0 attribution continuity](../../CITATIONS_AND_ATTRIBUTION.md#public-alpha-11130-attribution-continuity) records the retained notices and source credits; [verification](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.13.0/BUILD_REPORT.md) records software checks and limitations. |
+| [Public Alpha 11.12.0 release](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.12.0) and [release attribution ledger](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.12.0/RELEASE_11_12_0_ATTRIBUTION.md) | Versioned archive, adaptation boundaries and Literary Pilot v3 provenance. The [11.12.0 bibliography](../../research/bibliography/README.md#public-alpha-11120-citation-scope) identifies retained software credits and all four literary source editions. |
 | [Public Alpha 11.10.1 release](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.10.1) | The off-body recorder uses LabRecorder to save the XDF and pyxdf to reopen it. The [expanded attribution guide](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.10.1/ATTRIBUTION_ALPHA_11_4_1.md) carries forward the optical correction and upstream method credits. |
 | [Public Alpha 11.10.0 release](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.10.0) and [Cerelog / Decoder Gate guide](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.10.0/CERELOG_DGA_WORKFLOW.md) | 11.10.0 software citation, compact connector provenance and new behavioral pilot. Cite the actual profile, protocol revision and release. |
 | [Public Alpha 11.9.2 release](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.9.2) | The application ZIP, checksum, updater companion and separately published attribution guide. Cite the version actually used. |
