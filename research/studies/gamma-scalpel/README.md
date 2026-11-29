@@ -2,6 +2,16 @@
 
 Gamma Scalpel evaluates EEG artifact screening against recorded peripheral activity and signal preservation at equal retained duration.
 
+## Current methods paper v1.3
+
+The 29 November 2026 revision retains the EESM19/Cardiff/Flicker benchmark and adds the later development and external-audit findings, including failed warning transfer, response-preservation trade-offs and limits on identifying artifact sources. No new automatic veto or replacement policy is adopted.
+
+The deposit contains a 22-page manuscript, 14-page supplement, editable documents, figures, tables and 24 dated follow-up archives. The standard-library verifier checks 764 archived-file identities and reproduces the reported decisions from saved scores and derived tables. This is distinct from a new full raw-waveform replay or independent-investigator replication.
+
+[Release and complete publication package](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-methods-v1.3-20261129) · [Paper PDF](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-methods-v1.3-20261129/Gamma_Scalpel_Methods_v1_3.pdf) · [Supplement PDF](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-methods-v1.3-20261129/Gamma_Scalpel_Supplementary_Information_v1_3.pdf) · [Changelog](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-methods-v1.3-20261129/CHANGELOG.txt) · [Checksums](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-methods-v1.3-20261129/SHA256SUMS.txt)
+
+Cite Banks, H. (2026), *EEG artifact screening across datasets using peripheral recordings and gamma response preservation*, version 1.3. Original benchmark code is MIT licensed; the manuscript and original figures are CC BY 4.0. Upstream materials retain their own terms and notices. The deposit includes citation metadata and the rights/replay scope. Earlier releases and their stated evidence remain available.
+
 ## Methods paper v1.2
 
 The paper adds a recorded 40 Hz audiovisual-flicker evaluation to the EESM19/Cardiff benchmark, with a three-person MultiModal Vigilance supplement. The primary flicker EEG comparison includes 68 usable participants, including 24 in the 40 Hz arm. Primary EEG and matched EEG/eye analyses retain their separate support.

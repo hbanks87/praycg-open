@@ -25,6 +25,7 @@ This is a selected reading index. [All GitHub releases](https://github.com/hbank
 
 ## Research releases
 
+- [Gamma Scalpel methods v1.3](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-methods-v1.3-20261129) adds later development and audit findings, failed tests, expanded limitations and the archived-table verification program. The paper, supplement, editable files and reproduction package have separate checksums.
 - [Gamma Scalpel methods v1.2](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-methods-v1.2-20261125) provides the methods manuscript, supplement and reproduction package.
 - [CET-R Research Snapshot v0.1](https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.1-20261128) was promoted to a standard research release on 29 November 2026. Its three downloads and original tag identify the report and evidence archive.
 

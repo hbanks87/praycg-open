@@ -19,7 +19,7 @@ Version 11.14.1 reduces GUI pauses during analysis reviews by reusing process ro
 | Original document collections | [Research archive](research/archive/README.md) |
 | References, licenses and project history | [Documentation](docs/README.md) · [Attribution](docs/attribution/README.md) |
 
-Research releases include the [Gamma Scalpel methods paper v1.2](research/studies/gamma-scalpel/README.md) and [CET-R research snapshot v0.1](research/studies/cetr/README.md). Each has its own report, version and reproduction scope.
+Research releases include the [Gamma Scalpel methods paper v1.3](research/studies/gamma-scalpel/README.md) and [CET-R research snapshot v0.1](research/studies/cetr/README.md). Each has its own report, version and reproduction scope.
 
 Hoyt Banks develops PRAYCG. Method, software and material credits are recorded in the [bibliography](research/bibliography/README.md), [master attribution](CITATIONS_AND_ATTRIBUTION.md) and [software citation](CITATION.cff).
 
