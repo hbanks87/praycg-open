@@ -2,11 +2,11 @@
 
 PRAYCG investigates how context, personal significance and analytic tasks affect the experience of a narrative and what persists afterward. The Workbench prepares studies, records supported brain and body signals, and analyzes saved recordings.
 
-**[Download Public Workbench 11.14.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.14.0)** · [Installation](workbench/docs/installation.md) · [Changelog](workbench/CHANGELOG.md)
+**[Download Public Workbench 11.14.1](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.14.1)** · [Installation](workbench/docs/installation.md) · [Changelog](workbench/CHANGELOG.md)
 
-The application and its source are in `PRAYCG_Workbench_Public_Alpha_11_14_0.zip`. The release also provides signed update metadata, checksums, and the optional seven-film and original Lantern Bridge stimulus installers.
+The application and its source are in `PRAYCG_Workbench_Public_Alpha_11_14_1.zip`. The release also provides signed update metadata, checksums, and the optional seven-film and original Lantern Bridge stimulus installers.
 
-Version 11.14.0 repairs movie completion, clarifies hardware qualification and adds study-review ledgers, measure definitions and matched-time comparisons.
+Version 11.14.1 reduces GUI pauses during analysis reviews by reusing process rows, consolidating repeated path checks and saving study workspaces in the background. It includes the movie, hardware and study-review improvements from 11.14.0.
 
 | Find | Open |
 | --- | --- |

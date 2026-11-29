@@ -1,5 +1,18 @@
 # PRAYCG Workbench changelog
 
+## Public Alpha 11.14.1 — GUI responsiveness
+
+Released 29 November 2026.
+
+- Updates existing Running Tools rows as processes start, exit or change status, preserving selection and process controls.
+- Resolves each repeated input path once per analysis snapshot. Fresh verifications continue to detect changed files and reject stale approval.
+- Moves validated, atomic workspace saves to a background worker while the interface processes redraws and timers. Study edits and native dispatch wait for the durable save; errors retain the current workspace, and closing waits for completion.
+- Passed 225 regression tests (one skip) and a complete saved-recording workflow with original inputs and app sources unchanged. The release validation record reports measured timings and coverage.
+- Carries forward 11.14.0 features, all 234 third-party notices and the active attribution registry. Both optional stimulus packs are attached unchanged.
+
+[Release](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.14.1) · [Validation](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.1/RELEASE_VALIDATION.json) · [Build report](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.1/BUILD_REPORT.md)
+
+
 ## Public Alpha 11.14.0 — workflow reliability and study review
 
 Released 29 November 2026.

@@ -1,8 +1,12 @@
 # Attribution guide
 
-**[Public Workbench 11.14.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.14.0)** · [Software citation](../../CITATION.cff)
+**[Public Workbench 11.14.1](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.14.1)** · [Software citation](../../CITATION.cff)
 
 Use this guide to find the references for the software, methods and materials actually used in a study. The [master attribution record](../../CITATIONS_AND_ATTRIBUTION.md) contains the project citation and retained source reviews; the [research bibliography](../../research/bibliography/README.md) supplies method and software references.
+
+## 11.14.1 credit carry-forward
+
+The GUI patch preserves the active attribution registry and all 234 third-party notice files byte for byte from verified 11.14.0. Existing NeuroKit2, EEGLAB, Decoder Gate, Gamma and corrected optical references continue to apply to their named operations. This patch changes interface bookkeeping and saving rather than numerical methods. [Build report](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.1/BUILD_REPORT.md)
 
 ## 11.14.0 credit carry-forward
 
