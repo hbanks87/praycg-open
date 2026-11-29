@@ -1,20 +1,24 @@
 # PRAYCG
 
-PRAYCG is a local-first neuroscience Workbench and a public research library. Use the Workbench to prepare studies, record supported signals and analyze saved recordings.
+PRAYCG investigates how context, personal significance and analytic tasks affect the experience of a narrative and what persists afterward. The Workbench prepares studies, records supported brain and body signals, and analyzes saved recordings.
 
-**[Download Public Workbench 11.13.1](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.13.1)** · [Install or update](workbench/docs/installation.md) · [Changelog](workbench/CHANGELOG.md)
+**[Download Public Workbench 11.13.1](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.13.1)** · [Installation](workbench/docs/installation.md) · [Changelog](workbench/CHANGELOG.md)
 
-Download **PRAYCG_Workbench_Public_Alpha_11_13_1.zip** from the release assets. The application source is inside that ZIP. GitHub’s source archives contain the research and documentation tree.
+The application and its source are in `PRAYCG_Workbench_Public_Alpha_11_13_1.zip`. The release also provides signed update metadata, checksums, and the optional seven-film and original Lantern Bridge stimulus installers.
 
-| I want to… | Start here |
+| Find | Open |
 | --- | --- |
-| Run a first example, acquire signals or inspect a result | [Workbench guide](workbench/README.md) |
-| Trace a theory from its origin to a testable prediction | [Theory development](research/theory/extensions/README.md) · [Original master theory](research/theory/foundations/README.md) |
-| Find what a measure actually calculates | [Algorithms and implementation versions](research/algorithms/README.md) |
-| Reproduce a result or run an active pilot | [Opto-PING rungs](research/optoping/README.md) · [CET-R](research/studies/cetr/README.md) · [Decoder Gate](research/protocols/decoder-gate-pilot/README.md) · [Context and Persistence](research/protocols/context-and-persistence/README.md) |
-| Find firmware or stimulus downloads | [Hardware](hardware/README.md) · [Stimulus packs and editions](examples/stimulus-masters/README.md) |
-| Cite a method or find an original document | [Attribution and the 11.13.0 erratum](docs/attribution/README.md) · [Bibliography](research/bibliography/README.md) · [Source library](docs/README.md) |
+| A theory, its development and current evidence | [Theory](research/theory/README.md) |
+| Definitions and equations | [Concepts](research/concepts/README.md) · [Measures](research/measures/README.md) |
+| Calculations, software versions and measurement limits | [Algorithms](research/algorithms/README.md) |
+| Papers, results and runnable research | [Studies](research/studies/README.md) · [Reproducibility](research/reproducibility/README.md) |
+| Synthetic reciprocal-loop work and human translation | [Opto-PING](research/optoping/README.md) |
+| Recording, hardware and study materials | [Workbench guide](workbench/README.md) · [Hardware](hardware/README.md) · [Stimuli](examples/stimulus-masters/README.md) |
+| Original document collections | [Research archive](research/archive/README.md) |
+| References, licenses and project history | [Documentation](docs/README.md) · [Attribution](docs/attribution/README.md) |
 
-Hoyt Banks develops PRAYCG and adapts its protocols. The [master attribution record](CITATIONS_AND_ATTRIBUTION.md) identifies upstream software, methods and materials. For software use, download the [machine-readable citation](CITATION.cff).
+Recent research deposits include the [Gamma Scalpel methods paper v1.2](research/studies/gamma-scalpel/README.md) and [CET-R research snapshot v0.1](research/studies/cetr/README.md). Each has its own report, version and reproduction scope.
 
-[Research boundaries](research/ethics-and-claim-boundaries/README.md) · [Research disclaimer](DISCLAIMER.md) · [License](LICENSE.md) · [Third-party notices](THIRD_PARTY_NOTICES/README.md) · [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md)
+Hoyt Banks develops PRAYCG. Method, software and material credits are recorded in the [bibliography](research/bibliography/README.md), [master attribution](CITATIONS_AND_ATTRIBUTION.md) and [software citation](CITATION.cff).
+
+[Research boundaries](research/ethics-and-claim-boundaries/README.md) · [License](LICENSE.md) · [Third-party notices](THIRD_PARTY_NOTICES/README.md) · [Contributing](CONTRIBUTING.md)

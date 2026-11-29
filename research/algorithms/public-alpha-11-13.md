@@ -1,5 +1,8 @@
 # Public Alpha 11.13 endpoint and support map
 
+For the November 28 research interpretation of each endpoint, use the [algorithm review](README.md). The source and support rules below describe shipped Public Workbench 11.13. The [11.13.1 attribution correction](../../docs/attribution/README.md) records the credit fixes.
+
+
 Public Alpha 11.13.0 revised three reporting definitions and added six. A study can yield a low score, a failed condition, or too little usable data to estimate a score. The table describes how to tell those outcomes apart for these nine entries. The saved execution record identifies which version actually produced a historical result.
 
 | Calculation | Required inputs or support | How to read missing or partial support |

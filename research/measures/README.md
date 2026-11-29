@@ -1,10 +1,13 @@
 # Measures and method notes
 
+The [28 November theory reviews](../theory/README.md) and [algorithm guide](../algorithms/README.md) explain the current interpretation of these definitions, including MRED/K, Micro timing, NIP, EET, TTI and NAST.
+
+
 This index connects named quantities to their original definitions, equations, analysis guides, and version history. A computed quantity still needs construct validation; read its quality requirements and interpretation limits with the method.
 
 [Research entrance](../README.md) · [Theory](../theory/README.md) · [Protocols](../protocols/README.md) · [Studies](../studies/README.md)
 
-For the research questions and equations, use [concept definitions](../concepts/README.md). For the code and inputs behind a result, use the [11.13 worker map](../algorithms/public-alpha-11-13.md) or the [11.2.1 source inspection](../algorithms/README.md) to match the release that produced it.
+For the research questions and equations, use [concept definitions](../concepts/README.md). For the code and inputs behind a result, use the [11.13 worker map](../algorithms/public-alpha-11-13.md) or the [11.2.1 source inspection](../algorithms/public-alpha-11-2-1.md) to match the release that produced it.
 
 ## Begin with status and boundaries
 
@@ -30,8 +33,8 @@ The [MasterSuite v1.5.5 collection](originals/master-suite-v1-5-5/) preserves ev
 
 | Collection | Preserved documents |
 | --- | --- |
-| Formula/module reports | [Integrated v1.2 PDF](originals/analysis-module-explanations/PRAYCG_Formula_Module_Report_v1_2_Integrated.pdf) · [archived v1.1 PDF](originals/analysis-module-explanations/Archive/PRAYCG_Formula_Module_Report_v1_1_FULL_DGA_PhaseControl_Update.pdf) · [public v1.0 package](../collections/public-docs/Formula_Module_Report_v1_0/) |
-| Analysis guides | [Guide historically labeled Current](originals/analysis-module-explanations/PRAYCG_Master_Comprehensive_Analysis_Module_Guide_Current.pdf) · [archived guide collection](originals/analysis-module-explanations/Archive/) · [public manuscript and guide package](../collections/public-docs/WorkingPaper_ModuleGuide_ForumLaunch_v0_4/) |
+| Formula/module reports | [Integrated v1.2 PDF](originals/analysis-module-explanations/PRAYCG_Formula_Module_Report_v1_2_Integrated.pdf) · [archived v1.1 PDF](originals/analysis-module-explanations/Archive/PRAYCG_Formula_Module_Report_v1_1_FULL_DGA_PhaseControl_Update.pdf) · [public v1.0 package](../archive/collections/public-docs/Formula_Module_Report_v1_0) |
+| Analysis guides | [Guide historically labeled Current](originals/analysis-module-explanations/PRAYCG_Master_Comprehensive_Analysis_Module_Guide_Current.pdf) · [archived guide collection](originals/analysis-module-explanations/Archive/) · [public manuscript and guide package](../archive/collections/public-docs/WorkingPaper_ModuleGuide_ForumLaunch_v0_4) |
 | Synthetic-test companions | [Locked null-aware report v0.1](originals/analysis-module-explanations/OptoPING_Rung0O_LockedNullAware_Report_v0_1.pdf) · [everyday explanation v1.1](originals/analysis-module-explanations/OptoPING_16_Point_Everyday_Explanation_v1_1_NullAware_LO.pdf) · [complete Opto-PING bundle](../studies/optoping-rung0/README.md) |
 
-The originals are unchanged, including their historical relative references. Use the [original-file locator](https://github.com/hbanks87/praycg-open/blob/ecb6986651b3930d98fea9db1106069a7dbbd30b/docs/reorganization/original-file-index.md) for relocated dependencies and the [software archive](../../archive/README.md) for preserved component code. These navigation pages do not recompute results or validate scientific claims.
+The originals are unchanged, including their historical relative references. Use the [research archive](../archive/README.md) for relocated dependencies and the [software archive](../../archive/README.md) for preserved component code. These navigation pages do not recompute results or validate scientific claims.

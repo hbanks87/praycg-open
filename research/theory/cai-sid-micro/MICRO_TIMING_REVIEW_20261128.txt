@@ -1,0 +1,89 @@
+MICRO TIMING VALIDATION: PEAK DELAY VERSUS BURST SHAPE
+28 November 2026, Chicago
+
+OUTCOME
+The unchanged v0.3 score did not pass the frozen peak-order benchmark in primary raw 250 Hz synthetic EEG. It passed 45 of 98 raw 250 Hz cells; the ideal-envelope layer passed 82 of 98. This validates or limits a specific interpretation: relative peak timing. The saved score’s original definition remains envelope covariance asymmetry, not a delay estimator or a causal neural handoff.
+
+TARGET AND DESIGN FROZEN FIRST
+The primary timing target was Delta_peak = theta latent amplitude-envelope peak time minus gamma peak time. Positive means gamma first; negative means theta first; equal peak centers remain simultaneous even if a tail, wing, centroid or width changes. No score was converted to milliseconds. Onset order, taper timing, whole-envelope asymmetry and neural causality are different targets.
+
+The internal freeze was recorded at 2026-11-29T03:22:36.325208+00:00, before generation or scoring of the new controls. Prior Gaussian shape failures were explicitly known. The score, ten lags 0.1–1.0 s, extractor, normalization and quality rules remained unchanged. This is a prospective frozen follow-up informed by prior results, not an external preregistration or blind discovery. Freeze SHA256: 838d21a7a6b34197e1b1b50765c69e7c4f93e6008cd3f7021da8c377d58abcb7
+
+WHAT WAS HELD FIXED AND VARIED
+Two new pulse families—compact cosine and biweight—crossed seven true delays (−.8,−.4,−.2,0,+.2,+.4,+.8s) with seven symmetric/skewed shape combinations. Within a seed, background, event schedule, amplitudes, phases and carrier frequencies were shared. Left/right width sums were fixed, preserving continuous amplitude area, squared-envelope area and peak height. All planted peaks lay on the sampled grids; the maximum numerical peak-delay error was below 1e-10 s. Finite raw-carrier energy was not required to be identical.
+
+The ideal 20 ms layer used known bounded F/S envelopes with perfect quality to isolate the score’s definition. The raw layer passed 16-channel synthetic EEG through the exact saved extractor at 250 Hz; a 125 Hz check anti-aliased the same waveforms and used its own calibration. These rates are not independent replications. Raw noise, frequency variability, normalization, quality and unequal spectral windows act together; this layer comparison alone does not identify which one causes a difference.
+
+Only 39 balanced simultaneous calibration seeds per family set the lower/upper score limits, separately by layer/rate, with 1e-10 numerical padding. Limits were locked before submitting any test case. The new test used 64 independent seeds per family; each was reused across all 49 delay/shape cells. There were 6,272 factorial waveforms, 18,816 rate/layer-specific test scores, and 20,106 total scores including calibration and supplements. These are not 20,106 independent samples.
+
+Below the fixed simultaneous band was a reverse call, above it forward, and inside it unresolved. Unresolved is not proof of equal biological timing. Per-cell Wilson intervals in the saved tables describe Monte Carlo uncertainty conditional on that calibration band. They are not simultaneous bounds, human false-call rates or uncertainty about the simulator itself.
+
+FROZEN ACCEPTANCE RULES AND COMPLETE RESULTS
+A layer passed only if every family/shape cell had≥95% estimable records, simultaneous-peak false direction calls≤5%, and, for every nonzero tested delay, correct direction≥80% and opposite calls≤5%. These are finite engineering criteria, not a population-specificity certificate. The primary raw 250 Hz result was not replaced by another layer. Full cells, including failures and support metadata, are retained.
+
+The following tables separate shape-only false calls from detection of genuine delays. Passing the shape-only check is insufficient if real delays are left unresolved. Likewise, detecting real delays is insufficient if shapes alone generate directional calls.
+
+Layer-level gates
+Layer | Status | Passing cells /98 | Shape-only cells failing /14 | True-delay cells failing /84 | Unestimable records
+Ideal envelopes | FAIL | 82/98 | 12/14 | 4/84 | 0
+Raw EEG 125 Hz | FAIL | 45/98 | 8/14 | 45/84 | 0
+Raw EEG 250 Hz | FAIL | 45/98 | 8/14 | 45/84 | 0
+
+Zero true delay: shape-only directional calls
+Family / shape | Ideal: false direction /64 | Raw250: false direction /64 | Raw125: false direction /64
+cosine / Balanced | 0/64 | 1/64 | 1/64
+cosine / Theta longer tail | 64/64 | 1/64 | 1/64
+cosine / Theta longer leading wing | 64/64 | 43/64 | 43/64
+cosine / Gamma longer tail | 64/64 | 12/64 | 11/64
+cosine / Gamma longer leading wing | 64/64 | 0/64 | 0/64
+cosine / Opposed tails: theta later mass | 64/64 | 10/64 | 12/64
+cosine / Opposed tails: gamma later mass | 64/64 | 62/64 | 61/64
+biweight / Balanced | 0/64 | 1/64 | 1/64
+biweight / Theta longer tail | 64/64 | 18/64 | 16/64
+biweight / Theta longer leading wing | 64/64 | 28/64 | 29/64
+biweight / Gamma longer tail | 64/64 | 2/64 | 2/64
+biweight / Gamma longer leading wing | 64/64 | 2/64 | 2/64
+biweight / Opposed tails: theta later mass | 64/64 | 45/64 | 45/64
+biweight / Opposed tails: gamma later mass | 64/64 | 56/64 | 56/64
+
+Real-delay detection: balanced versus worst shape
+Family / planted peak delay | Balanced raw250: correct /64 | Balanced ideal: correct /64 | Worst shape raw250: correct /64 | Worst shape raw250: opposite /64
+cosine / -0.8s | 64/64 | 64/64 | 51/64 | 0/64
+cosine / -0.4s | 64/64 | 64/64 | 31/64 | 0/64
+cosine / -0.2s | 47/64 | 64/64 | 0/64 | 0/64
+cosine / +0.2s | 2/64 | 64/64 | 0/64 | 9/64
+cosine / +0.4s | 36/64 | 64/64 | 0/64 | 0/64
+cosine / +0.8s | 31/64 | 64/64 | 4/64 | 0/64
+biweight / -0.8s | 62/64 | 64/64 | 34/64 | 0/64
+biweight / -0.4s | 62/64 | 64/64 | 13/64 | 0/64
+biweight / -0.2s | 31/64 | 64/64 | 0/64 | 3/64
+biweight / +0.2s | 18/64 | 64/64 | 0/64 | 2/64
+biweight / +0.4s | 60/64 | 64/64 | 5/64 | 0/64
+biweight / +0.8s | 59/64 | 64/64 | 23/64 | 0/64
+
+WHAT THE TWO LAYERS REVEAL
+The ideal layer had 12 failing simultaneous-peak cells and 4 failing real-delay cells. Because it contains no raw spectral filtering, artifacts or normalization, its shape-driven responses identify a limitation of using envelope asymmetry as a peak-order marker. They do not demonstrate a covariance arithmetic error. In each new family, an actual +200 ms gamma-first peak delay was called reverse in all 64 ideal cases when gamma had a longer tail and theta a longer leading wing. Perfect peak truth therefore does not make this score a unique peak-order indicator.
+
+The primary raw 250 Hz layer had 8 failing simultaneous-peak cells and 45 failing true-delay cells. Interpret its specificity together with sensitivity and support: an extractor that suppresses both shape effects and real-delay effects has not solved peak timing. The full paired tables recorded 0 raw 250 Hz and 256 ideal cases in which a shape change reversed a previously correct balanced-delay call. These counts reuse paired seeds and are not independent error samples.
+
+Supplementary checks used fresh seeds for lower carrier amplitude, ocular/HF/global artifacts, actual timestamp-preserving sample gaps, background and independent schedules. Their original calibration bands were retained. Gaps were filtered/decimated separately by contiguous raw segment; directional interpolation never crossed rejected rows or continuity breaks. All supplementary results are descriptive and cannot replace a failed primary test.
+
+COMPARISON WITH THE PRESERVED WORK
+All 324 predeclared saved scalar comparisons reproduced, maximum absolute error 0: saved fresh/original Gaussian fixtures at both rates and the earlier equal-peak shape controls. No historical result was overwritten. The earlier standard fixed-width +500 ms test separated 16/16 forward, simultaneous and reverse cases at each rate; the earlier tail/wing challenge still produced directional calls with simultaneous peaks. The new experiment extends that evidence to genuinely new pulse families, many delays and independently crossed shape effects, with separately frozen calibration.
+
+The exact replay and the new control outcomes should be distinguished. The saved Gaussian challenges used their original widths, fixed 38/6 Hz carriers, amplitudes/event schedules and original calibration. The new compact families used different widths, randomized carrier frequencies/amplitudes and new independent calibration. A particular new raw theta-tail case can remain unresolved even when the saved Gaussian theta-tail case was called forward. That is a changed generator/reference comparison, not a failed same-signal reproduction. All shapes/delays and both sensitivity and specificity remain visible; no new threshold was chosen to recover the old calls.
+
+The saved six-run Target−Control density contrast remains +0.044118, positive in 5/6; original H favored Target in 3/6 and no run passed both timing-surrogate families. The v0.3 order contrast remained −0.000523 with 2/6 positive on native support. These human data have no planted peak-order labels. Synthetic limits do not create human direction labels or transfer the old p-values to v0.3.
+
+Liu’s saved density gain remains −0.001711 and conditional order gain +0.000619, neither with an established increment; the 71-person crossmodal density gain remains −0.001551. Neither public result was refitted here. The new validation does not establish a peak-specific timing predictor of later memory, engagement or meaning. CAI/SID’s +8–30 s term is separate, and Contact/Field of Dreams moments were outside the six-run batch; their prior XDF evidence is unchanged.
+
+THEORY IMPLICATIONS AND NEXT STEP
+Keep density, envelope shape/order and a temporally specific handoff as separate claims. A coactivity difference can be reproducible while peak order is unidentified. A positive envelope-order score can reflect a longer tail without a later peak. Detecting a planted delay, even perfectly, cannot establish neural causal transfer because a common external schedule generates these signals.
+
+Before a relationship-memory test can give timing a distinct role, choose a measure whose estimand matches the intended onset, peak or taper claim and validate it on held-out shape/delay families. Any new peak estimator would be a separately frozen candidate, not a relabeling or rescue adjustment to these results. First establish that the peak target can be recovered through the measurement chain, then evaluate retrieval beyond design, power and density in matched sensory material. The existing public outcomes are development evidence after any tuning and would need independent confirmation.
+
+The current validation neither changes the saved formulas nor promotes a timing measure into the Workbench. Its role is to make the temporal claim testable and expose the conditions in which the existing score can or cannot support it.
+
+VERIFICATION AND PRESERVATION
+Independent scalar interpolation and weighted covariance checked 18 selected new controls, including both rates, ideal states, gaps and artifacts. Maximum score discrepancy was 1.99e-16. Every cell’s acceptance decision and Wilson interval, all calibration limits/calls, peak truth, seed separation and frozen source identities were independently checked. All 153 protected source files remained unchanged. New data and outputs are confined to this review; no human EEG was opened and no Workbench or prior analysis file was modified.
+

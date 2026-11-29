@@ -1,15 +1,24 @@
 # Opto-PING research and synthetic reproducibility
 
-Opto-PING asks whether a measured electrical signal and a candidate hidden state could form a detectable reciprocal loop. The preserved Rung 0 programs test that question in simulated data. They do not establish that the proposed cellular mechanism exists or that scalp EEG measures it.
+## Human translation and public biological comparison
+
+The [Topo-OSM topic](../theory/topo-osm/README.md) records the existing Arrival, Contact and other human KHT work, including the November 28 separated-period public EEG audit. The shared-feature and reader-column issues limit interpretation of the current reciprocal estimates. The proposed repair needs its own version and validation.
+
+A separate November 28 reanalysis reproduced Jamann et al.'s two published AIS-length/current-threshold associations from 13 and 11 cell rows, with R² 0.3631 and 0.7610. The adjusted animal-held-out prediction remains unestimated because the paired tables lack linked animal IDs and electrical covariates, and morphology followed recording. This supplies a structural-excitability comparison. The proposed optical carrier and reciprocal memory mechanism remain unresolved. [Jamann et al. (2021)](https://doi.org/10.1038/s41467-020-20232-x)
+
+The early-package redistribution review still covers the recovered 12 original ZIPs and their metadata below. Complete-archive distribution rights remain unspecified. The public 0J–0O programs retain their original packages and criteria.
+
+
+Opto-PING asks whether a measured electrical signal and a candidate hidden state could form a detectable reciprocal loop. The preserved Rung 0 programs test that question in simulated data; human translation uses separately defined EEG proxies. They do not establish that the proposed cellular mechanism exists or that scalp EEG measures it.
 
 This page brings the existing research back into the main reading path. The public record identifies the recovered 0A–0I packages and provides executable programs for 0J–0O. The original files, including unsuccessful gates, remain unchanged.
 
-[Research entrance](../README.md) · [All ladders and research stages](../ladders/README.md) · [Reproducibility programs](../reproducibility/README.md) · [Preserved Rung 0 collection](../studies/optoping-rung0/README.md)
+[Research entrance](../README.md) · [Opto-PING research](README.md) · [Reproducibility programs](../reproducibility/README.md) · [Preserved Rung 0 collection](../studies/optoping-rung0/README.md)
 
 ## Start here
 
 - Read the [16-point everyday explanation v1.1](../studies/optoping-rung0/OptoPING_16_Point_Everyday_Explanation_v1_1_NullAware_LO.pdf). Pages 4-7 trace the rungs and the sensitivity/specificity distinction; pages 11-14 describe reproduction targets and evidence boundaries.
-- For the mathematical definition, read [Formula and Module Report v1.0, section 38](../collections/public-docs/Formula_Module_Report_v1_0/PRAYCG_Formula_Module_Report_v1_0.md#38-opto-ping--rung-0-synthetic-model).
+- For the mathematical definition, read [Formula and Module Report v1.0, section 38](../archive/collections/public-docs/Formula_Module_Report_v1_0/PRAYCG_Formula_Module_Report_v1_0.md#38-opto-ping--rung-0-synthetic-model).
 - For the positive-loop reproduction target, open the [Rung 0K handoff instructions](../studies/optoping-rung0/Rung0K_ExternalReproducibilityHandoff/00_README_START_HERE/README_RUNG0K_EXTERNAL_REPRODUCIBILITY_HANDOFF.md).
 - For the later null-aware target, open the [Rung 0O locked reproduction](../studies/optoping-rung0/Rung0O_LockedNullAwareReproduction/README_RUNG0O.md).
 
@@ -61,7 +70,7 @@ The [preserved complete J-O program ZIP](../../archive/software/components/03_In
 
 All 126 ZIP file payloads match their canonical Git blobs byte-for-byte. For unchanged reproduction and supplied-checksum verification, use the preserved ZIP or a checkout that preserves those blob bytes. Automatic line-ending conversion can change working-copy hashes without changing the canonical research record.
 
-The [original-file locator](https://github.com/hbanks87/praycg-open/blob/ecb6986651b3930d98fea9db1106069a7dbbd30b/docs/reorganization/original-file-index.md) maps the old `software/03_Individual Files/06_OptoPING_Rung0_Reproducibility/` paths to the expanded collection and the sanitized archive. Separate PDF occurrences under [analysis-module explanations](../measures/originals/analysis-module-explanations/) remain preserved as separate source occurrences.
+The [Opto-PING collection](../studies/optoping-rung0/README.md) provides the expanded programs and their companion formats.
 
 The [0K clean-room result](../studies/optoping-rung0/Rung0K_ExternalReproducibilityHandoff/04_CLEANROOM_REPLAY_RESULTS/CLEANROOM_REPLAY_RESULT.md) documents an internal fresh-directory replay. The later everyday handout also reports user-run multi-machine repetition. Those descriptions are retained with their own scope; neither supplies an independently authored third-party reproduction report in the reviewed collection. Use the [reproducibility program guide](../reproducibility/README.md) to distinguish a supplied handoff from a completed independent replication.
 
@@ -69,4 +78,4 @@ The [0K clean-room result](../studies/optoping-rung0/Rung0K_ExternalReproducibil
 
 The [HumanTranslation KHT v0.2 note](../measures/originals/master-suite-v1-3-kht/HUMAN_TRANSLATION_KHT_v0_2.md) calls human-feature modeling a rough Rung 1 bridge. [CandidateLocal KHT](../measures/originals/master-suite-v1-5-5/CANDIDATE_LOCAL_KHT_v1_4.md), the [Topo-OSM reformulation](../measures/originals/master-suite-v1-5-5/TOPO_OSM_NETWORK_STATE_REFORMULATION_v1_4_7.md) and [KHT-to-KHT-topo migration](../measures/originals/master-suite-v1-5-5/KHT_TO_KHT_TOPO_MIGRATION_v1_4_7.md) retain human-scale proxy interpretations. They do not turn synthetic K into cellular K_OSM.
 
-Direct cellular, optical or structural mechanism evidence is a separate future requirement. See the [cross-scale ladder and prospective stages](../ladders/README.md). The 0O result concerns the locked synthetic design.
+Direct cellular, optical or structural mechanism evidence is a separate future requirement. See the [Topo-OSM topic](../theory/topo-osm/README.md) and [research roadmap](../roadmap.md). The 0O result concerns the locked synthetic design.

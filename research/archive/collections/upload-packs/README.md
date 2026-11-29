@@ -2,7 +2,7 @@
 
 These ZIP files are unchanged distribution artifacts. The archive filenames and contents retain their original versions.
 
-[Collections](../README.md) · [Workbench](../../../workbench/README.md)
+[Collections](../README.md) · [Workbench](../../../../workbench/README.md)
 
 | Package | Download |
 | --- | --- |
@@ -12,4 +12,4 @@ These ZIP files are unchanged distribution artifacts. The archive filenames and 
 | Unified MasterSuite | [v1.5.5 MRED peak/resolution and interpreter ZIP](PRAYCG_Unified_MasterSuite_v1_5_5_MREDPeakRes_Interpreter.zip) |
 | Working paper and module guide | [Public-launch update v0.4 ZIP](PRAYCG_WorkingPaper_ModuleGuide_ForumLaunch_Update_v0_4.zip) |
 
-For readable research entry points, use [public documents](../public-docs/README.md) and [measures](../../measures/README.md). Retaining these packages does not establish compatibility with a different software release.
+For readable research entry points, use [public documents](../public-docs/README.md) and [measures](../../../measures/README.md). Retaining these packages does not establish compatibility with a different software release.

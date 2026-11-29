@@ -26,5 +26,3 @@ The preserved documents describe three named protocol families. Protocol version
 - [Templates and quality checks](resources/README.md) provide the preserved supporting materials.
 
 Differences between conditions require consideration of order, familiarity, gaze, respiration, timing, sensory drive, and artifacts. Read the [ethics and claim boundaries](../ethics-and-claim-boundaries/README.md) before planning participant work. This navigation does not amend protocols or prescribe a new analysis plan.
-
-Original files retain their bytes and historical links. For a former path, consult the [original-file locator](https://github.com/hbanks87/praycg-open/blob/ecb6986651b3930d98fea9db1106069a7dbbd30b/docs/reorganization/original-file-index.md).

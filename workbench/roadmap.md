@@ -4,7 +4,7 @@ These proposals identify useful next tests for the software. For shipped changes
 
 ## Release acceptance
 
-Exercise the complete path from selecting materials or a recording to reopening the saved result. Keep physical-device evidence, provider/model evaluation and independent scientific reproduction separate when reporting which checks passed. The [11.2.2 workflow record](../docs/updates/2026-10-14-public-workflow-release.md) documents an earlier application of these checks.
+Exercise the complete path from selecting materials or a recording to reopening the saved result. Keep physical-device evidence, provider/model evaluation and independent scientific reproduction separate when reporting which checks passed. The [11.2.2 workflow record](../docs/README.md) documents an earlier application of these checks.
 
 ## Priorities
 

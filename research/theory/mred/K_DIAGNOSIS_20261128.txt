@@ -1,0 +1,243 @@
+K failure diagnosis
+28 November 2026 | retrospective existing-data follow-up
+
+Answer
+
+There is a substantial finite-support estimation problem, and there is a
+separate measurement/identifiability problem. Regularization improves some
+estimation errors but does not make the original short event estimates
+reliable. Pooling repetitions can support a different, shared-slope score
+prediction analysis. Neither repair makes K an identified measurement of a
+recognition-to-encoding loop.
+
+This undermines use of the current K operator as evidence for that mechanism.
+It does not falsify the broader hypothesis that recognition and updating can
+dissociate. That psychological hypothesis remains unvalidated by these data.
+The previous independent-label limitations and Grob report-association results
+remain constraints; numerical repair does not supply missing construct labels.
+
+1. Audit of the actual operator
+
+The audited BBBD v0.2 source uses two least-squares equations:
+  E_next = intercept + own_E*E + eta*Y + nuisance_E*artifact
+  Y_next = intercept + own_Y*Y + zeta*E + nuisance_Y*artifact
+  signed_K = sign(eta*zeta)*sqrt(abs(eta*zeta))
+  unsigned_K = sqrt(abs(eta*zeta))
+
+E is pre-reference-standardized posterior-temporal gamma. Y is TSP, which
+contains E with weight +1 and subtracts visual, jaw, task and artifact terms.
+Theta, memory performance and independently measured updating are absent.
+K is a lagged relation between two overlapping gamma-derived measurements;
+it is not, by construction, recognition-to-theta or recognition-to-updating
+coupling. Merely renaming Y, or substituting theta, cannot validate that claim.
+A gamma-to-theta replacement would be a new operator requiring its own tests.
+
+The current suite's _local_kht_at_anchor uses the same cross-coefficient
+positions and product transformation, but has legacy column fallbacks and
+row-shift/interval rules. These source identities are not silently equated.
+The exact reproduction below is of the physically adjacent BBBD v0.2 path.
+No indexing/sign-extraction discrepancy was found in that audited path.
+
+Signed K still collapses two distinct coefficient signs: (+,+) and (-,-)
+both yield a positive product. A one-way relation has true product zero,
+even when the nonzero direction is strong. Unsigned K additionally discards
+product sign. Nonzero magnitude is expected from finite noisy coefficients.
+
+2. Original data: the short-window instability is directly observable
+
+All 135 feature-qualified BBBD recordings from 28 people were used, without
+requiring a complete quiz-outcome join. This broader measurement-only set
+differs from the previous 130-recording/27-person quiz-prediction analysis.
+No quiz outcome was used to select or tune anything here.
+
+All 2609 saved K windows were reproduced from their
+original saved epochs, matching eta, zeta and signed K to maximum absolute
+error 5.86e-14. No raw EEG/XDF was reread.
+2,595 windows have nine original adjacent 2 s pairs; 14 have eight. Each
+equation fits four parameters, leaving only five or four residual degrees
+of freedom. Overlapping windows are not independent observations.
+
+Deleting just ONE valid transition and refitting changed the product sign
+in 77.4% of windows; the median
+person's fraction was 78.4%.
+The fixed ridge grid changed product sign relative to OLS in
+25.8% of windows.
+Only 0.57% had both
+cross coefficients separated from zero by naive marginal 95% t intervals.
+Those intervals are diagnostics, not calibrated dynamic-model significance
+tests or evidence that all other true interactions are absent.
+
+Shared predictors add variance: median TSP-predictor VIF is
+2.05, with 95th percentile
+8.01. The median standardized condition
+number is 2.87, not numerical
+singularity. Thus catastrophic matrix inversion is not the primary general
+explanation. Finite-support variability exists even in the cleaner planted
+processes before adding actual EEG measurement problems.
+Deletion and ridge comparisons are sensitivity checks, not new inferential
+tests using 2,609 independent events.
+
+3. Can regularization repair nine-pair estimation?
+
+The fixed follow-up uses 2,000 replicates per setting, with all planted
+settings retained. Ridge uses centered/scaled predictors and objective
+mean SSE + lambda*sum(squared slopes), unpenalized intercept. No lambda was
+selected on human outcomes or promoted because it passed a recovery target.
+
+Correct planted PRODUCT sign at nine transitions:
+  eta, zeta         OLS     ridge .1  ridge 1   oracle*   pool 12 episodes**
+  +0.25, +0.25        52.0%     53.3%     57.0%     66.8%        96.3%
+  +0.25, -0.25        70.0%     70.2%     67.8%     67.5%        99.8%
+  +0.50, +0.50        68.0%     70.8%     75.8%     94.0%       100.0%
+  -0.25, -0.25        48.9%     50.8%     55.8%     69.8%        95.7%
+
+* Oracle fixes the TRUE own-persistence and artifact slopes and zero
+  intercept, estimating only the cross slope. It is unavailable in real EEG.
+** Pooled OLS assumes identical slopes across 12 independent short episodes,
+   with a separate intercept per episode. This changes the estimand.
+
+No tested practical nine-pair method reaches the frozen 90% sign-recovery
+reference across these nonzero settings. Ridge lowers RMSE and null magnitude
+but can shrink real interactions and alter signs. Its smaller null K is not
+evidence that the estimator has become a valid event detector.
+The oracle shows a nuisance-fitting cost, especially for strong interactions;
+the moderate-coupling oracle still recovers only about two thirds of product
+signs. The nine-pair information limit is not solved by a modest code change.
+The 90% reference is an engineering choice, not a universal biological law.
+
+Longer, continuous 90-pair OLS supports yield approximately 99-100% sign
+recovery for these nonzero simple processes. On the original 2 s grid this
+is roughly three minutes, changing the event question. No longer event window
+has been adopted here, and a faster display refresh does not create new
+independent source support. These simulations test sign recovery, not adequate
+sensitivity/specificity for detecting the presence of an interaction.
+
+Pooling improves precision but does not eliminate all bias. With separate
+intercepts fitted from each short episode, finite-short-panel bias persists
+as more episodes are pooled. For the true one-way setting eta=0,zeta=.5,
+the 12-episode estimator has mean eta=-0.0687 and mean
+zeta=0.5108; median unsigned K=0.1987
+despite true reciprocal product zero. Thus passing planted nonzero-sign
+recovery is insufficient to qualify a reciprocal interaction detector.
+
+The old 7,500 simulation draws and original freeze are untouched. These are
+new Monte Carlo draws under a separately frozen diagnostic plan; small
+differences from the earlier 500-replicate estimates are not revised old data.
+
+4. Why unlimited data cannot cure the interpretation by itself
+
+An exact population calculation uses five independent AR primitives and
+their known stationary covariance. The primitives have NO cross interactions.
+E=x0+.5*x1 and Y=E-.35*x1-.5*x2-.35*x3-.25*x4, with A=x4, are illustrative
+mixed measurements. The population one-lag score projection has:
+  eta=-0.038382, zeta=-0.337409, signed K=0.113801.
+There is apparent two-way score prediction and positive K with NO primitive
+interaction. This is an algebraic example, so it has no sampling uncertainty.
+It is not asserted to be the fitted generative model of anyone's EEG.
+
+The ORIGINAL simpler shared-input null has E=x0 and population eta effectively
+zero, but zeta=-.444356. Its nonzero short-window reciprocal K is therefore
+finite-sample leakage from a one-way score-prediction structure. It would
+be inaccurate to say that this original null has a nonzero population loop.
+The separate mixed-measurement example demonstrates the deeper identifiability
+issue that can persist even when estimation is perfect.
+
+K is invariant to reciprocal changes in the units of E and Y, but not to
+general mixing of primitive measurements. Score feedback, neural feedback
+and recognition/encoding feedback are three different claims. A calibrated
+null can constrain particular alternatives, not identify psychological
+content or exclude every shared latent source.
+
+5. What the existing Grob repetitions can support
+
+41 people meet the fixed matched-repeat and story-support rules: 4,769
+complete trials. Each supplies only three original post-trigger 2 s pairs
+within its own 8 s epoch. No across-epoch boundary pair was fabricated.
+We fit person-pooled, shared slopes, removing role/mode/target-block mean
+profiles learned ONLY from training stories. One entire story is held out
+per fold. Own-score lag + artifact is the restricted predictor; the full
+model adds the other score's lag. This tests whether a cross term helps
+predict a held-out EEG score, not whether it predicts recognition/updating.
+
+Primary ridge lambda=.1, equal-person mean gains:
+  E_gamma: -0.105% MSE reduction; 95% person interval [-0.994%, +0.707%]
+  Y_TSP: +2.065% MSE reduction; 95% person interval [+0.705%, +3.825%]
+
+The E outcome tests added TSP -> gamma prediction; Y tests gamma -> TSP.
+There is a small gamma-to-TSP predictive gain and no clear reverse gain.
+OLS and ridge 1 sensitivities are retained in GROB_POOLED_RESULTS.json;
+they show the same distinction in interval scope. No winner was selected.
+All three models also retain mean-profile-only prediction as a comparator.
+
+Two story folds lacked the required training support and are accounted for
+explicitly; 14,262 original pairs contribute held-out predictions. Intervals
+are 2,000 whole-person resamples, conditional on the recorded stories and
+fixed extraction. Primitive calibration is the prior frozen offline pooled
+PRE reference, including held-out-story PRE blocks. Only the regression mean
+profiles, scaling and coefficients are learned inside each fold. This is
+conditional held-out-score prediction, not prospective end-to-end raw EEG
+cross-validation or validation in unseen people.
+
+This establishes feasible pooled estimation of one statistical prediction
+direction. It does not establish reciprocal coupling. Since E is itself an
+ingredient of TSP, a predictive gain can reflect shared mixture dynamics,
+different persistence or ordinary stimulus effects. The new pooled statistic
+has not been tested against every common-input model. The earlier secondary
+Grob common-input test concerned acute score versus later theta and must not
+be relabeled as a null test of this new pooled K analysis.
+
+6. Disposition for MRED theory and implementation
+
+Retain the broader recognition/subsequent-response dissociation as an explicit
+investigational hypothesis. The existing positive personal accounts and
+historical Contact/Field results keep their original recordings, clocks,
+formulas, comparisons and qualifications. This follow-up did not retest those
+episodes or demonstrate disagreement with their historical analyses.
+
+Do not reinstate current short-window K as an affirmative event-level
+recognition/encoding, reciprocal-feedback or topology term. Its instability,
+coordinate dependence and absence of an encoding measurement are substantive
+limits. If MRED requires that particular operator to demonstrate its proposed
+feedback mechanism, that mechanistic version is presently unsupported.
+
+For existing-data work, retain eta and zeta separately, their uncertainty,
+lag, actual within-source pairs, extraction identity and prediction errors.
+A pooled shared-slope analysis can be retained under its own named profile,
+with held-out prediction and common-input controls; it cannot be broadcast
+back onto each meaningful event as that event's recovered K.
+Any optional descriptive legacy K remains explicitly qualified and outside
+new primary interpretation or a weighted recognition/encoding score.
+
+Regularization addresses variance; repeated-trial pooling addresses a
+different shared parameter; neither adds the missing psychological labels
+or separates latent causes. Merely orthogonalizing TSP or increasing refresh
+rate would not constitute theoretical validation. No new pilot is proposed,
+no historical source was changed, and no production implementation was edited.
+
+7. Reproducibility and sources
+
+DIAGNOSTIC_PLAN.txt / FREEZE_RECEIPT.json: plan and code/input hashes before
+new results; retrospective status and prior access disclosed.
+INPUT_MANIFEST.json: 732 pinned input files, verified unchanged at completion.
+SIMULATION_SUMMARY.csv / SIMULATION_COEFFICIENTS.npz: all 90 estimator/settings.
+POOLING_SIMULATION_SUMMARY.csv / POOLING_SIMULATION_COEFFICIENTS.npz.
+POPULATION_MIXING.json: literal mixing matrices and exact population results.
+BBBD_LOCAL_DIAGNOSTICS.csv / BBBD_PERSON_DIAGNOSTICS.csv / BBBD_LOCAL_RESULTS.json.
+GROB_POOLED_PREDICTION_PEOPLE.csv / GROB_POOLED_COEFFICIENTS.csv /
+GROB_POOLED_ACCOUNTING.csv / GROB_POOLED_RESULTS.json.
+QA.json / FINAL_VERIFICATION.json: numerical/operator and integrity checks.
+K_DIAGNOSIS.png: sign recovery and primary held-out prediction figure.
+OUTPUT_MANIFEST.json: completed output fingerprints.
+
+The independent fixed-effects prediction check matches a manually constructed
+dummy-variable OLS fit. Every simulation summary is rechecked against saved
+coefficient draws. All 385 preceding event-study outputs remain unchanged.
+Verification PASS concerns implementation/integrity, not theoretical success.
+Do not rerun scripts over this archived diagnostic without preserving outputs.
+
+Relevant primary methods sources (interpretational context):
+Haufe and Ewald, simulation benchmark and source-mixing limitations:
+https://bbci.de/supplementary/EEGconnectivity/BBCB_paper.pdf
+Official VAR model/stationarity and diagnostic documentation:
+https://www.statsmodels.org/stable/vector_ar.html
+Neither source validates K or the MRED psychological mapping.

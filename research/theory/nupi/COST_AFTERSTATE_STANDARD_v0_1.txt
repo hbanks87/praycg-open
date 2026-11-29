@@ -1,0 +1,156 @@
+NUPI: WORKING DEFINITION OF PHYSIOLOGICAL COST AND ITS LATER TRACE
+Version 0.1 | 28 November 2026
+Applies to existing Contact R035 / Field of Dreams R050 records
+Conceptual scope: NUPI v0.2 revision 2
+
+1. THE DEFINITION
+
+For these records, update-related physiological cost means a specified physiological demand response associated with processing a personally meaningful narrative update, relative to a declared comparator. The measurement must have a stated demand interpretation. Physiological cost can be represented by a justified proxy without being expressed in joules; the proxy must not become expenditure merely because its value changed.
+
+The working candidate is an event-specific neural processing-response profile: signed regional/semantic EEG responses during the mapped update, their duration, their contrast with matched Control and Override, and their quality/context. Meaning-region gamma is a named candidate demand component under the existing theory. It is not assumed to be a validated energetic measure. Theta/alpha, task/visual gamma and adjusted MeaningGamma/TSP remain separately identified components or context; none acquires a demand interpretation from its name alone.
+
+A later state counts as cost-linked only to the extent that it preserves, attenuates or transforms that same qualified demand response, or follows a separately specified cross-domain relationship. An episode-state resemblance is useful evidence, but cannot retrospectively establish that the earlier state measured cost.
+
+No distress, dysregulation, conscious effort, personal unresolved problem, closure report or return to baseline is required by the core definition. No absolute thermodynamic balance or net energetic dividend is measured by the current scores. [S0]
+
+2. WHAT WOULD COUNT AS A SUPPORTED PHYSIOLOGICAL COST PROXY
+
+C1. An independently identified meaningful update and scope
+Use the participant's episode descriptions or the actual historical event definition, not an EEG peak selected because it is large. Retain recording, media edition, operational clock and source membership. Whole-Target results support a condition-level profile; they do not automatically establish cost in a five-second catch or an older semantically named anchor. Personal meaning does not specify cost magnitude.
+
+C2. A during-update response whose interpretation is stated in advance of echo evaluation
+Name the physiological domain, primitive/score, units, sign or pattern, aggregation and duration. State why the proposed response indexes processing demand rather than sensory drive, motion, task extraction or ordinary state change. A demand interpretation can be a scientific hypothesis, but remains a candidate until its measurement bridge is justified. If a decrease is predicted to index demand, that mapping needs its own basis; signs cannot be reversed to rescue a result.
+
+For present archival work, retain the existing local regional feature panel and the existing separately reported semantic scores. Do not manufacture an additional ALI, sum overlapping MeaningGamma/TSP/NAS/NIP as independent costs, or designate the Euclidean length of the episode vector as energy spent.
+
+C3. A comparator that answers the attribution question
+Keep three descriptions visible: the update versus the fixed reference, Target versus matched Control at the same encoded interval, and Target versus matched Override. Reference change describes the response; Control addresses some condition/content alternatives; same-media Override addresses processing stance with task/repetition/order still relevant. These are complementary comparisons, not three exchangeable baselines.
+
+A higher Target value than Control/Override can be relative preservation despite a reduction from baseline. That may be a candidate demand signature, but is not a net increase from rest. Unknown-meaning windows cannot be called meaningless controls. A condition difference alone does not isolate narrative cost from all attention, sensory or task effects.
+
+C4. Suitable measurement, temporal support and precision
+The evidence must support the chosen domain at the claimed interval. State artifact handling, available rows, reference behavior, template consistency/reliability, inherited filtering and sensitivity. Computational availability is narrower than measurement reliability. A useful-change/precision criterion must be justified independently of which label or sign is desired; no new numerical threshold is invented from these three episodes.
+
+The existing early/middle/late baseline and screen diagnostics remain material. A strong-looking score with unstable scaling, unresolved artifact contribution or insufficient support cannot gain a stronger cost interpretation by averaging it with other proxies. Missing evidence stays unknown.
+
+C5. Cost is established separately from its proposed echo
+Primary cost inputs must refer to the during-update response. Do not use later theta inside the cost predictor and then treat resemblance to that same later data as independent evidence of a cost echo. Contact's historical NIP has explicit future-theta support that can cross Target offset. Preserve its historical output, but exclude it from the primary source-separated cost template. Local regional features avoid that explicit composite dependency; Contact's inherited whole-record filtering retains a separate support qualification. [S2,S3]
+
+Decision vocabulary
+OBSERVED RESPONSE: a documented physiological contrast at its stated scope.
+CANDIDATE UPDATE-RELATED COST PROXY: response, meaningful-event context and some demand/comparator rationale exist, but the demand bridge or relevant eligibility/precision/rival checks remain unresolved.
+SUPPORTED UPDATE-RELATED PHYSIOLOGICAL COST PROXY: C1-C5 have adequate support for the named endpoint, comparator and scope; report proxy units and limits. No physical-energy conversion is implied.
+QUANTIFIED THERMODYNAMIC COST: additionally requires an identified physical measurement and justified relation to energy expenditure/dissipation. Not assigned here.
+
+The present Contact/Field evidence reaches the first two descriptions. It does not yet establish the third or fourth for the recalled episodes. This is a transparent interpretation limit, not a requirement to collect a new pilot before describing the existing physiology.
+
+3. THE CONCRETE COST CANDIDATE IN THE SAVED EPISODES
+
+The existing regional analysis stores q = W(episode mean - template-reference mean), with fixed within-record scales/family weights. The following meaning-region entries are copied from q; the two contrasts are arithmetic differences of those saved entries. They are weighted within-panel calibration units, not energetic cost, and are not harmonized across recordings. Contact uses gamma_pt_30_45; Field uses gamma_meaning_raw, with different producer ROI/band/units. [S2]
+
+Episode                    q_Target   q_Target-q_Control   q_Target-q_Override
+Contact approach              -0.420               -0.037                +0.052
+Contact late exchange         -0.315               +0.245                +0.234
+Field catch/look              -0.705               +1.683                +1.130
+
+This is a useful existing-data qualification:
+- All three selected meaning-region responses are below the fixed template reference. A nonzero vector norm cannot be called increased recruitment or expenditure on that basis.
+- Late Contact and Field have higher meaning-region values than both matched comparators. They are candidates for relative update-related recruitment/preservation, subject to the demand interpretation, nuisance and precision limits above.
+- Contact approach does not exceed Control on this primitive coordinate. Its positive historical adjusted-score/EET findings concern different measurements, not proof that this raw regional cost criterion passed.
+
+The full primary Field vector has negative displacement on all five regional coordinates. Positive later projection onto that direction can preserve decreases. It cannot automatically mean continued high activation or continuing energetic work. Historical adjusted semantic scores may express a different component; keep both versions rather than choosing a preferred sign.
+
+These descriptions are retrospective development diagnostics. Neither a positive number nor the two favorable comparator signs is, by itself, a validated cost threshold. No cost ranking between films or total cost integral is calculated. Episode duration and feature support are reported separately; 32, 12 and 5 saved Target centers are not independent trials or equal-duration demand observations.
+
+4. HOW TO LINK THE COST CANDIDATE TO A LATER STATE
+
+L1. Fix the object being linked
+Identify the candidate/supported cost component or pattern from C1-C5. Retain it as the predictor. A broad episode-state vector may support state carryover, but calling that carryover a cost echo additionally requires that the demand-bearing component contributes according to the declared prediction.
+
+L2. Fix the type of link before interpreting its sign
+Persistence or reinstatement: a specified component remains or reappears after the update, beyond its pre-exposure and comparator behavior.
+Attenuation/settling of demand: a previously identified demand response declines according to a stated trajectory, with an adequate reference and comparison to ordinary cessation/history.
+Transformation: the demand response predicts a different later feature or domain, with the mapping, direction and timing stated independently of the favorable result.
+
+These are distinct hypotheses, not three automatic successes. A negative emergence estimate can weaken a newly emerging aligned-component claim without refuting every possible NUPI afterstate. Conversely, it cannot be renamed successful cost release without a justified cost endpoint and a declared attenuation prediction.
+
+L3. Use the existing episode-state readouts at their actual scope
+The saved regional analysis uses q_j = W(episode_j - template baseline), u_j = q_j / norm(q_j), for Target and Control. Its existing development readouts are:
+
+  E_T = u_T dot W(post-Target rest - separate pre-exposure rest)
+  S   = (u_T-u_C) dot W(post-Target rest - post-Control rest)
+
+E_T asks about new absolute Target-direction alignment; S asks about a relative condition change. They cancel the evaluation-reference translation for fixed templates/scales, but do not eliminate template/calibration uncertainty, artifact or fixed order. They are not cost magnitudes, fractions of energy remaining, or interchangeable with beta/cosine.
+
+For the specific newly emerging Target-associated carryover claim, require reliable favorable evidence on both E_T and S under the existing EET recommendation, with adequate template support and justified useful margins. This joint rule belongs to that carryover hypothesis; it is not a universal positivity requirement for every NUPI resolution trajectory. No new margins are set here. [S3]
+
+L4. Inspect the component connection
+Check whether the component proposed to carry demand participates in E_T/S as predicted. The existing full panel also contains task/visual/theta/alpha changes. A positive full-panel result may be driven by those components while the candidate demand coordinate moves differently.
+
+Do not silently identify u_T-u_C with a normalized raw Target-minus-Control demand vector: the episode norms differ, so those directions are generally different. Any proposed cost-contrast-specific projection would be a separately defined endpoint, not a relabeling of the existing S.
+
+L5. Keep sources and time order separate
+Use recovered operational event mappings and explicit source-support policies; keep physical latency qualifications. Relate rest timing to the update itself as well as the end of the clip. Multiple templates sharing the same rest state cannot uniquely identify which episode generated that state. No new peak/lag/window is chosen from the favorable result.
+
+L6. Distinguish an observed link from unique causal attribution
+Prior-state resemblance, ordinary settling, task/viewing cessation, repetition, sensory/artifact effects and reporting context must be considered at the claimed scope. S can rule out an evaluation-origin-only explanation arithmetically; it does not defeat all nonlinear state-history accounts. Cost and later alignment sharing a condition label is not a measured dose-response relationship. Two films/three selected episodes with different units and shared references cannot establish such a relationship by correlating their scores.
+
+Reported narrative persistence can corroborate the experiential scope without proving the physiological link. A cross-domain EEG-to-cardiac interpretation needs its own specified relation and timing; separate EEG and B2 HRV differences do not automatically demonstrate cost transfer or recovery.
+
+5. WHAT THE EXISTING LINK NUMBERS SAY
+
+The first two columns below retain the saved whole-panel readouts. The last two allocate those same readouts to the selected meaning-region coordinate by subtracting its exported directional contributions. These are arithmetic diagnostics, not a new cost score or an independent feature effect. [S2,S4]
+
+Episode                    Full E_T   Full S   Meaning-coordinate E_T   Meaning-coordinate S
+Contact approach             -0.003   -0.026                    -0.133                 +0.044
+Contact late exchange        +0.012   +0.105                    -0.091                 +0.070
+Field catch/look             -0.609   +0.470                    -0.206                 +0.821
+
+The candidate meaning-region coordinate contributes positively to relative S, but negatively to absolute E_T, in all three episodes. Field's positive contribution exceeds full S because other coordinates oppose it; it is not a percentage or independent causal share. Contact approach's normalization/comparator pattern also illustrates why a positive S contribution cannot establish a passed raw recruitment criterion.
+
+Consequences:
+Contact late exchange -- a favorable relative during-update gamma comparison, reported line echo, and positive relative afterstate change form a coherent exploratory candidate. The small whole-panel E_T does not demonstrate new emergence of that gamma component; its E_T contribution is negative. Cost qualification and a source-separated cost-specific link remain open.
+Field catch/look -- favorable relative gamma comparisons and positive relative S (including the gamma coordinate) support an exploratory relative-link candidate. Negative absolute emergence and different drivers of the full state preclude a simple claim that the measured demand response persisted as a newly produced absolute component.
+Contact approach -- primitive gamma does not exceed Control, and the primary whole-panel emergence/condition-change estimates are negative. Historical adjusted-score resemblance remains a separate positive observation; it does not complete this proposed cost-to-echo chain.
+
+No episode currently satisfies the full supported-cost-plus-qualified-link claim under this working standard. That finding does not negate meaningful experience, the original physiological contrasts or the broader NUPI question.
+
+6. TIMING MAKES THESE THREE LINKS DIFFERENT
+
+Using the saved operational readout clock, the start of the guarded [2,32) s post-Target interval occurs this long after the last selected episode feature center:
+
+Contact approach          187.68 s
+Contact late exchange       3.79 s
+Field catch/look           57.75 s
+
+These are metadata differences, not physical response latencies or subjective onsets. Contact's visual transfer, host timing and incomplete physical audiovisual calibration remain explicit. Feature centers are not episode endings, and local aggregation extends around them. [S5]
+
+The practical implication is important: washout has intervening narrative processing after the approach and catch, whereas the late exchange is adjacent to clip offset. One generic immediate-echo window cannot stand for all three. The same Contact washout is evaluated against both Contact templates, so their alignments do not isolate each template's causal contribution. Final B2 is more cumulative still.
+
+7. PRESENT APPLICATION AND OUTPUT RULE
+
+Contact late exchange and Field catch are the better existing candidates for a relative update-demand / relative-afterstate relationship. The approach is weaker under this specific primitive endpoint and still retains its historical evidence in other versions. This is an assessment of measurements and comparisons, not a ranking of meaning or energetic cost.
+
+For each episode retain:
+1. Independent meaning/update identity and mapped source support.
+2. Signed during-update response, reference and matched Control/Override contrasts.
+3. Demand interpretation and whether it is candidate or supported, with its reason.
+4. Later response/readout, source separation and actual elapsed-time scope.
+5. Component-level concordance or mismatch for the proposed demand footprint.
+6. The declared link type, relevant rival account and evidence verdict.
+
+Keep observed response, candidate cost proxy, supported cost proxy, episode-state echo, cost-linked echo, cross-domain afterstate association and qualified recovery distinct. Missing justification is not zero cost. A meaningful narrative need not be stressful, and a later trace need not be beneficial. The recovery standard applies only when recovery is claimed.
+
+This standard fixes an operational interpretation and identifies what existing values can and cannot establish. It adds only arithmetic on saved scalar outputs and timing metadata. No new pilots, participant questions, XDF pass, waveform/parsed cache, EEG feature extraction, model fit, energetic estimate or NUPI score was performed. Earlier source data and the v0.2 revision 2 specification remain unchanged.
+
+SOURCE MAP
+
+All paths relative to C:\Users\hoytb\Desktop\5.6solPRAYCGSOURCE. OPERATIONAL_RULES.json records the definition and acceptance distinctions. EXISTING_RECORD_APPLICATION.json preserves computed scalar diagnostics, original values, timing conventions and decisions. SOURCE_MANIFEST.json records exact input versions; STANDARD_CHECKS.json verifies the arithmetic without re-estimating physiology.
+
+[S0] NUPI_Review_2026_11_14/conceptual_spec_v0_2_revision2_2026_11_28/NUPI_v0_2_SCOPE_CORRECTED_SPECIFICATION.txt; USER_SCOPE_CLARIFICATION.txt; NUPI_Review_2026_11_14/PROJECT_CONTEXT_UPDATE.txt
+[S1] TSP_Gamma_Review_2026_11_14/PROJECT_CONTEXT_UPDATE.txt; handoff_lineage/HANDOFF_TRACE.txt
+[S2] EET_Review_2026_11_14/baseline_projection_2026_11_28/vectors_and_scales.csv; coordinate_contributions.csv; PROTOCOL.json; primary_comparison.csv
+[S3] EET_Review_2026_11_14/measurement_drivers_2026_11_28/EET_Measurement_Recommendation_v0_2.txt
+[S4] EET_Review_2026_11_14/measurement_drivers_2026_11_28/recommended_endpoint_current_results.csv; REPORT.txt
+[S5] EET_Review_2026_11_14/scene_mapping_resolution/REPORT.txt; SCENE_TO_EEG_WINDOWS.csv; EET_Review_2026_11_14/baseline_projection_2026_11_28/phase_boundaries.csv
+[S6] NUPI_Review_2026_11_14/cost_echo_reassessment_2026_11_28/COST_ECHO_REASSESSMENT.txt; SAVED_RESULT_EXTRACTS.json; NUPI_Review_2026_11_14/self_report_audit_2026_11_28/SELF_REPORT_NOTE_AUDIT.txt

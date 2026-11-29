@@ -1,0 +1,47 @@
+# FP2 full-trajectory Q recovery with rebounds
+
+The full-trajectory estimator recovered **53.4%** of all planted in-range durations within ±4 seconds on the complete recordings. The prior two-tile rule recovered **50.3%** on the same draws. The best full-trajectory cell reached **81.9%**, and all 20 cells fell short of 90%. Under the full archive masks the first loss was unresolved or unavailable on every attempt under the primary support rule. [Recovery figure](Q_TRAJECTORY_RECOVERY.png)
+
+## Definition and estimator
+
+Q remains the elapsed time from verified audiovisual offset to the first sustained loss of a validated late-task EEG pattern. A loss lasts at least four seconds at or below the quiet-reference cutoff. A later rebound does not reset the first crossing. Template fitting, reference estimation and held-back formation all use pre-offset EEG. The precision target remains at least 90% of all attempts within ±4 seconds of planted truth, calculated separately for each tested shape and duration. [Frozen plan](PLAN.md)
+
+The model fits a score at every two-second midpoint by minimizing the squared residuals on usable tiles plus a penalty on squared second differences. It permits multiple crossings. Linear interpolation between fitted midpoints locates the first below-cutoff interval that lasts at least four seconds. A qualified point requires observed earlier positive expression and complete support from offset through confirmation. For a separate descriptive check, the model-only calculation permits interpolation across failed support and extrapolation before the first observed tile. The archived baseline, pre-offset formation and current post-offset filter support rules remain in force for both versions. The prior two-tile estimator was scored on the same waveforms.
+
+I used four planted waveform families: sharp loss, gradual loss, a 1.6–2.6 second dip that should be ignored, and a 4.25–7.5 second first loss followed by a rebound and a later terminal loss. True crossing times vary by up to 0.75 seconds around the five nominal values of 8, 16, 30, 60 and 90 seconds. The error score uses the exact crossing time. Independent runs used 64 simulation draws per tuning cell and 160 per evaluation cell. That separates penalty selection from reported recovery. One penalty is frozen for both filters and every mask. The underlying waveforms are shared across estimators and masks so those comparisons hold the simulation draw fixed. [Tuning results](TUNING.csv) · [Provenance](PROVENANCE.json)
+
+## Recovery on complete EEG
+
+Calibration selected a smoothing penalty of 0.25. The table pools the five nominal durations within family on the tile-local spectral path. All 800 attempts in each row count in the denominator for each method. The per-duration range shows the smallest and largest full-trajectory recovery rates across the five cells.
+
+| Planted course | Two-tile within ±4 s | Full trajectory within ±4 s | Full-trajectory range |
+| --- | ---: | ---: | ---: |
+| Sharp loss | 61.5% | 68.8% | 61.9–75.0% |
+| Gradual loss | 22.1% | 20.8% | 3.1–51.3% |
+| Brief dip before first loss | 43.5% | 50.9% | 46.3–56.9% |
+| Sustained loss followed by rebound | 74.1% | 73.4% | 64.4–81.9% |
+
+The full trajectory helped on sharp losses and short dips, but did little for rebounds and did worse on gradual loss. In the 90-second gradual cell it was a median 43.2 seconds early among localized calls. In rebound trials it put 38/800 calls within four seconds of the later terminal loss rather than the earlier sustained loss, compared with 14/800 for the two-tile rule. The centered FIR changed overall full-trajectory recovery by one success in 3,200 complete draws. Beyond the 110-second horizon, the model still called a loss early in 36/160 of the sharp Q ≈ 130-second trials and 131/160 of the gradual trials. It gave no qualified duration on the 160 no-pattern draws. [Recovery by duration and method](RECOVERY.csv)
+
+## The archive can conceal the event of interest
+
+The replay uses the same 28 condition masks across 14 film recordings from one person. These grids begin at +4 seconds on the software clock. The centered-filter sensitivity additionally vetoes tiles whose one-second extra support overlaps a rejected or unavailable interval. These masks test the consequences of the observed missingness. They do not supply independently verified physical offsets. [Archive masks](../fp2_q_offset_duration/ARCHIVE_MASKS.json)
+
+| Tile-local replay | Observation-supported within ±4 s | Model-only within ±4 s |
+| --- | ---: | ---: |
+| Four-second blind start, otherwise clean | 0/3,200 | 1,583/3,200 (49.5%) |
+| Archived washout gaps, complete pre-offset support | 0/89,600 | 10,500/89,600 (11.7%) |
+| Full archive masks | 0/89,600 | 2,788/89,600 (3.1%) |
+| R016 full masks only | 0/6,400 | 2,788/6,400 (43.6%) |
+
+Archive denominators are draw-by-mask combinations, with many of the same draws used on each mask. They do not represent independent people or replications. Only the two R016 masks allowed enough pre-offset observations to fit the full model. The archived pilot had already found that the real R016 held-back late patterns failed formation. In the simulated R016 mask replay, even the best model-only cell reached 79.4%. [Per-mask outcomes](RECOVERY_BY_MASK.csv) · [R016 empirical formation check](../fp2_film_screen/REPORT.md)
+
+I constructed two paired waveform challenges. One differs only over 0–4 seconds and has Q = 0 versus 30 seconds. The other differs only over the archived R016 Control gap at 24–28 seconds and has Q = 24 versus 60 seconds. The 24-second case rebounds before a common later loss. The analytic injection and a separate 125 Hz first-run check establish the distinct truths. For each challenge, 16 paired draws produced identical retained tile-local feature matrices. The retained centered-filter features agreed to numerical roundoff. Independent verification also found exactly equal raw samples over every retained filter footprint. The two ±4-second accuracy intervals are disjoint for each pair. With the same observations, any estimator can be right for at most one member of a pair, giving a 50% recovery ceiling on this balanced challenge. This is a statement about the constructed pairs and gives no estimate of how often hidden rebounds occur in real data. [Ambiguity checks](AMBIGUITY.csv)
+
+## FP2 decision
+
+The definition remains usable as a target. The smoothing estimator fails the clean-data recovery criterion. The currently scored archive grids leave the first sustained loss unresolved even in cases where the fitted curve has a plausible crossing. FP2 remains open. Further estimator work should be judged on complete, separately held-out rebound and gradual-loss simulations before relying on interpolated archive trajectories.
+
+## Reproduce the test
+
+Run `python -B simulate_trajectory.py` and `python -B plot_recovery.py` in this folder. Checks cover a short dip, first sustained loss before a rebound, off-grid planted crossings, exact observation-equivalent histories, and exclusion of unavailable scores from the fit. The weighted smoother agrees with a separately computed least-squares solution. [All recovery cells](RECOVERY.csv) · [Recovery by mask](RECOVERY_BY_MASK.csv)

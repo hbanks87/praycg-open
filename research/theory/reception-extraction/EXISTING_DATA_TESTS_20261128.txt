@@ -1,0 +1,40 @@
+Three existing-data TTI tests | 28 November 2026
+
+All three tests are complete. Official TTI profiles, normalization references,
+weights and historical evidence were preserved. No pilot, new raw EEG pass or
+Workbench change was performed. Open REPORT.html for the readable combined view.
+
+1. Shared ingredients: exact contribution accounting is reproducible, but the
+   expected score pattern is not five independent regional demonstrations.
+   Contact retains opposed regional condition means; much of its task-score
+   contrast comes from shared subtraction. Field's positive reception proxy
+   depends on corrections despite a negative regional-power term. Her's selected
+   MeaningGamma inherits a global-gamma alias. Source limits remain explicit.
+2. Predictive value: the complete TTI beats the training-average baseline on
+   four films but loses in primary MAE to MG, TSP and MR individually for both
+   original Meaning and Absorption. Four films and one previously studied person
+   do not establish population validity. The below-minimum Eternal exclusion
+   was not fitted. This is a new predictor/cohort/support comparison, not a
+   replacement for earlier six-film results.
+3. Temporal opposition: only Contact/Field qualify for the strict regional test.
+   Their four branches have positive associations before and after the fixed
+   artifact/visual controls. The predicted within-condition opposition did not
+   appear. Other runs remain unqualified for that inference, not null findings.
+
+The arithmetic is reproducible; evidence for an independently measured causal
+reception-extraction tradeoff is not established by these tests. A shared-input
+score relation and a whole-condition difference remain distinct from temporal
+competition. Fixed order/repetition and UNKNOWN EEG quality remain unresolved.
+
+Scripts/plans and exact result tables are included. Reproduction requires the
+already-bound original workspace sources, identified by paths and hashes; the
+bundle does not duplicate all historical source archives. Run TEST1's
+recipe_reconstruction.py first, then Test3 execute_test3.py with its recorded
+source/qualification arguments. Test2 run_test2.py has separate --prepare and
+--fit steps; preserve its existing frozen plans/outputs. Independent QA scripts
+in qa/ do not import the analysis estimators/helpers. The earlier single-
+observation sign-stability check is included as context, not counted as one of
+the three new tests. Do not rerun scripts over an archived delivery to change
+its recorded hashes.
+
+The Contact/Field scene-test retraction in TSP_Gamma_Review_2026_11_14/PROJECT_CONTEXT_UPDATE.txt remains governing. No event-local or meaningful-moment claim is changed here. Meaningful recognition does not require detected new theta/encoding.

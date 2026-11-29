@@ -1,0 +1,37 @@
+NIP: A Concise Theoretical Argument
+Draft v0.1 | Consolidating charter v1.1 | 28 November 2026
+Conceptual argument and weakening criteria; no new findings or measurement revision
+
+The Narrative Immersion Proxy (NIP) proposes that meaningful narrative reception involves semantic attention and a connected response through which a story matters or becomes related to prior context. Its original vision includes familiar meaning, quiet recognition and reflective deepening. Resonance and integration are candidate aspects of this response; strong emotion, novelty, new learning and washout persistence are not compulsory.
+
+1. What distinguishes the second response?
+
+Semantic attention concerns receiving and processing narrative content. Resonance concerns story-specific felt relevance. Integration concerns actively relating, reaffirming or reorganizing that content within prior story context, expectations, memories or values. Accurate reception alone does not identify either response aspect.
+
+The distinction requires evidence with additional content: what specifically matters to the person, or which relation they describe making or reaffirming beyond routine plot comprehension. A relation supplied by the analyst is insufficient. Evidence for resonance does not establish integration, and the theory adds no requirement that both occur together.
+
+These are proposed distinguishable roles, not demonstrated separate neural systems. State which response aspect is being claimed before interpreting physiology. A global Meaning endorsement cannot serve simultaneously as the outcome and the complete evidence for R. If the account cannot distinguish reception from response, retain that ambiguity rather than infer two processes from two index names.
+
+2. What does multiplication predict beyond addition?
+
+The fixed proposal is NIP(t) = A(t) x R(t) x P(t), where A and R are candidate indicators and P is the declared penalty. Holding P constant, an increase in A contributes more when R is larger, and vice versa. This predicts complementarity beyond the constant separate contributions of a linear additive account. At the level of the numerical formula, either clipped component being zero makes the product zero; that does not establish psychological absence.
+
+The branch summary averages these pointwise products over valid centers. It can therefore reflect temporal pairing beyond the separate component averages. R already combines current/shared terms with the fixed future interval; positive R does not establish delayed integration. No simultaneous psychological peaks or second delay are required.
+
+Two conceptual roles do not logically require multiplication. Threshold rules, other interactions and a nonlinear common engagement signal remain alternatives. The frozen comparison asks whether adding NIP improves held-out Meaning prediction beyond condition plus A, R and P. A gain would support this predictive feature over that comparator; it would not uniquely identify multiplication as a mechanism or prove two causal processes.
+
+3. Which cases would weaken the claims?
+
+Define the intended experience, episode, response aspect and independent outcome without selecting favorable NIP values. Preserve contrary cases within that scope; do not switch response aspects afterward to protect a prediction. The following observations would bear on different claims.
+
+Claim | Observation that would weaken it
+Distinct response / two-role account | Repeated, well-characterized meaningful-reception cases fail to support a distinguishable second response, despite adequate independent observation. Attention alone or one engagement factor explains the evidence equally well.
+Physiological component mapping | Qualified A or R tracks salience, arousal or effort while failing its independently nominated narrative-attention or response criterion. This weakens that proxy mapping; it does not automatically refute every two-role account.
+Multiplicative predictive value | With adequate precision and eligible variation, the frozen product term adds no useful held-out prediction beyond the learned additive comparator. Current unavailable comparisons are not such a result.
+Episode attribution | Independent content or timing records assign the apparent response to another scene, unrelated thought or prior episode. A matching numerical lag alone cannot establish the proposed link.
+
+Reliable component-absent cases with high independent immersion would challenge universal necessity if that stronger claim were asserted; high components with low immersion would challenge sufficiency. Charter v1.1 establishes neither. Silence, inability to articulate a relation, a clipped score or rejected EEG does not establish reliable component absence.
+
+The Contact and Field moments remain qualitative anchors for the original vision, with their episode sequences and timing ambiguities preserved. Existing physiological observations offer exploratory compatibility; no qualified fixed product comparison has been fitted. The 10-30-second support, weights, normalization, quality and missing-data rules remain fixed. A conceptually relevant response outside that interval cannot be borrowed into the score. No new labels, gates, outcomes, fits or pilots are introduced.
+
+Basis: charter v1.1; prediction table v1.1; independent evidence criteria v0.1; physiological evidence map v1.1; fixed NIP specification; latest episode reconciliation. Exact sources and preservation checks accompany this argument.

@@ -1,5 +1,8 @@
 # Narrative update polarity, task tradeoff and availability
 
+The [NUPI review](../theory/nupi/README.md) restores the cost-to-afterstate question and explains template-baseline effects. The [TTI review](../theory/reception-extraction/README.md) recommends separate reception and extraction profiles. The [Decoder Gate review](../theory/decoder-gate/README.md) connects the availability profile with the independent behavioral instrument.
+
+
 NUPI, TTI and DGA organize different parts of a narrative-response interpretation. NUPI compares load with a later recovery profile. TTI compares receptive/integration-like response with a competing extraction task. DGA records whether sensory access, reported availability and confounds support the intended interpretation. None measures literal thermodynamic energy.
 
 [Concept guide](README.md) · [Current algorithm map](../algorithms/README.md) · [Recognition and integration](recognition-integration.md) · [Immersion and echoes](immersion-entrainment.md)
@@ -38,12 +41,12 @@ Three inspected sources use different RDI component lists:
 | Source | RDI recipe | Reproducibility implication |
 | --- | --- | --- |
 | NUPI v0.1 note, filename v1.5.4 | Four components: B2 regulation, B2 semantic echo, EET after-state echo, self-report echo | The explicit historical formula above |
-| [Formula Report v1.0, section 21](../collections/public-docs/Formula_Module_Report_v1_0/PRAYCG_Formula_Module_Report_v1_0.md#212-regulatory-dividend-index-rdi) | Five standardized components: the preceding families plus `z(API_A_B2 - API_A_B1)`; self-report is named `TargetEchoedDuringBaseline2_selfreport` | An expanded, standardized report formulation |
+| [Formula Report v1.0, section 21](../archive/collections/public-docs/Formula_Module_Report_v1_0/PRAYCG_Formula_Module_Report_v1_0.md#212-regulatory-dividend-index-rdi) | Five standardized components: the preceding families plus `z(API_A_B2 - API_A_B1)`; self-report is named `TargetEchoedDuringBaseline2_selfreport` | An expanded, standardized report formulation |
 | Proposed Public Alpha 11.2.1 NUPI runtime | Three direct RDI terms: B2 regulation score, B2 semantic echo score and EET echo, when B2 is available | See the [current implementation map](../algorithms/README.md) for the exact script and revision |
 
 The common identity `NUPI=RDI-ALI` does not make results interchangeable. Report the actual recipe, source revision, scales and available components. Self-report or API-A may appear elsewhere in an analysis pipeline; that does not make them additional direct terms in the current three-term RDI expression.
 
-The [Framework NUPI update v0.5](../collections/public-docs/Framework_NUPI_Update_v0_5/README_NUPI_Framework_Update_v0_5.md) preserves a historical reproduction/report package. It is a separate artifact from the current Workbench implementation. NUPI characterizes proxy-level response shape; it does not establish healing, moral value, consciousness, ATP/glucose use, heat release or oxygen metabolism.
+The [Framework NUPI update v0.5](../archive/collections/public-docs/Framework_NUPI_Update_v0_5/README_NUPI_Framework_Update_v0_5.md) preserves a historical reproduction/report package. It is a separate artifact from the current Workbench implementation. NUPI characterizes proxy-level response shape; it does not establish healing, moral value, consciousness, ATP/glucose use, heat release or oxygen metabolism.
 
 ## TTI v0.1: reception versus extraction
 

@@ -1,0 +1,74 @@
+Liu relationship inference: frozen reduced-artifact TSP v1.0
+28 November 2026
+
+TSP-RA showed no reliable incremental prediction beyond raw gamma, adjusted gamma, or their combination.
+
+This is a new analysis of the downloaded author-cleaned EEG, not a reuse of the earlier Micro order predictions.
+The complete historical frozen TSP remains unreconstructable from these 100 Hz recordings.
+
+1. Frozen score
+TSP-RA = z(P7/P8 gamma) -0.35 z(O1/O2 gamma) -0.50 z(T7/T8 gamma)
+         -0.35 z(frontoparietal gamma) -0.25 z(A2).
+A2 = mean(z(16-electrode median P2P), z(16-electrode maximum P2P)).
+Gamma is fixed 30–45 Hz. The unavailable 45–55 Hz artifact inputs are omitted; EOG is used separately as nuisance measurements.
+No theta, delays, optimized peaks, or outcome-fitted score weights enter this candidate.
+
+2. Data and prediction
+862 choices; 36 people; 48 material families; 150 actual errors; 28 people have both correct and incorrect choices.
+Excluded person-family choices: 2; all compared models use exactly the same retained rows.
+Actual AC correctness is the endpoint; confidence/response-time-qualified author recoding is not.
+The score averages twelve overlapping 2-second windows spanning 0–13 s andat least 3 of 5 planned BC repetitions.
+These are encoding levels. There is only 0.5 s prestimulus support, insufficient for a canonical 2-second baseline.
+Six person groups crossed with eight material groups produce 48 held-out cells. Training excludes both complete groups.
+Both score calibration stages, nuisance regression and classifier fitting exclude all test people and movies.
+Nuisance adjustment uses visual/lateral temporal/frontoparietal gamma, median/max P2P, Fp1 P2P and HEOG/VEOG P2P.
+All models include position and retained repetition covariates and use the same fixed ridge logistic readout.
+
+3. Primary incremental results
+Positive gain means lower held-out log loss. Intervals refit the entire pipeline in crossed person/material bootstrap samples.
+Add TSP-RA beyond raw gamma: -0.009032 nats/choice; 95% [-0.053428, +0.014337]; familywise [-0.069621, +0.023071].
+Add TSP-RA beyond adjusted gamma: -0.021738 nats/choice; 95% [-0.107190, +0.018594]; familywise [-0.151984, +0.037181].
+Add TSP-RA beyond both gamma scores: -0.025170 nats/choice; 95% [-0.143679, +0.021552]; familywise [-0.173163, +0.045427].
+
+4. Standalone scores and absolute performance
+Position and retained repetitions: log loss 0.468986; Brier 0.145610; accuracy 82.62%; within-person AUC 0.4270.
+Raw gamma: log loss 0.472865; Brier 0.146906; accuracy 82.62%; within-person AUC 0.4302.
+Nuisance-adjusted gamma: log loss 0.470862; Brier 0.146357; accuracy 82.62%; within-person AUC 0.4099.
+TSP-RA: log loss 0.479785; Brier 0.147861; accuracy 82.62%; within-person AUC 0.4399.
+Raw gamma + TSP-RA: log loss 0.481897; Brier 0.148742; accuracy 82.62%; within-person AUC 0.4388.
+Adjusted gamma + TSP-RA: log loss 0.492600; Brier 0.150049; accuracy 82.51%; within-person AUC 0.4036.
+Raw + adjusted gamma: log loss 0.473785; Brier 0.147428; accuracy 82.62%; within-person AUC 0.4257.
+Raw + adjusted gamma + TSP-RA: log loss 0.498955; Brier 0.151125; accuracy 82.51%; within-person AUC 0.4055.
+TSP-RA alone versus raw gamma: -0.006921; 95% [-0.048383, +0.035693].
+TSP-RA alone versus adjusted gamma: -0.008923; 95% [-0.046801, +0.067544].
+
+Accuracy is dominated by the high correct-response rate: most fitted classifiers predict correct for every choice. Roughly 82.6% accuracy therefore is not evidence of useful EEG-based discrimination. The within-person AUCs and held-out log losses should be read alongside it.
+The intervals include both benefit and harm. The worse point estimates do not establish reliable worsening, and the present uncertainty does not rule out a modest benefit.
+
+5. Prespecified sensitivity checks (point estimates only)
+Add TSP-RA beyond raw gamma: alternate split -0.002191; narrow 30–38 Hz -0.009688.
+Add TSP-RA beyond adjusted gamma: alternate split -0.017424; narrow 30–38 Hz -0.022219.
+Add TSP-RA beyond both gamma scores: alternate split -0.004912; narrow 30–38 Hz -0.025005.
+
+TSP coefficient directions (unconstrained prediction; a positive score was not forced to mean success):
+adjusted_tsp: mean standardized coefficient -0.0643; positive in 19 of 48 folds; range [-0.4152, +0.2280].
+both_tsp: mean standardized coefficient +0.1080; positive in 38 of 48 folds; range [-0.5464, +0.4230].
+raw_tsp: mean standardized coefficient -0.0161; positive in 27 of 48 folds; range [-0.2826, +0.1322].
+tsp: mean standardized coefficient -0.0704; positive in 15 of 48 folds; range [-0.3071, +0.0914].
+
+Adding TSP beyond both gamma scores reduced mean held-out loss for 17 of 36 people and increased it for 19. These are descriptive contributions, not 36 independent hypothesis tests.
+
+6. Meaning and limits
+TSP is an affine combination of raw gamma and its measured nuisance primitives. Independent real-data checks recovered it from those inputs to numerical precision. It adds no independent feature dimension to an unrestricted full linear model containing all of them.
+An advantage over compressed gamma benchmarks would indicate a useful fixed combination of measured signals, not proof of a distinct neural meaning source. Conversely, a null result for this average score does not settle transient recognition or anatomical-transfer hypotheses.
+This study measures later relational inference across episodes, not the moment somebody recognizes an action meaning. It cannot localize STS/STG/MTG or establish a causal handoff.
+The waveforms are 100 Hz and already cleaned with ICA. There is no complete 45–55 Hz artifact coverage, no independent jaw EMG, and no full motion/audio matching in this test. Peripheral and occipital EEG are proxies; holding out movie families does not remove all sensory confounding.
+The score and rules were internally frozen before these candidate features and predictions, but previous findings and eligibility screening were known. This is not an outcome-naive public preregistration.
+
+7. Verification and files
+Bootstrap: 2000/2000 estimable draws, with full refits of both calibration stages, nuisance regression and every classifier.
+Independent source-window spectrum difference: 2.84e-14; complete real predictions checked against a separate logistic implementation; all holdout margins, duplicated bootstrap counts and result aggregation verified.
+Plan: ANALYSIS_FREEZE.txt; freeze: FREEZE_RECEIPT.json; feature lock: FEATURE_LOCK.json; join: JOIN_RECEIPT.json; independent checks: REAL_VERIFICATION.json.
+Predictions: results/heldout_predictions.csv; fold exclusions: results/fold_exclusions.json; intervals: results/bootstrap.csv; summary: results/SUMMARY.json.
+All existing EEG, the Workbench, historical scores and prior analyses remain unchanged.
+Study: https://pmc.ncbi.nlm.nih.gov/articles/PMC12820042/ ; data: https://zenodo.org/records/17612987

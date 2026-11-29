@@ -27,8 +27,8 @@ This is a selected reading index. [All GitHub releases](https://github.com/hbank
 - [Historical application releases](../../archive/software/releases/), including Alpha 10.0.4, Alpha 9, v0.95, v0.92 and earlier material.
 - [Older component collections](../../archive/software/components/) and [older operating guides](../../archive/workbench-guides/).
 - [Detailed v0.62–v0.95 release notes](original-docs/PRAYCG_ControlCenter_v0_62_to_v0_95_Detailed_Release_Notes.md).
-- [Previous root navigation](../project-history/original-root/) and [October 25 navigation snapshot](https://github.com/hbanks87/praycg-open/blob/ecb6986651b3930d98fea9db1106069a7dbbd30b/docs/reorganization/navigation-2026-10-25/README.md).
+- [Previous root navigation](../project-history/original-root/).
 
-Every snapshot keeps its own version, claims and evidence limits. Consult the [original-file locator](https://github.com/hbanks87/praycg-open/blob/ecb6986651b3930d98fea9db1106069a7dbbd30b/docs/reorganization/original-file-index.md) for former paths. This documentation reorganization does not rebuild or retag an application release.
+Every snapshot keeps its own version, claims and evidence limits. Consult the [research archive](../../research/archive/README.md) for former paths. 
 
 [Sources and history](../README.md) · [Workbench user guide](../../workbench/README.md)

@@ -1,5 +1,8 @@
 # Controlled Access-Integration Index and state density
 
+The [CAI/SID/Micro review](../theory/cai-sid-micro/README.md) covers the later density and latency tests. The Micro v0.3 direction score failed the frozen peak-delay validation. Its shape dependence supports an envelope-asymmetry interpretation. The earlier equations below retain their version identity.
+
+
 CAI v0.2 asks whether specified fast access-like and slower integration-like features exceed their own Baseline 1 references while surviving artifact and task-load penalties. SID summarizes that candidate score over time. They make a declared composite inspectable; they do not turn it into a direct measure of consciousness or meaning.
 
 [Concept guide](README.md) · [Current algorithm map](../algorithms/README.md) · [Availability/context](update-availability.md) · [Protocols](../protocols/README.md)
@@ -131,4 +134,4 @@ The supplement's moving-block bootstrap uses 30-second blocks and 1,000 replicat
 
 ## What a result can say
 
-A completed CAI result can state that the declared proxy features jointly supported the operational v0.2 composite under its reference, timing, penalty and coverage rules. It should retain the fast/slow/product/correlation/artifact/task components, source grades, missingness and context sensitivity. Agreement with MRED or NIP partly reflects shared inputs and is not independent validation. Prospective tests and independent construct validation remain separate steps in the [research ladders](../ladders/README.md).
+A completed CAI result can state that the declared proxy features jointly supported the operational v0.2 composite under its reference, timing, penalty and coverage rules. It should retain the fast/slow/product/correlation/artifact/task components, source grades, missingness and context sensitivity. Agreement with MRED or NIP partly reflects shared inputs and is not independent validation. Prospective tests and independent construct validation remain separate steps in the [Opto-PING research](../optoping/README.md).

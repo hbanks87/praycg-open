@@ -1,0 +1,140 @@
+MICRO TIMING SPECIFICITY: PEAK-DELAY TARGET AND UNSEEN CONTROLS
+28 November 2026, Chicago | internal freeze before new control generation/scoring
+
+Question and known evidence
+The user authorized defining/freezing the timing target, testing actual delays
+versus burst-shape effects on unseen synthetic controls, and comparison with
+saved results, without modifying the Workbench. Known: original H missed a
+planted-forward branch contrast; v0.2 recovered excess pairing but also scored
+simultaneous bursts; v0.3 separated standard forward/reverse/simultaneous cases
+but responded to equal-peak tail/wing changes. Six-run density was positive
+in5/6, original H mixed; Liu density/order and the71-person density prediction
+tests did not establish added retrieval prediction. These facts informed this
+validation. No claim of blind theory discovery or external preregistration.
+
+Timing target (primary estimand)
+Delta_peak = t_peak(theta latent oscillation-amplitude envelope) minus
+t_peak(gamma latent oscillation-amplitude envelope), in physical seconds.
+Positive means gamma first; negative means theta first. Equal centers mean
+simultaneous regardless of width, tail, wing, centroid, area or covariance.
+This is PEAK order, not onset/taper order, whole-envelope asymmetry, or causal
+neural transmission. In planted tests all events within a recording share
+the assigned delay. Background and independent schedules have no directed
+coupled-event target. The score is not converted into milliseconds: v0.3
+does not estimate a delay. We evaluate directional calls against Delta_peak.
+
+Measure under test and preservation
+Use the unchanged saved v0.3 midpoint-aligned forward-minus-reverse covariance
+and its full ten-lag bank .1–1.0s. No new timing formula, coefficient, best-lag
+selection, shape-dependent correction, reweighting or outcome-based threshold.
+The original v0.3 claim was envelope asymmetry: failure at this narrower target
+would limit peak-handoff interpretation, not show its covariance arithmetic
+wrong. Retain historical D/H descriptively, without assigning them intrinsic
+signed peak-direction semantics. No human model fitting or raw XDF analysis.
+All new code, synthetic data and reports stay in this separate folder. Pin
+the Workbench extractor/config and saved generator, candidate, tests/reports,
+Liu and71-person summaries before scoring. Sources must remain unchanged.
+
+Two diagnostic layers
+1 Ideal already aligned states: F=.1+.8*gamma envelope; S=.1+.8*theta envelope,
+Q=1, valid throughout,20ms cadence. Pulses are nonoverlapping and bounded.
+Apply unchanged score_aligned. Control is a stationary .1/.1 state, O=0.
+This layer isolates score definition from filters, normalization and artifacts.
+2 Raw synthetic16-channel EEG: same180s Baseline1/Target/Control layout as the
+saved generator (60s each); native250Hz; AR(1) background rho=.94 scaled to6
+per-channel SD, gamma at legacy channels9/10, theta at2/7/8/9/10, amplitudes
+12/10 with per-event factors uniform[.75,1]. Carrier frequencies per seed are
+uniform34–42Hz and5–7Hz, shared across paired delay/shape cases. Fixed phases
+are drawn once per seed. Use the exact saved raw extractor, Baseline1 robust
+normalization and artifact/quality rules, then score_direction. Primary raw
+rate250Hz. A separately calibrated125Hz transfer check uses anti-aliased
+polyphase decimation of the SAME waveforms; it is not independent replication.
+Primary statistic at either layer: O_Target minus O_Control. All cases within
+a seed share background, event centers, phases, amplitudes and frequencies.
+
+New generator families and factorial controls
+Both pulse families have unique peak1 at u=0, zero outside |u|<=1, with separate
+left/right width scales: compact cosine (1+cos(pi*u))/2; biweight (1-u^2)^2.
+They are new families compared with the saved Gaussian challenges. Their
+half-integrals are1/2 and8/15 respectively. Holding left+right widths constant
+preserves continuous amplitude integral AND squared-envelope integral, as well
+as peak height. Raw finite carrier energy need not match exactly across shapes.
+Event gamma centers begin at64s plus cumulative uniform4.5–5.5s intervals,
+rounded to .04s, and are retained below116s. This ensures nonoverlap and peaks
+on native250Hz, decimated125Hz and ideal20ms grids. Theta centers = gamma+Delta.
+Seven delays in seconds: -.8,-.4,-.2,0,+.2,+.4,+.8.
+Seven shapes, (gamma left/right; theta left/right), seconds:
+ balanced      (.24,.24; .64,.64)
+ theta_tail    (.24,.24; .32,.96)
+ theta_wing    (.24,.24; .96,.32)
+ gamma_tail    (.12,.36; .64,.64)
+ gamma_wing    (.36,.12; .64,.64)
+ opposed_tail  (.36,.12; .32,.96)
+ opposed_wing  (.12,.36; .96,.32)
+All7 shapes cross all7 delays. Delta0 isolates shape-only changes. Real nonzero
+delays with every shape test whether shape overrides direction. Do not move the
+ground-truth peaks to measured centroids or fitted covariance maxima afterward.
+
+Samples and calibration (all seed IDs fixed here)
+Cosine: calibration812001–812039; test914001–914064; supplement916001–916016.
+Biweight: calibration813001–813039; test915001–915064; supplement917001–917016.
+All disjoint from saved seed groups and from each other. Calibration uses ONLY
+balanced Delta0; no skewed shape, nonzero delay or test seed can set limits.
+For each family and layer/rate, use calibration minimum−1e-10 and maximum+1e-10
+as the simultaneous band. The1e-10 padding is numerical tolerance, negligible
+for raw effects. Below band=reverse, above=forward, inside=unresolved. As in
+the saved39-seed rule, outer order statistics have95% marginal coverage for an
+exchangeable additional calibration-distribution draw before numerical padding.
+That guarantee does not extend to changed shapes or people. Limits freeze
+before test scoring; no post-test expansion. "Unresolved" is not proof of
+simultaneous physiology. No direction call for unestimable data.
+Primary raw factorial:2families*64seeds*7delays*7shapes=6272 waveforms;
+12544 raw rate-specific scores plus6272 ideal scores. No count inflates the
+number of independent seeds within a factorial cell (64).
+
+Engineering endpoints and decision
+For every family/rate/shape cell at Delta0: false directional-call fraction.
+For every family/rate/shape/nonzero-delay cell: correct-direction, opposite-
+direction, unresolved and unestimable fractions. Report score ranges/means,
+within-seed delay rankings, paired shape-minus-balanced score changes, and
+whether shape flips a true-delay call. Numeric ground-truth delay/area checks
+must pass. v0.3 retains its existing >=2-anchor estimability; record full support.
+A finite benchmark passes peak-specificity only if EVERY primary250Hz cell
+has >=95% estimable records, <=5% false calls for Delta0, >=80% correct direction
+for each nonzero delay, and <=5% opposite calls. Apply the same declared rule
+separately to ideal and125Hz layers; no replacement-primary selection. Wilson
+95% intervals quantify seed-level Monte Carlo uncertainty per cell, conditional
+on the realized calibration band; they are not simultaneous confidence bounds,
+acceptance cutoffs, human error rates, or uncertainty about the simulator itself.
+The empirical engineering gate is not a certificate of population specificity.
+
+Fixed supporting controls
+On16 supplementary seeds/family, balanced Delta=-.4,0,+.4 under low_snr
+(half carrier amplitude), artifact (legacy-like50Hz sentinel and global noise
+at80–82s), and gap (delete80.1–80.85s samples, retain physical timestamps).
+Also background-only and independently drawn theta schedules (no paired delay).
+Reuse clean calibration bands; no recalibration. Report all support/estimability
+and classifications, but do not use these as substitute primary results.
+Each raw signal is driven by a simulation schedule; a correctly detected delay
+still cannot establish neural causality or rule out an external common cause.
+
+Verification and saved-result bridge
+Before fresh evaluation lock implementation and independently check pulse peaks,
+continuous amplitude/squared integrals, grid timing, same-shape energy control,
+seed disjointness and fixed counts. Preserve failures and implementation-only
+repairs; never select another score after seeing new results. Check O using
+independent scalar interpolation/weighted covariance on first test seed per
+family, balanced Delta+.4 and theta_tail Delta0, at ideal/raw250/raw125 layers.
+Recheck no interpolation across gaps/invalid rows and complete-ten-lag support.
+Reproduce saved fresh seeds313001/313016 and original20260910 at both rates
+using the exact old generator/code, plus saved shape seeds314001/314008 at250Hz;
+compare all available old H/v0.2/v0.3 branch/contrast values within1e-12.
+Recompute saved six-run means and Liu/71-person interval arithmetic without
+refitting or altering them. State which peak-target property the new experiment
+adds and what prior numerical/synthetic evidence reproduced.
+Use deterministic code/seeds and per-signal hashes; save preselected examples
+(first test seed/family, balanced Delta=-.4,0,+.4 and theta_tail/theta_wing Delta0).
+Do not save every raw waveform. Reports include all planned cells, failures,
+calibration and signal/shape truth receipts, rate dependence, old comparisons,
+theory implications and next steps. No memory prediction or Workbench promotion
+follows from synthetic success alone.

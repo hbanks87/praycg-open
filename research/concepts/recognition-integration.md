@@ -1,5 +1,8 @@
 # Recognition, integration and endpoint gates
 
+[MRED review](../theory/mred/README.md) now centers the meaningful-recognition/updating dissociation and the joint independent evidence it needs. [TSP review](../theory/tsp-gamma/README.md) retains the original handoff question and the later score-prediction results. Current event K estimates use overlapping gamma-derived signals and supply no independent encoding label.
+
+
 MRED separates two questions that a single “meaning score” would blur: did an event show recognition-like features, and did it show a delayed integration-like marker? A familiar scene could be recognized strongly without a detected new theta handoff. That is a different result from weak recognition and weak handoff.
 
 [Concept guide](README.md) · [Current algorithm map](../algorithms/README.md) · [Immersion and entrainment](immersion-entrainment.md) · [Update polarity](update-availability.md)

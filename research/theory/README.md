@@ -1,39 +1,28 @@
-# Core theory and reading order
+# Theory
 
-Start with the master theory for the program's research questions, then follow a theory development or the versioned method used in a study.
+PRAYCG asks how prior context changes what a person recognizes in an experience, what it means to them and what they carry away. These topic areas trace each question through its definitions, measurements, research findings and available reproduction material.
 
-## Follow a theory development
-
-- [Recognition and later integration](extensions/recognition-integration.md) traces TSP, the local peak-to-theta question and the interpretation of the Contact and Field of Dreams pilots.
-- [Decoder Gate and the reading pilot](extensions/decoder-gate.md) traces the availability profile, the v3 experiment and independent item review.
-- The [theory extensions index](extensions/README.md) also covers network topology, reception and extraction, and narrative update.
-
-## Recommended reading
-
-| Order | Open the document | What it contributes |
-| --- | --- | --- |
-| 1 | [What this is and is not](../ethics-and-claim-boundaries/originals/what_this_is_and_is_not.md) | A short account of the project's scope and interpretation boundaries. |
-| 2 | [Master Theory and Protocol v1.1](originals/docs/PRAYCG_Master_Theory_and_Protocol_PUBLIC_v1_1_v095.md) | The framework: intact narratives, sensory controls, analytic task demands and the protocol families used to compare them. |
-| 3 | [Protocols, Theory and Analysis Methods v0.93–v0.95](../protocols/originals/docs/PRAYCG_v0_93_to_v0_95_Protocols_Theory_and_Analysis_Methods.md) | Technical definitions, exploratory analyses and prospective study requirements; separates implementation from proposals. |
-| 4 | [Module tier map v1.5.5](../measures/originals/master-suite-v1-5-5/MODULE_TIER_MAP_v1_5_5.md) and [Topo-OSM claim boundary v1.4.7](../measures/originals/master-suite-v1-5-5/TOPO_OSM_CLAIM_BOUNDARY_v1_4_7.md) | Proposed primary, secondary and exploratory roles, and the limits of interpreting human-feature models as cellular mechanisms. |
-
-Continue with the [methods catalog](../methods.md) to trace a measure to its explanation, original specification, inspected code and evidence. For study design, use the [protocol comparison](../protocols/README.md). For results and runnable programs, use [studies and reproducibility](../studies/README.md).
-
-## Later developments and companion accounts
-
-| Document | Purpose and status |
+| Topic | Development chat |
 | --- | --- |
-| [PRAYCG / OSM working manuscript v0.4](../collections/public-docs/WorkingPaper_ModuleGuide_ForumLaunch_v0_4/PRAYCG_OSM_Working_Manuscript_v0_4_AMRED_N__c6f61465.pdf) | The public-launch working account of the exploratory framework, preserved as a versioned manuscript with its [package note](../collections/public-docs/WorkingPaper_ModuleGuide_ForumLaunch_v0_4/README.md). |
-| [NUPI framework update v0.5](../collections/public-docs/Framework_NUPI_Update_v0_5/README_NUPI_Framework_Update_v0_5.md) and [integration register](../collections/public-docs/Framework_NUPI_Update_v0_5/docs/PRAYCG_Framework_NUPI_Integration_Register_v0_5.pdf) | Narrative-update polarity definitions, integration notes and companion reanalysis material. |
-| [Topo-OSM reformulation v1.4.7](../measures/originals/master-suite-v1-5-5/TOPO_OSM_NETWORK_STATE_REFORMULATION_v1_4_7.md) and [KHT-to-KHT-topo migration](../measures/originals/master-suite-v1-5-5/KHT_TO_KHT_TOPO_MIGRATION_v1_4_7.md) | Changes in terminology and interpretation for human-scale network-state proxies. |
-| [Research roadmap](../roadmap.md) | Prospective controls and study stages, kept distinct from completed evidence. |
+| [TSP, MeaningGamma and TaskGamma](tsp-gamma/README.md) | Start a TSP review |
+| [MRED and meaningful recognition](mred/README.md) | MRED review |
+| [Narrative Immersion Proxy](nip/README.md) | Start NIP review |
+| [CAI, SID and Micro Handoff](cai-sid-micro/README.md) | Start CAI/SID/Micro handoff review |
+| [After-states and Endogenous Echo Translation](eet/README.md) | Start EET review |
+| [Narrative Update Polarity and physiological cost](nupi/README.md) | Start a NUPI review |
+| [Autonomic availability and API-A](api-a/README.md) | API-A |
+| [Reception and extraction profiles](reception-extraction/README.md) | Thermodynamic Theft Index review |
+| [Decoder Gate and the reading pilot](decoder-gate/README.md) | DGA |
+| [Topo-OSM and human reciprocal-state models](topo-osm/README.md) | Review OptoPING Reproducibility |
+| [Fractal Presence and persistence duration](fractal-presence/README.md) | Review fractal presence equation |
+| [Narrative Absorption State Transition](nast/README.md) | Start NAST review |
+| [Cue-locked prediction and CET-R](cetr/README.md) | CET-R |
+| [Gamma Scalpel and artifact screening](gamma-scalpel/README.md) | Gamma Scalpel |
 
-## Earlier versions, formats and source occurrences
+The pages reflect completed reviews available on 28 November 2026. Ongoing analyses may produce later revisions. A study's independent outcome, timing, signal support and comparator determine the claim it can test.
 
-The master v1.1 also has a [PDF](originals/docs/PRAYCG_Master_Theory_and_Protocol_PUBLIC_v1_1_v095.pdf) and a [separate original root Markdown occurrence](originals/root/PRAYCG_Master_Theory_and_Protocol_PUBLIC_v1_1_v095.md). The methods supplement has a [separate Help files occurrence](../protocols/originals/help-files/PRAYCG_v0_93_to_v0_95_Protocols_Theory_and_Analysis_Methods.md). These remain distinct sources; alternate formats are not assumed to be textually identical.
+## Original framework and PDFs
 
-Read [Master Theory v1.0](historical-versions/originals/PRAYCG_Master_Theory_and_Protocol_PUBLIC_v1_0.md) or [Working Theory v0.6](historical-versions/originals/PRAYCG_Working_Theory_PUBLIC_v0_6.pdf) when tracing earlier assumptions. The complete [historical-version catalog](historical-versions/README.md), [foundations index](foundations/README.md) and [extensions index](extensions/README.md) remain available for detailed browsing.
+The [Master Theory and Protocol v1.1](originals/docs/PRAYCG_Master_Theory_and_Protocol_PUBLIC_v1_1_v095.md) and its [PDF](originals/docs/PRAYCG_Master_Theory_and_Protocol_PUBLIC_v1_1_v095.pdf) set out the original program. The [methods supplement](../protocols/originals/docs/PRAYCG_v0_93_to_v0_95_Protocols_Theory_and_Analysis_Methods.md), [foundations](foundations/README.md) and [earlier versions](historical-versions/README.md) support comparisons with later work. The [research archive](../archive/README.md) holds complete working-paper and formula-report collections.
 
-Historical references inside originals remain unchanged. Use the [original-file locator](https://github.com/hbanks87/praycg-open/blob/ecb6986651b3930d98fea9db1106069a7dbbd30b/docs/reorganization/original-file-index.md) to resolve former paths.
-
-[Research home](../README.md) · [Methods catalog](../methods.md) · [Sources and history](../../docs/README.md) · [Citations](../../CITATIONS_AND_ATTRIBUTION.md)
+[Concept definitions](../concepts/README.md) · [Algorithms](../algorithms/README.md) · [Studies](../studies/README.md) · [Bibliography](../bibliography/README.md)

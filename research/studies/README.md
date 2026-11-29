@@ -1,5 +1,10 @@
 # Studies and reproducibility
 
+## Published methods
+
+[Gamma Scalpel methods paper v1.2](gamma-scalpel/README.md) includes cross-dataset benchmarks, recorded-response tests, code, figures and source notices. [CET-R Research Snapshot v0.1](cetr/README.md) provides the sensory-prediction development record and its portable report.
+
+
 Use this page to distinguish human pilot observations, synthetic tests and programs you can rerun. Each report keeps its own inputs, method version, results and limitations.
 
 **Maintained evidence catalog — reviewed 10 November 2026.** This catalog adds no new experimental results.
@@ -17,13 +22,13 @@ Use this page to distinguish human pilot observations, synthetic tests and progr
 | Arrival analysis | [Report v1.0](reports/Arrival_LatestMods/report/Arrival_Run1_LatestModules_Rerun_Report_v1_0.md) · [report v1.1 PDF](reports/Arrival_LatestMods/report/Arrival_Run1_LatestModules_Rerun_Report_v1_1.pdf) | Analyses of an existing recording; “LatestMods” is a historical folder label. |
 | Contact method-specific reruns | [CET-R](reports/Contact_CETR_v1_0/report/Contact_Run1_QC18_CETR_FullRerun_Report_v1_0.md) · [MRED/ITP v1.1](reports/Contact_MRED_ITP/report/Contact_Run1_MRED_ITP_Report_v1_1.md) · [NIP/CET/EET](reports/Contact_NIP_CET_EET/report/Contact_Run1_NIP_CET_EET_Report_v1_0.md) | Separate derived analyses with their own method and input identities. |
 | Field of Dreams full suite | [Report v1.1](reports/Field_FULL_v1_1/report/FieldOfDreams_Run1_FULL_MasterComp_Report_v1_1.md) | The retained full-suite report and supporting bundle. |
-| Cross-run NUPI companion | [Report](reports/NUPI_ACF/report/NUPI_Arrival_Contact_Field_Report_v1_0.md) · [reproduction script](../collections/public-docs/Framework_NUPI_Update_v0_5/scripts/run_nupi_arrival_contact_field_reproduction.py) | Reanalysis of historical derived inputs. Original input paths require the matching tables/JSON and explicit local setup; this is not a self-contained raw-recording kit. |
+| Cross-run NUPI companion | [Report](reports/NUPI_ACF/report/NUPI_Arrival_Contact_Field_Report_v1_0.md) · [reproduction script](../archive/collections/public-docs/Framework_NUPI_Update_v0_5/scripts/run_nupi_arrival_contact_field_reproduction.py) | Reanalysis of historical derived inputs. Original input paths require the matching tables/JSON and explicit local setup; this is not a self-contained raw-recording kit. |
 
 The [complete report catalog](reports/README.md) includes other versions, peak/resolution comparisons, tables, figures and packaged archives. Reanalyzing these exploratory records does not create a new participant sample or confirmatory replication.
 
 ## Opto-PING: model, rungs and runnable programs
 
-Start with the [Opto-PING research account](../optoping/README.md) for the model and full preserved 0J–0O sequence. It retains the unsuccessful specificity results as well as the later repairs. The [ladder catalog](../ladders/README.md) places that sequence beside earlier documented and prospective work.
+Start with the [Opto-PING research account](../optoping/README.md) for the model and full preserved 0J–0O sequence. It retains the unsuccessful specificity results as well as the later repairs. The [Opto-PING account](../optoping/README.md) places that sequence beside earlier documented and prospective work.
 
 | Purpose | Open the package | Check the result against |
 | --- | --- | --- |
@@ -37,6 +42,6 @@ The [reproduction guide](../reproducibility/README.md) explains environment reco
 
 The [research roadmap](../roadmap.md) and [protocol specifications](../protocols/README.md) describe prospective human work. Keep those plans separate from completed reports.
 
-All study packages, scripts and reference outputs remain at their existing paths. The [original Opto-PING collection README](optoping-rung0/README.md), [NUPI framework package](../collections/public-docs/Framework_NUPI_Update_v0_5/README_NUPI_Framework_Update_v0_5.md) and [original-file locator](https://github.com/hbanks87/praycg-open/blob/ecb6986651b3930d98fea9db1106069a7dbbd30b/docs/reorganization/original-file-index.md) preserve the wider source trail. Review the [public data boundary](../ethics-and-claim-boundaries/originals/public_data_boundary.md) before sharing new outputs.
+All study packages, scripts and reference outputs remain at their existing paths. The [original Opto-PING collection README](optoping-rung0/README.md), [NUPI framework package](../archive/collections/public-docs/Framework_NUPI_Update_v0_5/README_NUPI_Framework_Update_v0_5.md) and [research archive](../archive/README.md) preserve the wider source trail. Review the [public data boundary](../ethics-and-claim-boundaries/originals/public_data_boundary.md) before sharing new outputs.
 
 [Research home](../README.md) · [Methods catalog](../methods.md) · [Sources and history](../../docs/README.md)

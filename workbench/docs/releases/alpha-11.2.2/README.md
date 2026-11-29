@@ -17,7 +17,7 @@ The [cumulative change record since Alpha 10.5.4](../../proposed-alpha-11.2.1.md
 
 - Repair the protocol-rating credit-record launch path and test managed launch as well as its numerical worker.
 - Connect the optional installer to the seven-film collection and the original Lantern demonstration as separate, hash-pinned packages.
-- Carry forward the complete research navigation, concept guides, algorithm map, bibliography and notices prepared in the [research update](../../../../docs/updates/2026-10-13-public-research-update.md).
+- Carry forward the complete research navigation, concept guides, algorithm map, bibliography and notices prepared in the [research update](../../../../docs/README.md).
 
 The rating contract is optional in a newly reviewed protocol version. This release does not add one retrospectively to installed protocols. A historical protocol without a contract can receive per-node response descriptions when the events support them, but no new scale meaning, averaging rule or comparison is guessed.
 

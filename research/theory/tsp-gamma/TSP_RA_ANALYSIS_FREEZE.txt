@@ -1,0 +1,144 @@
+Liu reduced-artifact TSP v1.0: internal analysis freeze
+28 November 2026
+
+Question and existing knowledge
+Does a fixed reduced-artifact TSP score during BC interaction viewing predict
+each person's later actual A-C relationship inference on people and material
+excluded from fitting, beyond raw and nuisance-adjusted temporal gamma?
+The public Liu findings, existing Micro analysis, eligibility counts (36 people,
+864 observed choices, 150 actual errors), and exact-TSP feasibility failure are
+already known. No reduced-artifact TSP has yet been extracted or related to
+these outcomes. This is an internal retrospective freeze, not a public
+preregistration or a completely outcome-naive confirmation.
+
+Score: TSP-RA v1.0
+Keep the historical 16 electrodes, ROI medians, sample-z conventions and gamma
+weights. Set A2 = mean(z(median_p2p), z(max_p2p)). Then:
+TSP-RA = z(raw_gamma) - .35*z(visual_gamma) - .50*z(jaw_gamma)
+         - .35*z(task_gamma) - .25*z(A2).
+The two unavailable 45-55 Hz terms are OMITTED, not zero-filled or replaced.
+No new EEG band, theta feature, peak detector, delay or fitted score weight.
+This is a new reduced-artifact candidate, not the complete frozen TSP.
+
+Data, electrodes, signal and epochs
+Use all 36 already verified public PreProc2 waveforms from Zenodo 17612987.
+Require 100 Hz, the saved 0..14 s time vector and 64 unique labels including
+the original 16 scalp electrodes plus HEOG/VEOG. Preserve the authors' cleaning,
+ICA and linked-mastoid reference; no rereferencing, upsampling, new ICA or
+rejection based on outcome. Values are treated consistently as source uV.
+Require a common finite sample window across all 64 channels. BC IDs 61..108
+require raw column52==1; family=ID-60. Use only ID, presentation index,
+repetition and BC flag in extraction. Verify those current identity columns
+against source trial metadata, then link the prior verified first52-column
+behavioral join through matching source and receipt hashes before joining.
+The saved clock is shifted by -0.5 s following the authors' figure script.
+Extract twelve overlapping 2 s windows starting at relative 0,1,...,11 s
+(centres1..12), covering the fixed0..13 s interaction epoch. Every window
+uses native100Hz data, linear detrending, a periodic Hann Welch spectrum,
+100-sample segments, 50% overlap and trapezoidal integration of bins30<=f<45Hz,
+then log10(power+1e-12). ROI feature is the median channel log power.
+Raw=P7/P8; visual=O1/O2; lateral temporal=T7/T8;
+task=Fz/F3/F4/Pz/P3/P4. Median/max P2P refer only to the original16.
+Fp1, HEOG and VEOG detrended P2P are additional measured controls; they do not
+enter A2. Do not claim peripheral EEG is independent jaw EMG.
+Only complete12-window repetitions are retained; require>=3 of5 planned
+repetitions for a person-family. Average every feature over exactly the same
+retained windows/repetitions. One person-family has one behavioral outcome.
+No multiplication of behavioral observations by repetitions or windows.
+Store feature windows before joining outcomes. A mean of window-level TSP
+can be reconstructed exactly from family means and training-window moments,
+because both calibration stages and the frozen score are linear.
+
+Calibration and nuisance adjustment
+For each training fold, calibrate both TSP z stages using ONLY windows belonging
+to the training people AND training movie families. Weighted sample SD ddof1;
+degenerate inputs map to zero, following the historical scorer. No calibration
+on the test person's other recordings, held-out material, or test outcomes.
+For bootstrap frequency weights, replicate window moments by the product of
+the sampled person and material counts. Test scores use these training stats.
+Nuisance-adjusted gamma is raw family-mean gamma minus its training-only ridge
+prediction from visual_gamma, jaw_gamma, task_gamma, median_p2p, max_p2p,
+fp1_p2p, heog_p2p, veog_p2p. Training-only mean/populationSD; intercept
+unpenalized; summed squared error plus10*sum(beta^2), fixed penalty10.
+No outcomes are used in nuisance fitting. Its training residuals and test
+residuals use the same fitted transform; no test-set refitting.
+
+Outcome and model rows
+Use the previously independently verified actual AC correctness (column22),
+with positive finite RT (column23) and binary correctness. Confidence/RT-based
+author recoding is not the endpoint. Missing responses are missing, not wrong.
+Use every released eligible person, including those with all correct answers.
+Do not adjust for later confidence, response latency, direct-memory accuracy,
+or the later source-memory answer. Join by participant and material family,
+never by XLSX row order. Validate source BC identities/behavior and the previous
+outcome table; save all inclusion dispositions.
+
+Prediction models and splits
+Covariates B = normalized phase2 presentation position (using each person's
+available BC/XY presentation-index range), retained_repetitions/5.
+Fit eight fixed ridge logistic models:
+  B; B+raw; B+adjusted; B+TSP-RA; B+raw+TSP-RA;
+  B+adjusted+TSP-RA; B+raw+adjusted; B+raw+adjusted+TSP-RA.
+For each fit use training-only weighted mean/populationSD, fixed summed natural
+log Bernoulli loss +0.5*sum(beta^2), unpenalized intercept, no class weighting,
+no hyperparameter selection. Use the previously verified fixed Newton solver.
+Assign sorted people to6 balanced groups and sorted48 material families to8
+balanced groups using successive permutations from default_rng(20261129),
+without examining outcomes. Each of48 crossed test cells contains one person
+group and one movie group; training excludes BOTH complete groups. Every row
+is predicted exactly once; all copies of excluded people/material stay out.
+Do not count groups as new independent participants.
+
+Metrics and inference
+Primary metric: mean natural-log loss within each person, then equal mean
+across people. Positive improvement = comparator loss - augmented loss.
+Three primary incremental comparisons add TSP-RA to (1) B+raw, (2) B+adjusted,
+(3) B+raw+adjusted. Report all three, no selection. Also report standalone
+TSP versus raw/adjusted and each score versus B, with accuracy, Brier loss,
+and mean within-person AUC among people with both outcomes as descriptive.
+Report TSP coefficients' direction: prediction with a negative coefficient
+would not support the simple claim that higher TSP means better understanding.
+Use2000 crossed person/material bootstrap draws, independent multinomial
+frequency counts for36 people and48 material families, default_rng(17261129).
+Refit every calibration, nuisance regression and classifier in each draw,
+with the fixed original groups and both exclusion margins. Test loss within
+person is weighted by sampled material counts, then by sampled person counts.
+Retain failures; require>=90% estimable draws. Report paired95% percentile
+intervals plus three-comparison familywise intervals at quantiles .05/6 and
+1-.05/6 for the three primary incremental gains. A positive point alone is
+not evidence of reliable improvement; no best split or cohort selection.
+Crossed-bootstrap uncertainty generalizes over the observed people/material
+sampling scheme; it does not make these36 people representative of everyone.
+
+Fixed supporting checks (point estimates only)
+1 Repeat all models with independent split seed20261130, keeping scoring and
+eligibility unchanged. Do not select the better split.
+2 Repeat at30<=f<38Hz using the same windows, weights and primary splits. This
+checks proximity to the50Hz ceiling; it is not a replacement primary band.
+3 Verify algebraically that TSP lies in the linear span of raw gamma and all
+its measured nuisance primitives. Do not interpret a redundant extra feature
+in a penalized full-controls model as independent neural information.
+4 Show the scores' window profiles and between-person contributions
+descriptively, not as new optimized peak/time-window tests.
+
+Validation and preservation
+Before feature extraction: save this plan and its hash, code hashes and
+synthetic checks of spectral arithmetic, sample-z scoring, nuisance fitting,
+person/material exclusions and solver behavior. Before outcome fitting:
+lock feature hashes. Independently check a real source window, direct
+window-mean versus sufficient-moment TSP, one set of complete predictions
+against another logistic implementation, bootstrap counts/copy exclusions,
+loss aggregation, coverage and original source hashes. Save all predictions,
+bootstrap gains, exclusions and a readable report in this new subdirectory.
+Existing EEG, historical scores, other studies and the Workbench stay read-only.
+No data-dependent changes to the frozen score, thresholds or model family.
+
+Interpretation
+This assesses a fixed average scalp score during encoding against later
+relational inference. It does not timestamp subjective realization, identify
+STS/STG/MTG sources, prove a causal handoff, or test a gamma-to-theta delay.
+Artifact coverage is reduced and based on already ICA-cleaned100Hz recordings.
+Visual/peripheral scalp controls and material holdouts do not establish that
+all motion, sensory, eye or muscle contributions have been eliminated.
+The prestimulus support is only0.5s and cannot supply a canonical2s baseline;
+the primary test concerns average encoding levels, not a reveal-evoked rise.

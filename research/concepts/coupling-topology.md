@@ -1,8 +1,11 @@
 # Coupling, network topology and the Opto-PING bridge
 
+The [human translation review](../theory/topo-osm/README.md) records existing human EEG tests and the latest separated-period public-data audit. Shared ingredients in E and Y limit parameter identification. Human K_HT estimates, synthetic hidden-state recovery and a proposed biological substrate each retain their own tests.
+
+
 The Opto-PING line asks whether reciprocal dynamics between an observed electrical signal and another state could be identified under declared measurement and noise conditions. Human KHT models translate that modeling question to EEG-derived features. Topo-OSM frames the human state as inferred network organization and persistence. A successful fit at one scale does not establish the proposed mechanism at another.
 
-[Concept guide](README.md) · [Current algorithm map](../algorithms/README.md) · [Opto-PING programs and results](../optoping/README.md) · [Complete research ladders](../ladders/README.md)
+[Concept guide](README.md) · [Current algorithm map](../algorithms/README.md) · [Opto-PING programs and results](../optoping/README.md) · [Opto-PING research](../optoping/README.md)
 
 ## Keep the endpoints distinct
 
@@ -18,7 +21,7 @@ CAI v0.2 also uses a symbol `K` for its positive-product/local-correlation compo
 
 ## Synthetic reciprocal model and composite K
 
-[Formula Report v1.0, section 38](../collections/public-docs/Formula_Module_Report_v1_0/PRAYCG_Formula_Module_Report_v1_0.md#38-opto-ping--rung-0-synthetic-model) describes the hidden reciprocal model:
+[Formula Report v1.0, section 38](../archive/collections/public-docs/Formula_Module_Report_v1_0/PRAYCG_Formula_Module_Report_v1_0.md#38-opto-ping--rung-0-synthetic-model) describes the hidden reciprocal model:
 
 ```text
 E_(t+1) = a_E*E_t + eta_E*Y_t + b_E*u_t + eps_E,t

@@ -6,7 +6,7 @@ This archive preserves earlier PRAYCG software collections and version-specific 
 - [Earlier application releases](software/releases/)
 - [Earlier component collections](software/components/)
 - [Earlier user guides](workbench-guides/)
-- [Original-file locator](../docs/reorganization/original-file-index.md)
+- [Original-file locator](../docs/README.md)
 
 Historical theory, protocol explanations and study outputs remain discoverable through the [Research Program](../research/README.md), including materials originally distributed inside software collections.
 

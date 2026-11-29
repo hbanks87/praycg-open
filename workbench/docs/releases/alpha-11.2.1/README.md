@@ -2,7 +2,7 @@
 
 These selected documents are copied byte-for-byte from `PRAYCG_Workbench_Public_Alpha_11_2_1.zip`. They support a proposed repository/release update; their presence does not mean the package has been published on GitHub. The package's own use of “release” describes that local distribution.
 
-[Cumulative update proposal](../../proposed-alpha-11.2.1.md) · [Workbench](../../../README.md) · [Repository update coverage](../../../../docs/updates/2026-10-13-public-research-update.md)
+[Cumulative update proposal](../../proposed-alpha-11.2.1.md) · [Workbench](../../../README.md) · [Repository update coverage](../../../../docs/README.md)
 
 | Read | Preserved package source |
 | --- | --- |

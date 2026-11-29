@@ -14,4 +14,4 @@ These complete report bundles retain the original tables, figures, input snapsho
 | MRED peak/resolution across Arrival, Contact, and Field | [Report v1.0](MRED_PeakRes_ACF/report/MRED_Peak_Resolution_Arrival_Contact_Field_Report_v1_0.md) |
 | NUPI across Arrival, Contact, and Field | [Report v1.0](NUPI_ACF/report/NUPI_Arrival_Contact_Field_Report_v1_0.md) |
 
-Versioned ZIP packages remain beside the expanded collections. Separate copies and renderings are preserved independently. The folder name “LatestMods” is a retained historical label, not a claim about the latest software or validated endpoint. See the [original-file locator](../../../docs/reorganization/original-file-index.md) for all files and their former locations.
+Versioned ZIP packages remain beside the expanded collections. Separate copies and renderings are preserved independently. The folder name “LatestMods” is a retained historical label, not a claim about the latest software or validated endpoint. See the [original-file locator](../../../docs/README.md) for all files and their former locations.

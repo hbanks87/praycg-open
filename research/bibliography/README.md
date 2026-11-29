@@ -1,5 +1,14 @@
 # Research bibliography and software credits
 
+## Research deposits and later reviews
+
+- Banks, H. (2026). *EEG artifact screening across datasets using peripheral recordings and gamma response preservation*, v1.2. Includes the recorded-response evaluation, supplement, code, source inventories and dataset notices. Original code is MIT licensed; the manuscript and original figures are CC BY 4.0. AI-assisted implementation and drafting are disclosed. [Gamma Scalpel deposit](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-methods-v1.2-20261125)
+- Banks, H. (2026). *CET-R Research Snapshot*, v0.1. Includes the portable report, selected archival originals and licensing/provenance records, with its replay limits stated in the package. [CET-R deposit](https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.1-20261128)
+- Jamann, N., et al. (2021). *Sensory input drives rapid homeostatic scaling of the axon initial segment in mouse barrel cortex*. Nature Communications. The Opto-PING comparison uses the authors' same-cell AIS-length/current-threshold tables and attributes the original experiment and workbook to them. Its reproduced pooled associations retain their cell/animal linkage limitations. [Original article](https://doi.org/10.1038/s41467-020-20232-x)
+
+The [theory topics](../theory/README.md) record the later reviews by construct. The [11.13.1 attribution guide](../../docs/attribution/README.md) remains the versioned reference for the shipped Workbench's NeuroKit2, EEGLAB, optical and Decoder Gate credits.
+
+
 **Current public release: [Public Alpha 11.13.1](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.13.1).**
 
 The versioned entries below identify which release and operation each review covers.
@@ -175,7 +184,7 @@ If a study independently uses EEGLAB or a plugin, record the exact software/plug
 | Reviewed EEG estimators and their implementation differences | [Historical reviewed methods](../../docs/attribution/ANALYSIS_METHODS.md); this review does not silently refresh old source hashes |
 | Adapted scientific protocols | [Protocol bibliography](../../CITATIONS_AND_ATTRIBUTION.md#scientific-protocol-bibliography) and [complete protocol-to-source index](../../CITATIONS_AND_ATTRIBUTION.md#complete-protocol-to-source-index); source lists retain their original review scope |
 | MRED, NIP, NUPI, CAI/SID and related operational definitions | [Concept guides](../concepts/README.md), their linked original versioned definitions and [implementation map](../algorithms/README.md); cite PRAYCG's definition as well as constituent upstream methods |
-| Opto-PING and research ladders | [Opto-PING source and rung records](../optoping/README.md), [ladder index](../ladders/README.md) and [reproducibility programs](../reproducibility/README.md); preserved reports retain their own bibliographies and evidence limits |
+| Opto-PING | [Opto-PING source and rung records](../optoping/README.md) and [reproducibility programs](../reproducibility/README.md); preserved reports retain their own bibliographies and evidence limits |
 | Stimulus editions and demonstration media | [Original master catalog](../../examples/stimulus-masters/README.md) and [Bridge demo](../../examples/bridge-demo/README.md); scientific references do not replace media credits or redistribution terms |
 
 This bibliography identifies contributions and source relationships. It does not establish scientific novelty, priority, validation, or complete historical code provenance. The [historical attribution review](../../docs/attribution/alpha-11.2.1/README.md#coverage-and-remaining-gaps) distinguishes automatic-credit coverage from references that still require study-specific selection.

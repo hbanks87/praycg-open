@@ -46,4 +46,4 @@ Older estimator reviews, unresolved historical source provenance, native/transit
 
 Link the [research bibliography](../../../research/bibliography/README.md) from the release notes and research entrance. Cite only the methods and software actually used in a study, with the producing release and input/output provenance. These added repository references are not automatically inserted into the unchanged application's generated reports.
 
-[Update proposal](../../updates/2026-10-13-public-research-update.md) · [Package documentation](../../../workbench/docs/releases/alpha-11.2.1/README.md)
+[Update proposal](../../README.md) · [Package documentation](../../../workbench/docs/releases/alpha-11.2.1/README.md)

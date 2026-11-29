@@ -1,5 +1,14 @@
 # PRAYCG Workbench changelog
 
+## Repository documentation — 28 November 2026
+
+- Simplifies the project README and removes the obsolete Docs reorganization/update folders and standalone ladder index.
+- Moves Collections into `research/archive/collections` and updates the relative links.
+- Adds 14 theory areas, eight concept guides, current algorithm interpretations and reviewed source documents.
+- Updates Opto-PING and adds Gamma Scalpel's published paper and CET-R's research deposit to the study and reproduction indexes.
+- Reviews NIP's attention/response distinction, MRED dissociation, Micro timing, after-state geometry, cardiac availability, and the TTI/NAST interpretation recommendations with their versioned sources.
+
+
 ## Public Alpha 11.13.1 — analysis and protocol credits
 
 - Repaired the Gamma Scalpel source binding and the Muthukumaraswamy paper link in the registry and Cue-Locked Gamma report.
@@ -116,7 +125,7 @@ Historical sealed build record; [GitHub publication subsequently completed](http
 - Carries forward the cumulative 11.2.1 changes below and the full public research update: Opto-PING, ladders, reproduction programs, five concept guides, implementation map, bibliography and retained notices.
 - Preserves existing settings, recordings, source studies, Zuna environments and prior release evidence. Private assistant technology and study records are not public release assets.
 
-These are software and workflow improvements, not new device, timing, clinical or scientific validation. See the [combined repository update](../docs/updates/2026-10-14-public-workflow-release.md).
+These are software and workflow improvements, not new device, timing, clinical or scientific validation. See the [combined repository update](../docs/README.md).
 
 ## Proposed Public Alpha 11.2.1 — cumulative update since 10.5.4
 
@@ -131,7 +140,7 @@ Prepared for review; this entry does not declare a GitHub release.
 - Includes runner/recording identity, replay, media preparation, interval-adjacency, report-handoff and preprocessing-isolation fixes.
 - Restores prominent repository navigation to Opto-PING, documented ladders/rungs and public reproducibility materials.
 
-See the [cumulative proposal and validation limits](docs/proposed-alpha-11.2.1.md), [package documentation](docs/releases/alpha-11.2.1/README.md) and [research update coverage](../docs/updates/2026-10-13-public-research-update.md). The package records 535 targeted checks; these existing receipts do not establish a fresh install, hardware retest or independent scientific replication.
+See the [cumulative proposal and validation limits](docs/proposed-alpha-11.2.1.md), [package documentation](docs/releases/alpha-11.2.1/README.md) and [research update coverage](../docs/README.md). The package records 535 targeted checks; these existing receipts do not establish a fresh install, hardware retest or independent scientific replication.
 
 ## Alpha 10.5.4 — visual entry points and Athena admission packaging
 
@@ -143,8 +152,6 @@ See the [cumulative proposal and validation limits](docs/proposed-alpha-11.2.1.m
 - Keeps admission checks intact; missing or changed evidence is rejected. Adds packaged positive and negative regression coverage.
 - Preserves private-data exclusions, prior releases, all 35 scientific registry modules and the strict current-source full regression gate.
 - Retains prior device evidence at its original scope; this release creates no new physical or physiological qualification.
-
-
 
 ## Alpha 10.5.3 — shared Visual Analysis
 

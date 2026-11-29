@@ -22,4 +22,4 @@ The inference that the Field of Dreams catch weakened TSP or MeaningGamma was wi
 
 To compare a result for the same scene, identify the recording and stimulus edition, clock and time zero, event boundaries, score version and extraction, comparator and controls. Start with the [Contact pilot record](../../studies/contact-pilot/README.md) and the [catalog of versioned pilot reports](../../studies/reports/README.md). Matching a film title alone leaves those differences unresolved.
 
-[Theory development index](README.md) · [Historical formula and module report](../../collections/public-docs/Formula_Module_Report_v1_0/PRAYCG_Formula_Module_Report_v1_0.md)
+[Theory development index](README.md) · [Historical formula and module report](../../archive/collections/public-docs/Formula_Module_Report_v1_0/PRAYCG_Formula_Module_Report_v1_0.md)

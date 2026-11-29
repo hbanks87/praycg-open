@@ -1,0 +1,78 @@
+PRAYCG research context update
+18 November 2026 | Source chat: Start a TSP review
+
+Correction that governs reuse
+
+The inference that the Field of Dreams catch result weakened the case for
+TSP or MeaningGamma was retracted. This review did not demonstrate a conflict
+with the project's prior XDF analyses of the Contact or Field of Dreams moments.
+It also did not independently validate those analyses. The user said these
+moments have already been analyzed from XDF many times and another XDF pass is
+unnecessary to resolve this discrepancy. Start with the established reports
+and the analyses behind them if the evidence needs to be reconciled.
+
+The scene follow-up was a new comparison of archived two-second EEG scores
+and artifact indicators. It did not reopen the raw XDF, re-extract EEG scores,
+or independently establish the alignment from the encoded clips to the EEG
+clock. The original fit used runner start as provisional media time zero. No
+primary scene had a close comparison. The catch was higher against nearby
+unadjusted references and lower against two loosely matched references.
+Neither Contact episode had an adequate match. Keep these as descriptions of
+particular archived comparisons. They do not establish a negative finding
+about meaning or settle which analysis of the event is right.
+
+The clip timings are encoded-video coordinates based on acquisition-file
+matches. They do not prove the location on the XDF clock. The older 161–166 s
+Contact exploratory peak/label and the draft 92 s Field catch estimate were
+examples, not a comprehensive account of how earlier studies timed or tested
+the moments. Before claiming agreement or disagreement, compare the exact
+historical analyses for the same run and stimulus edition, clock/time origin,
+event definition, score version and extraction, comparator, and controls.
+
+Participant context to retain
+
+The user described washout ratings as rough judgments they tended to repeat
+because the values seemed right, without trying to keep them the same. Do not
+read that limited spread as evidence that the experiences felt equal. They
+named three moments among the most meaningful across their recorded runs:
+
+1. Contact: the flashing light approaching on the beach and becoming Ellie's
+   dad. Preserve the approach and recognition as a sequence (encoded clip
+   approx. 1:23–1:55).
+2. Contact: the realization that contact has been made with individuals to
+   get the message across over billions of years (their interpretation of
+   the exchange, encoded clip approx. 4:47–4:59).
+3. Field of Dreams: Ray catches the first throw from his dad and looks down
+   at the ball with a look of silly acknowledgement (encoded clip approx.
+   2:22–2:26).
+
+These are retrospective qualitative examples with no supplied ordering among
+the three, intensity scale, or exact subjective onset. Other windows have
+unknown subjective meaning. No moment-level effort ratings were supplied.
+
+What remains from the earlier review
+
+- Opening review: reproduced the historical Contact formulas on 1,503 saved
+  rows. The underlying posterior-temporal feature also favored Target, and
+  TSP and MeaningGamma shared most inputs. The historical and sampled current
+  formulas differ. A saved-score identity is distinct from a new raw replay.
+- Stage 2: inventoried 14 recordings, estimated historical phase contrasts
+  for seven and used independent media adjustment for six. The expected
+  Target–Override directions appeared in Arrival, Field of Dreams and About
+  Time Run 2 under the measured artifact adjustments; other results were
+  mixed and close artifact matching was sparse. All independently described
+  Target–scrambled Control adjustments required extrapolation. Stage 2 had
+  separate cached-waveform replays for R050 Field of Dreams and R063 Her;
+  those were not part of the scene follow-up and do not settle these events.
+- Stage 3: in five films, both meaning scores had rank correlation +0.82
+  with the reported Target–Override meaning contrast. The held-out prediction
+  advantage over condition alone disappeared excluding Eternal Sunshine,
+  which had reported audio access trouble. This is limited within-person
+  evidence. Original AnalyticEffort was 2 in Target and 8 in Override wherever
+  available, so graded tracking by TaskGamma was not identifiable.
+
+Keep these earlier results scoped to what they measured. The scene-test
+retraction neither dismisses that work nor changes any historical data or
+theory status. Source reports: OPENING_REVIEW.txt, stage2/STAGE2_REPORT.txt,
+stage3/STAGE3_REPORT.txt, stage3/RATING_INTERPRETATION_ADDENDUM.txt,
+PARTICIPANT_MEANINGFUL_MOMENTS.txt, and scene_test/SCENE_TEST_REPORT.txt.

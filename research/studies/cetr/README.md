@@ -1,5 +1,12 @@
 # CET-R: sensory calibration, timing and interpretation
 
+## Research snapshot v0.1
+
+The 28 November 2026 research prerelease adds a portable 44-page HTML/PDF/text account, 22 unchanged archival originals, code and supporting evidence, source notices and checksums. Its research results run through 10 November, with the 18 and 21 November interpretation corrections incorporated. The package contains selected derived evidence and records the resources needed for further replay. [Research snapshot and downloads](https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.1-20261128)
+
+The tested models have yet to establish dependable sensory subtraction that transfers across the movie recordings. Contact A2/A3 residuals retain their meaning as activity unexplained by the fitted models. [Current theory account](../../theory/cetr/README.md)
+
+
 CET-R is a research methodology for checking what a fixed sensory model can predict before interpreting what remains. A signed residual is unassigned response; it does not isolate narrative meaning.
 
 Download the [synthetic calibration reproduction](cetr-synthetic-calibration-20261110.zip) and check [SHA256SUMS.txt](SHA256SUMS.txt). It contains the original calibration engine, 144-event known-answer generator, independent numerical/adverse-input audit, pinned dependencies, expected outcomes and source hashes. No real EEG or derived recording caches are included. Its fresh software checks are recorded inside the archive.

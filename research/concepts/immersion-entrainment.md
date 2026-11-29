@@ -1,12 +1,15 @@
 # Immersion, stimulus entrainment and later echoes
 
+The [NIP review](../theory/nip/README.md) distinguishes semantic attention, resonance and integration. The [EET review](../theory/eet/README.md) develops carryover, persistence, recurrence, episode identity and translation separately. The [CET-R snapshot](../studies/cetr/README.md) records the limits of stimulus prediction and residual interpretation.
+
+
 NIP describes the joint presence of attention-like and delayed integration-like features. CET asks whether measured responses track the media or cue rhythm. CET-R asks what remains after modeling that external drive. EET asks whether an earlier feature pattern resembles a later after-state. These are related questions, with different inputs and different failure modes.
 
 [Concept guide](README.md) · [Current algorithm map](../algorithms/README.md) · [Recognition and integration](recognition-integration.md) · [Update polarity](update-availability.md)
 
 ## Version and input frame
 
-The [v1.5.1 NIP/CET/EET note](../measures/originals/master-suite-v1-5-5/NIP_CET_EET_Method_v1_5_1.md) gives the conceptual relationships. The equations below reproduce [Formula and Module Report v1.0, sections 16–19 and 28–30](../collections/public-docs/Formula_Module_Report_v1_0/PRAYCG_Formula_Module_Report_v1_0.md), whose stated scope is Master Comprehensive Suite v1.5.5. They are historical method definitions, not a claim that every branch in the proposed Public Alpha 11.2.1 code uses every displayed term.
+The [v1.5.1 NIP/CET/EET note](../measures/originals/master-suite-v1-5-5/NIP_CET_EET_Method_v1_5_1.md) gives the conceptual relationships. The equations below reproduce [Formula and Module Report v1.0, sections 16–19 and 28–30](../archive/collections/public-docs/Formula_Module_Report_v1_0/PRAYCG_Formula_Module_Report_v1_0.md), whose stated scope is Master Comprehensive Suite v1.5.5. They are historical method definitions, not a claim that every branch in the proposed Public Alpha 11.2.1 code uses every displayed term.
 
 Inputs are synchronized feature time series, branch/anchor windows, quality and timing information, and media/cue regressors when supplied. `rz` is robust standardization against a declared reference, `clip_plus(x)=max(0,x)`, and `ell` is the declared integration lag. The report specifies `alpha=beta=1` for NIP, but leaves the component weights and lag symbolic in these equations. Reproduction requires the versioned implementation/configuration that resolves them.
 

@@ -1,0 +1,416 @@
+GAMMA SCALPEL: SEPARATE EYE/MUSCLE RISK, INTACT-WINDOW SCREEN
+28 November 2026 | Development, frozen candidate, held-fit-out comparison
+
+ASSESSMENT
+
+The requested screen has been developed and tested. It preserves more injected
+bursts in several MMV comparisons and reduces eye activity, but it does NOT yet
+meet the goal of better signal preservation without more remaining artifact.
+Amplitude recovery changes are much smaller than burst-count changes. Some
+measured muscle endpoints rise even while every predicted-risk budget is met.
+EESM19 also loses nine 53.75 Hz bursts at the primary quota. Keep the existing
+frozen rule as the reference; this candidate remains experimental.
+
+No candidate passed every predeclared development qualification. The chosen
+candidate was the least-violating option under the fixed fallback criterion,
+then frozen before held-out extraction/scoring. It was not rescued or replaced
+after viewing test outcomes. These are results of a development experiment,
+not a successful validation or a claim about spontaneous meaning gamma.
+
+WHAT WAS BUILT AND FROZEN
+
+Selection uses six scalp channels: F3, C3, O1, F4, C4, O2. Four separately fitted
+heads predict eye, chin, neck and forearm reference burden. These are bounded
+predictions of within-record relative amplitude rank, not probabilities that a
+window contains an artifact and not calibrated absolute microvolt estimates.
+Chin, neck and forearm are not collapsed into one interchangeable muscle label.
+
+The original baseline B is the line-excluded 2.5 Hz muscle screen plus the
+previously frozen revised ocular term (weight 0.1). Its model and ocular rule
+files remain byte-identical. The full-native-record frontal 1–15 Hz filter,
+finite-run handling, odd padding of 27 samples, original quality gates, line
+policy and identity tie breaks remain unchanged.
+
+The new eye head uses F3/F4 filtered peak-to-peak ranks, their maximum rank,
+median-centered log maximum and left/right log ratio. The selected muscle
+representation combines the original 54 gamma features with 12 high-frequency
+anchors (60–80 and 80–95 Hz at six scalp sites). Gamma is 30–55 Hz with
+47.5 <= f < 52.5 Hz omitted. No target carrier-specific band protection is used.
+
+Training combines original and gamma-augmented development recordings, with
+unchanged reference labels and a paired-logit stability penalty. The selected
+penalty is eta=10, ridge=0.03. Four development augmentation views span seven
+carriers, several amplitudes, durations and scalp patterns; exact test carriers
+38.75/53.75 Hz are excluded. The eye head trains on original recordings only.
+
+At each equal-duration quota, the selector can exchange complete original
+2-second windows. It constrains both the sum and squared sum of EACH predicted
+risk to be no greater than the frozen baseline's selection, then minimizes
+mean predicted risk. Actual EOG, EMG, eye-tracker events, known burst locations
+and measured amplitude errors do not enter this selection objective/budget.
+References determine common evaluation support and are scored afterward.
+This is distinct from the previous truth-informed feasibility oracle.
+Accepted EEG waveforms are unchanged: no holes, interpolation or stitching.
+
+DEVELOPMENT AND DATA SEPARATION
+
+Development: EESM19 sub001–008 and MMV S01–03, 11 people and 14 recordings.
+Leave-one-person-out fitting excludes that person from labels, normalization
+and the augmentation penalty; the baseline also uses archived development
+folds. Nine representation/penalty candidates were compared on development
+36.25/43.75 Hz injections and original artifact measurements.
+
+Final labeled training windows: eye 1,150 from 11 people; chin 819 from seven
+EESM people; neck 216 and forearm 169 from only THREE MMV people each. The very
+small MMV muscle training group is a major transportability limitation.
+
+The selected gamma_hf_eta10 candidate failed development qualification because
+EESM high-chin fraction rose 0.170043 -> 0.172727 and MMV forearm amplitude rose
+4.903189 -> 4.914924 µV (averaged over original/two injected states within people).
+The fixed least-violation criterion selected it anyway for experimental testing.
+See DEVELOPMENT_CANDIDATES.csv and DEVELOPMENT_QUALIFICATION.csv for all options.
+
+Evaluation people were held out of model FITTING, but most recordings had been
+examined in preceding Gamma Scalpel studies. They are reused evaluations, not
+untouched confirmation: EESM primary n=9, MMV reused n=13 / 25 sessions. The
+feature archive contains 38 usable recordings, including EESM017/018 that do
+not meet primary eye/chin reference coverage. EESM011 has no scalp-qualified
+time; MMV13 session1 remains excluded for the prior eye-event alignment mismatch.
+Missing, line-dominated or ungraded references are not treated as clean.
+
+S17 sessions2/4 were preselected as additional previously unanalysed SSVEP
+recordings, acquired to USB and first analysed after the candidate freeze.
+Earlier S17 sessions1/3 were the wrong task, so this is a new SSVEP-recording
+check in ONE participant, not an entirely unencountered participant identity.
+All six downloaded files (103,656,494 bytes) match official MD5 plus archived
+SHA256. They are on D:\PRAYCG_Public_Datasets\MMV\V3.
+
+TEST DEFINITIONS
+
+Primary injections: a centered 1-second Hann-envelope sinusoid, 2 µV peak
+carrier scale at O1/O2, 38.75 or 53.75 Hz; same assigned locations/phases in
+both arms. One location per roughly three chronological qualified windows.
+Every accepted burst retains its full 2-second window and the complete burst.
+Retain 75% of the same common eligible time per recording, rounded identically.
+Secondary quotas are 50%/90%; amplitudes 0.5/5 µV, 0.5-second bursts and a right-
+biased scalp pattern were fixed in advance. No test-outcome tuning occurred.
+
+Amplitude readout is the existing weighted sinusoid/intercept/trend fit,
+normalized to the known envelope response. Success requires retention AND
+amplitude within 20% of the injected scale. Rejected bursts count as failures
+in the all-assigned success rate. O1 and O2 are both reported. This measures
+recovery in real EEG containing a known additive burst; it does not identify
+the unknown endogenous neural component. Conditional error is evaluated only
+on retained bursts and can change because different bursts were selected.
+
+Sessions are pooled within people; reported percentages and artifact means
+weight people equally. Counts/seconds are pooled. Their ratios can therefore
+differ from displayed percentages. Descriptive 95% paired participant-bootstrap
+intervals use 20,000 resamples; they are not equivalence/noninferiority tests.
+No population interval is reported for S17 n=1. No multiplicity-confirmatory
+claim is made from this reused exploratory analysis.
+
+PRIMARY BURST AND AMPLITUDE RESULTS
+
+        cohort       support  freq_hz        screen  participants  seconds  n_assigned  n_survive  survival_pct  H_accuracy_pct  O2_accuracy_pct  H_mae_uv
+   EESM_reused         joint    38.75      B_frozen             9     1762         390        275       69.2475         22.7138          21.5476    0.8950
+   EESM_reused         joint    38.75 separate_risk             9     1762         390        283       71.5340         23.7873          19.8721    0.8754
+   EESM_reused         joint    53.75      B_frozen             9     1762         390        299       76.9848         28.1621          27.2339    0.7629
+   EESM_reused         joint    53.75 separate_risk             9     1762         390        290       73.3470         26.6471          24.9370    0.7460
+    MMV_reused         joint    38.75      B_frozen            13     1286         278        191       68.9861         26.5548          24.8603    0.7557
+    MMV_reused         joint    38.75 separate_risk            13     1286         278        215       77.3019         26.8460          24.4942    0.8659
+    MMV_reused         joint    53.75      B_frozen            13     1286         278        202       72.5965         32.2944          33.9857    0.6632
+    MMV_reused         joint    53.75 separate_risk            13     1286         278        219       78.5850         33.4556          34.4627    0.7129
+    MMV_reused joint_forearm    38.75      B_frozen            13      734         171        124       74.0058         30.0089          23.2105    0.7581
+    MMV_reused joint_forearm    38.75 separate_risk            13      734         171        134       78.1593         30.5225          23.0076    0.7926
+    MMV_reused joint_forearm    53.75      B_frozen            13      734         171        132       78.7748         33.4823          38.1310    0.7371
+    MMV_reused joint_forearm    53.75 separate_risk            13      734         171        136       80.4904         33.6743          37.9567    0.7568
+MMV_unseen_S17         joint    38.75      B_frozen             1      106          24          9       37.5000         25.0000          25.0000    0.2801
+MMV_unseen_S17         joint    38.75 separate_risk             1      106          24         16       66.6667         37.5000          37.5000    0.2906
+MMV_unseen_S17         joint    53.75      B_frozen             1      106          24         12       50.0000         41.6667          41.6667    0.2793
+MMV_unseen_S17         joint    53.75 separate_risk             1      106          24         15       62.5000         41.6667          45.8333    0.2881
+MMV_unseen_S17 joint_forearm    38.75      B_frozen             1       24           7          4       57.1429         14.2857          28.5714    0.4291
+MMV_unseen_S17 joint_forearm    38.75 separate_risk             1       24           7          4       57.1429         14.2857          28.5714    0.4291
+MMV_unseen_S17 joint_forearm    53.75      B_frozen             1       24           7          4       57.1429         42.8571          42.8571    0.2112
+MMV_unseen_S17 joint_forearm    53.75 separate_risk             1       24           7          4       57.1429         42.8571          42.8571    0.2112
+
+MMV with BOTH muscle references provides the clearest joint comparison:
+734 retained seconds in each arm, 171 assigned bursts, 13 reused people.
+38.75 Hz: 124 -> 134 bursts; equal-person gain +4.154 percentage points
+(95% descriptive interval +0.529 to +8.232). O1 all-assigned amplitude success
+only 30.009 -> 30.523% (+0.514 points; interval -0.733 to +1.846).
+53.75 Hz: 132 -> 136 bursts; gain +1.716 points (-1.205 to +5.186).
+O1 success 33.482 -> 33.674% (+0.192 points; -2.126 to +2.776).
+Pooled accurate O1 burst counts are 49 -> 50 and 48 -> 48, respectively.
+Conditional O1 absolute error rises 0.7581 -> 0.7926 µV and 0.7371 -> 0.7568 µV.
+More retained bursts therefore do not imply substantially better amplitude
+reconstruction. O2 success also shows no consistent gain in this common pool.
+
+EESM19: 1,762 retained seconds, 390 assigned bursts, nine reused people.
+38.75 Hz: 275 -> 283 bursts; O1 success 22.714 -> 23.787%.
+53.75 Hz: 299 -> 290 bursts; O1 success 28.162 -> 26.647%.
+The equal-person survival change at 53.75 Hz is -3.638 points, descriptive
+interval -7.463 to -0.557. There is no consistent two-frequency improvement.
+
+The larger MMV eye/neck pool retains 1,286 seconds and 278 assigned bursts:
+191 -> 215 at 38.75 Hz and 202 -> 219 at 53.75 Hz. This larger pool cannot
+support a full forearm-artifact comparison on the same seconds. Use the
+joint_forearm rows above for conclusions involving both muscles.
+
+KNOWN INJECTED ENERGY AND SHAM COMPOSITION
+
+        cohort       support  freq_hz        screen  energy_total  energy_kept  energy_pct  known_uv2_per_retained_second
+   EESM_reused         joint    38.75      B_frozen      291.9150     205.8375     69.2475                         0.1168
+   EESM_reused         joint    38.75 separate_risk      291.9150     211.8255     71.5340                         0.1202
+   EESM_reused         joint    53.75      B_frozen      291.9150     223.8015     76.9848                         0.1270
+   EESM_reused         joint    53.75 separate_risk      291.9150     217.0650     73.3470                         0.1232
+    MMV_reused         joint    38.75      B_frozen      208.2915     143.1068     68.9861                         0.1113
+    MMV_reused         joint    38.75 separate_risk      208.2915     161.0887     77.3019                         0.1253
+    MMV_reused         joint    53.75      B_frozen      208.2915     151.3485     72.5965                         0.1177
+    MMV_reused         joint    53.75 separate_risk      208.2915     164.0857     78.5850                         0.1276
+    MMV_reused joint_forearm    38.75      B_frozen      128.1217      92.9070     74.0058                         0.1266
+    MMV_reused joint_forearm    38.75 separate_risk      128.1217     100.3995     78.1593                         0.1368
+    MMV_reused joint_forearm    53.75      B_frozen      128.1217      98.9010     78.7748                         0.1347
+    MMV_reused joint_forearm    53.75 separate_risk      128.1217     101.8980     80.4904                         0.1388
+MMV_unseen_S17         joint    38.75      B_frozen       17.9820       6.7432     37.5000                         0.0636
+MMV_unseen_S17         joint    38.75 separate_risk       17.9820      11.9880     66.6667                         0.1131
+MMV_unseen_S17         joint    53.75      B_frozen       17.9820       8.9910     50.0000                         0.0848
+MMV_unseen_S17         joint    53.75 separate_risk       17.9820      11.2388     62.5000                         0.1060
+MMV_unseen_S17 joint_forearm    38.75      B_frozen        5.2448       2.9970     57.1429                         0.1249
+MMV_unseen_S17 joint_forearm    38.75 separate_risk        5.2448       2.9970     57.1429                         0.1249
+MMV_unseen_S17 joint_forearm    53.75      B_frozen        5.2448       2.9970     57.1429                         0.1249
+MMV_unseen_S17 joint_forearm    53.75 separate_risk        5.2448       2.9970     57.1429                         0.1249
+
+Energy is the known injected O1 waveform's integral (µV²·s), not recovered
+clean neural power. A fixed full-burst amplitude means retaining more bursts
+retains more known energy; it does not itself establish amplitude fidelity.
+
+Screen choices also differ before injection. On the MMV both-muscle pool,
+assigned locations retained in unmodified/sham EEG are 133 for baseline and
+139 for the new screen. After 38.75 Hz injection, baseline loses 12 of its
+sham-retained locations and gains 3; new loses 11 and gains 6. At 53.75 Hz,
+baseline loses 1 and new loses 3, with no gains. Some absolute survival advantage
+therefore reflects the original window composition, not resistance to injection.
+For EESM sham counts are 303 vs 289; new is less perturbed by injections, yet
+still ends with fewer 53.75 Hz bursts. SHAM_RELATIVE_LOSS.csv preserves this split.
+
+REMAINING ARTIFACT AT EQUAL RETAINED DURATION
+
+Both screens retain equal amounts of time but can choose different windows.
+Within each screen, eye/muscle measures use its selected common-support time;
+the both-muscle pool has both muscle and eye references on those intervals.
+
+EOG is maximum low-pass eye peak-to-peak amplitude. Muscle endpoints are the
+inherited line-qualified, line-excluded reference RMS measures; EESM uses
+qualified chin differences, MMV independent neck and forearm channels. High
+fractions are relative within-record flags, not absolute artifact-free labels.
+Tracker events measure blink/saccade occurrence/duration, not whether every eye
+movement contaminates gamma. Lower references are evidence of lower measured
+exposure, not proof that all EEG artifact is removed.
+
+        cohort       support  freq_hz        screen   eye_uv  chin_uv  neck_uv  forearm_uv  eye_high_frac  neck_high_frac  forearm_high_frac  tracker_any_blink  tracker_any_saccade
+   EESM_reused         joint    38.75      B_frozen 220.3551   4.9408      NaN         NaN         0.2107             NaN                NaN                NaN                  NaN
+   EESM_reused         joint    38.75 separate_risk 211.2867   4.9227      NaN         NaN         0.1973             NaN                NaN                NaN                  NaN
+   EESM_reused         joint    53.75      B_frozen 219.5705   4.9321      NaN         NaN         0.2079             NaN                NaN                NaN                  NaN
+   EESM_reused         joint    53.75 separate_risk 209.8455   4.9065      NaN         NaN         0.1924             NaN                NaN                NaN                  NaN
+    MMV_reused         joint    38.75      B_frozen 264.7485      NaN  17.2228      9.5377         0.2236          0.2460             0.2449             0.3953               0.7016
+    MMV_reused         joint    38.75 separate_risk 243.3356      NaN  17.2421      9.4670         0.1857          0.2466             0.2411             0.3664               0.6826
+    MMV_reused         joint    53.75      B_frozen 265.3186      NaN  17.1308      9.5966         0.2236          0.2460             0.2432             0.3982               0.7002
+    MMV_reused         joint    53.75 separate_risk 244.0871      NaN  17.1555      9.5523         0.1849          0.2404             0.2508             0.3693               0.6883
+    MMV_reused joint_forearm    38.75      B_frozen 278.1186      NaN  17.4828      9.7597         0.2110          0.2467             0.2436             0.4188               0.7004
+    MMV_reused joint_forearm    38.75 separate_risk 269.6343      NaN  17.4886      9.7957         0.1938          0.2484             0.2459             0.4072               0.6986
+    MMV_reused joint_forearm    53.75      B_frozen 278.1550      NaN  17.3098      9.7508         0.2062          0.2389             0.2444             0.4167               0.7019
+    MMV_reused joint_forearm    53.75 separate_risk 269.7357      NaN  17.2831      9.7886         0.1871          0.2330             0.2519             0.4058               0.7021
+MMV_unseen_S17         joint    38.75      B_frozen 612.2193      NaN   9.8676     19.6617         0.2453          0.2642                NaN             0.6415               0.7547
+MMV_unseen_S17         joint    38.75 separate_risk 529.2098      NaN  10.7762     18.3240         0.1321          0.3019                NaN             0.5472               0.7358
+MMV_unseen_S17         joint    53.75      B_frozen 587.9023      NaN  10.0488     16.5406         0.2264          0.3019                NaN             0.6038               0.7547
+MMV_unseen_S17         joint    53.75 separate_risk 526.4579      NaN  10.7561     18.3309         0.1698          0.2830                NaN             0.5283               0.7170
+MMV_unseen_S17 joint_forearm    38.75      B_frozen 596.9694      NaN  15.6865     18.3309         0.2500          0.3333                NaN             0.6667               0.8333
+MMV_unseen_S17 joint_forearm    38.75 separate_risk 596.9694      NaN  15.6865     18.3309         0.2500          0.3333                NaN             0.6667               0.8333
+MMV_unseen_S17 joint_forearm    53.75      B_frozen 596.9694      NaN  15.6865     18.3309         0.2500          0.3333                NaN             0.6667               0.8333
+MMV_unseen_S17 joint_forearm    53.75 separate_risk 596.9694      NaN  15.6865     18.3309         0.2500          0.3333                NaN             0.6667               0.8333
+
+In reused MMV with both muscles, eye amplitude falls about 3.05% / 3.03%.
+Forearm amplitude rises about 0.37% / 0.39%; high-forearm fractions also rise.
+Neck mean changes are approximately +0.03% / -0.15%. Forearm paired intervals
+include both improvement and worsening (38.75 Hz +0.03598 µV, interval -0.04020
+to +0.12017; 53.75 Hz +0.03779 µV, interval -0.04664 to +0.13465). These data
+do not establish either a true population increase or artifact noninferiority.
+They do fail to demonstrate the requested joint improvement.
+
+To keep the comparison aligned with the previous feasibility benchmark, the
+exact new primary selections were also scored on its archived full-record
+filtered reference energy, 100 ms high-activity exposure, disjoint 60–200 Hz
+muscle measures and timing-expanded eye events. This secondary analysis covers
+the same nine EESM and seven late-MMV people as that benchmark. All 66 archived
+baseline selections reproduce exactly; no new oracle selection was made.
+
+         cohort       support  freq_hz        screen  participants  seconds  eog_rms_uv  emg_rms_uv  forearm_rms_uv  emg60_rms_uv  forearm60_rms_uv  emg_high_time_pct  forearm_high_time_pct
+    EESM_reused         joint    38.75      B_frozen             9     1762     52.2047      4.9908             NaN        2.5650               NaN            17.7280                    NaN
+    EESM_reused         joint    38.75 separate_risk             9     1762     47.5872      5.1116             NaN        2.6011               NaN            16.9282                    NaN
+    EESM_reused         joint    53.75      B_frozen             9     1762     49.6641      5.0515             NaN        2.6082               NaN            17.3553                    NaN
+    EESM_reused         joint    53.75 separate_risk             9     1762     47.6089      4.9839             NaN        2.5627               NaN            17.0562                    NaN
+MMV_late_reused         joint    38.75      B_frozen             7      678     30.3817     17.2622             NaN        6.6671               NaN            24.4800                    NaN
+MMV_late_reused         joint    38.75 separate_risk             7      678     28.5728     17.2589             NaN        6.6787               NaN            24.4483                    NaN
+MMV_late_reused         joint    53.75      B_frozen             7      678     30.6473     17.2589             NaN        6.6736               NaN            24.5871                    NaN
+MMV_late_reused         joint    53.75 separate_risk             7      678     28.7808     17.2562             NaN        6.6653               NaN            24.3415                    NaN
+MMV_late_reused joint_forearm    38.75      B_frozen             7      418     30.7754     17.6672         10.2162        6.7720            7.4020            24.5803                24.4279
+MMV_late_reused joint_forearm    38.75 separate_risk             7      418     30.3460     17.6681         10.2694        6.7629            7.4528            24.6782                24.9863
+MMV_late_reused joint_forearm    53.75      B_frozen             7      418     30.8541     17.6671         10.2352        6.7734            7.4236            24.7066                24.7506
+MMV_late_reused joint_forearm    53.75 separate_risk             7      418     30.2439     17.6521         10.2890        6.7584            7.4717            24.6464                24.9870
+
+This exposes an additional limitation obscured by average window amplitude:
+at EESM38.75 Hz, continuous chin RMS rises 4.9908 -> 5.1116 µV (+2.42%), despite
+the lower mean of the original window-level chin measure. Disjoint chin RMS
+also rises 2.5650 -> 2.6011. On late-MMV both-muscle time, forearm RMS rises
+10.2162 -> 10.2694 and 10.2352 -> 10.2890 µV; disjoint forearm RMS rises too.
+The prediction constraints do not reproduce the oracle's measured constraints.
+Endpoint-specific tails and energy remain necessary checks.
+
+ADDITIONAL S17 RECORDINGS: SMALL TRANSFER CHECK
+
+On 106 seconds with eye/neck references, 24 assigned bursts:
+38.75 Hz survival 9 -> 16; O1 amplitude success 25.0 -> 37.5%.
+53.75 Hz survival 12 -> 15; O1 success unchanged at 41.67%.
+Eye amplitude falls 612.22 -> 529.21 and 587.90 -> 526.46 µV, but neck RMS
+rises 9.8676 -> 10.7762 (+9.21%) and 10.0488 -> 10.7561 (+7.03%).
+On the much smaller BOTH-muscle support (24 seconds, seven assigned bursts),
+both screens select the same time and preserve 4/7 bursts at each frequency.
+There is no observed joint-preservation gain on that full-reference support.
+This is one person's recording transfer, not population validation.
+
+PREDICTION TRANSPORT AND SENSITIVITY
+
+Post-test descriptive correlations, unmodified EEG only: rank correlation of
+each prediction with its independent reference, averaged within person then
+across people. Reference-specific qualified time is used; this diagnostic's
+denominators differ from the primary joint pools. It does not retune the model.
+
+        cohort    head  participants  mean_within_record_rho
+   EESM_reused    chin             9                  0.3594
+   EESM_reused     eye            11                  0.5293
+    MMV_reused     eye            13                  0.5530
+    MMV_reused forearm            12                  0.0144
+    MMV_reused    neck            13                  0.0013
+MMV_unseen_S17     eye             1                  0.7985
+MMV_unseen_S17 forearm             1                 -0.0110
+MMV_unseen_S17    neck             1                  0.0934
+
+Eye predictions retain useful rank association. Chin is weaker. MMV neck and
+forearm associations average near zero: the key failure is muscle prediction
+transport, not a failure of the integer selector to meet its predicted budgets.
+Only three people supplied MMV muscle training labels. EESM chin and MMV muscle
+sites cannot be assumed interchangeable. Relative-rank calibration also does
+not directly constrain absolute energy or rare large artifact bursts.
+
+Prespecified sensitivities do not show a universal benefit. At 75%, 0.5 µV
+EESM bursts lose 18/15 counts at the two carriers; 5 µV bursts gain 74/41.
+MMV both-muscle 5 µV bursts gain 23/19 with lower measured mean eye/neck/forearm
+amplitude, a promising regime rather than a general result. For 0.5-second
+2 µV MMV bursts, counts gain 5/5 but O1 amplitude-success changes are near zero.
+At 50%, primary MMV bursts gain 19/10 with all three mean reference amplitudes
+lower; at 90%, gain 4/4 with mean amplitudes lower but some amplitude success
+loss. These secondary results do not justify choosing a new quota after testing.
+Full values and paired intervals are in TEST_GROUPS.csv and TEST_CONTRASTS.csv.
+
+NATIVE RESPONSE CHECK (SECONDARY, NOT GAMMA)
+
+Unmodified MMV 8–11 Hz flicker fundamental, independently gaze-qualified targets,
+equal 75% time within target frequency. This is a secondary response-preservation
+check and is not a driven 40 Hz or spontaneous gamma experiment.
+
+        cohort       support        screen  participants  seconds  native_uv2  native_paired_uv2  baseline_uv2  strength_pct
+    MMV_reused         joint      B_frozen            13     1108     0.43563            0.41566       0.42849     101.66671
+    MMV_reused         joint separate_risk            13     1108     0.46347            0.42029       0.42849     108.16178
+    MMV_reused joint_forearm      B_frozen            13      624     0.48385            0.45832       0.53441      90.53932
+    MMV_reused joint_forearm separate_risk            13      624     0.49311            0.44603       0.53441      92.27196
+MMV_unseen_S17         joint      B_frozen             1       64    -0.03128           -0.02661      -0.02355           NaN
+MMV_unseen_S17         joint separate_risk             1       64    -0.03128           -0.02661      -0.02355           NaN
+MMV_unseen_S17 joint_forearm      B_frozen             1       12    -0.04146            0.05231      -0.04146           NaN
+MMV_unseen_S17 joint_forearm separate_risk             1       12    -0.04146            0.05231      -0.04146           NaN
+
+Reused MMV both-muscle fundamental excess rises 0.48385 -> 0.49311 µV², but
+the paired-target/control excess falls 0.45832 -> 0.44603 µV². These are mixed
+native preservation checks. S17 selections are unchanged and its mean target
+excess is negative; no positive response ratio is reported. Weak measured
+responses were not excluded by a response-strength threshold.
+
+VERIFICATION AND REPRODUCIBILITY
+
+Model SHA256: 42c6fb6f80eb2d5ae0db102390a76ff52a7d828b0dad41a053c0c7ad1e55efbf
+Independent checks: 396 fold-head exclusions; 2013 equal-quota paired selections; no selected post-injection quality failures.
+Raw waveform replay: 6 recordings, 44 burst conditions, 1620 amplitude estimates.
+Independent Fourier/scaling equations, native frontal filtering, label ranks,
+fit gradients, saved predictions, reference sums, pooling and paired bootstrap
+intervals reproduce. All predicted risk/squared-risk budgets pass. There were
+two verified fallbacks to baseline out of 2,013 selection problems, both in
+MMV15 session3 0.5 µV/38.75 Hz sensitivity at 50%; no primary fallback. A solver
+returned a candidate outside strict verification tolerance, so baseline was used.
+USB file sizes, official MD5 and SHA256 all verify. Frozen baseline, new model,
+plan and fitting/extraction code hashes match the before-test receipt.
+
+The comparison also reproduces the prior feasibility baseline counts exactly:
+late-MMV both-muscle 68/71 and EESM275/299. New late-MMV counts are 74/73, below
+the prior artifact oracle81/82 and signal-guarded oracle76/81. Those oracles
+use unavailable truth and define possible headroom, not achievable validation.
+
+WHAT THIS DEVELOPS IN GAMMA SCALPEL THEORY
+
+1. Separate eye/muscle models plus intact-window exchange are operationally
+   possible without cutting the waveform. Avoiding internal masks removes the
+   specific gap-induced reconstruction issue, but does not solve identification.
+2. The eye head generalizes more successfully than the MMV muscle heads here.
+   'Artifact risk' should remain a vector of endpoint-specific predictions,
+   with explicit uncertainty and measured validation at each muscle site.
+3. Predicted-risk constraints are not measured-artifact guarantees. Relative
+   rank means, squared predicted risks, actual RMS energy and high-activity time
+   must not be treated as equivalent quantities.
+4. Burst retention, injection-induced selection changes, amplitude recovery,
+   energy per retained second and total retained energy answer different
+   questions. This experiment benefits some of them without satisfying all.
+5. This work concerns contamination control and preservation. It supplies no
+   new evidence distinguishing meaning gamma from task gamma in PRAYCG.
+
+SUGGESTED NEXT DEVELOPMENT STEP
+
+Keep this candidate frozen and preserve the current baseline. First use the
+archived per-head predictions and errors to characterize muscle calibration
+failure by site, participant and recording, separating label/energy mismatch
+from spectral-feature failure. That is diagnosis, not another validation claim.
+
+For the next candidate, expand the muscle-development population with more
+independently synchronized, line-qualified EEG/neck/forearm or facial EMG, then
+learn site-specific magnitude and high-activity/energy predictions in addition
+to relative rank. Use participant-wise calibration and uncertainty; default to
+the baseline where muscle-risk uncertainty is too high to justify an exchange.
+Do not select new thresholds or quotas using these held-out outcomes. Reserve
+additional unexamined people/recordings for a new frozen comparison.
+
+Before testing that next model, predeclare acceptable artifact margins (or keep
+the strict no-increase target), the amplitude-success criterion and which
+artifact endpoints must all pass. Include at least two carrier frequencies,
+weak and strong bursts, both occipital sites, sham-relative selection loss,
+full-record energy/tails, independent eye events and native positive responses.
+The next decisive improvement is reliable muscle-risk prediction across people,
+not another increase in selector complexity. Meaning/task applications should
+follow joint preservation/artifact validation rather than precede it.
+
+OUTPUTS
+
+REPORT.txt / SEPARATE_RISK_RESULTS.png: human-readable assessment and figure.
+PLAN.txt / PRETEST_RECEIPT.json / FROZEN_SCREEN.json: protocol and fixed model.
+DEVELOPMENT_CANDIDATES.csv / DEVELOPMENT_QUALIFICATION.csv / FOLD_MODELS.json.
+PRIMARY_TABLE.csv / PRIMARY_CONTRASTS.csv: primary results and paired intervals.
+TEST_GROUPS.csv / TEST_PARTICIPANTS.csv / TEST_RECORD_RESULTS.csv: all outcomes.
+TEST_SELECTED_WINDOWS.csv.gz / TEST_PREDICTIONS.csv.gz: auditable decisions.
+MATCHED_ENDPOINT_*.csv: previous feasibility endpoints on these exact selections.
+SHAM_RELATIVE_LOSS.csv / RISK_DIAGNOSTICS*.csv / NATIVE_*.csv: diagnostics.
+QA_SELECTION.json / QA_WAVEFORM.json / QA_MATCHED_ENDPOINTS.json: checks.
+COMPLETION.json: final output integrity manifest, generated after visual review.
+
+Public MMV source and acquisition description:
+https://www.nature.com/articles/s41597-024-03729-8
+Official public release:
+https://www.scidb.cn/en/detail?dataSetId=270bcdeaab0c48adb8eee700479daafd
+The six-file USB receipt is S17_DOWNLOAD_RECEIPT.json. No paper or GitHub
+publication has been changed by this experiment.

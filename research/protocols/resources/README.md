@@ -13,4 +13,4 @@ These preserved resources support preparation, documentation, and quality checks
 | [Runner v2.0 documentation](../originals/runner-v2-0/) | Task, self-report, protocol addendum, and version notes |
 | [Runner v1.8B documentation](../originals/runner-v1-8b/) | Earlier runner documentation retained for historical context |
 
-Check compatibility with the chosen protocol and software release before using a template. Resource preservation does not turn a prospective template into a completed study. For material moved from a former path, use the [original-file locator](../../../docs/reorganization/original-file-index.md).
+Check compatibility with the chosen protocol and software release before using a template. Resource preservation does not turn a prospective template into a completed study. For material moved from a former path, use the [research archive](../../archive/README.md).

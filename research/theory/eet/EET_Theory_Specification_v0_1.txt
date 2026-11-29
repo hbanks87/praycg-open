@@ -1,0 +1,149 @@
+EET Theory Specification
+Version 0.1 | 28 November 2026
+
+EET proposes that an experience can leave a measurable component of its associated physiological response active after external presentation ends, or that this component can return during subsequent stimulus-absent periods. Its strength, duration, episode specificity, and relationship to later interpretation are distinct predictions.
+
+The primary preserved property in this specification is a component along the direction of an episode-associated departure from the person's pre-exposure state, expressed in a fixed calibrated feature space. Its amplitude may diminish, increase, or recur. Episode identity requires additional evidence that the preserved component distinguishes that experience from comparable alternatives.
+
+The historical measurement is named Endogenous Echo Tracking. Translation names the proposed extension in which post-experience activity predicts a specified change in understanding, response, or behavior. Version 0.1 develops that extension alongside persistence and recurrence. The corrected Contact and Field findings supply its present empirical starting point. [1–4]
+
+1  What an echo preserves
+
+An episode template represents the multivariate response associated with a declared experience window, relative to an independently estimated pre-exposure state. A candidate echo contains a positive component in that template's direction after exposure, above a declared pre-exposure and comparison-period benchmark. The feature space, scaling, baseline definition, and eligibility rules are fixed before validation.
+
+This definition permits changing response strength while retaining an identifiable relationship to the episode-associated response. A continuing general arousal response could satisfy the broad carryover prediction. Establishing episode-specific carryover additionally requires discrimination among episode templates and appropriate sensory, task, and state-history comparisons. A transformation extension requires a separately specified destination pattern and consequence.
+
+Physiological coordinates acquire an exposure association through their experimental timing and independently demonstrated response reliability. An episode-specific interpretation additionally requires independent discrimination among episodes. Names such as MeaningGamma or TSP express the intended construct and retain their version-specific formulas. Their names alone do not establish the psychological content of a rest pattern.
+
+The three participant-identified moments are retrospective positive examples. They have no supplied ordering of subjective intensity or exact subjective onset. Surrounding moments have unknown subjective meaning. The participant's roughly repeated washout ratings provide limited resolution for testing graded experiential differences. [2]
+
+2  Proposed measurement geometry
+
+Version 0.1 commits the primary hypothesis to episode-associated change from baseline. A proposed operational readout projects post-minus-pre change onto an independently defined episode-response direction. This is a new candidate measurement to evaluate. The corrected historical cosine scores remain a versioned empirical reference.
+
+Let x denote the declared feature vector. Let W apply fixed coordinate scales estimated from separate calibration data. Define q_j as W multiplied by the difference between the mean episode-j vector and its independent template-baseline vector. For each post-exposure window, define d(t) as W multiplied by the difference between that window and the pre-exposure evaluation vector. The proposed projection is the dot product q_j·d(t), divided by q_j·q_j.
+
+A positive projection estimates an episode-directed component of post-minus-pre displacement. Its magnitude is expressed relative to the episode template's displacement. A negative projection indicates displacement in the opposite direction. Near-zero or unreliable episode-template displacement makes the readout unavailable. A projection alone supplies no estimate of which psychological content generated it.
+
+Template construction, calibration, and pre-exposure evaluation use disjoint observations or a justified cross-fitting scheme. Subtracting the same noisy baseline from both the episode template and rest representation can create positive dependence. Pre-exposure false-positive rates and template reliability therefore require explicit evaluation.
+
+Feature selection should give each information family an intentional role. A candidate primary panel uses reliable primitive or regional coordinates with declared coverage. Including a composite together with its ingredients requires explicit weighting. The historical EET panels and NIP-removal sensitivities retain their original definitions for comparison. The exact candidate panel is selected using independent calibration and template reliability, then frozen before the validation rest data are examined. An episode-specific claim additionally requires held-out episode discrimination.
+
+This choice follows the theoretical commitment to change from the person's prior state. The sign of a preferred historical comparison supplies no criterion for choosing its geometry. Alternative absolute-profile and cosine measurements remain named secondary measurements. A change in normalization, included coordinates, or reference baseline creates a documented measurement version.
+
+3  Corrected empirical starting point
+
+The corrected records concern one participant, two recordings, and three retrospectively identified episodes. Contact R035 contains the encoded 83–115-second approach and father recognition, and the 287–299.1-second first-step exchange associated with the participant's billions-of-years interpretation. Field R050 contains the encoded 141.5–146.5-second first catch and downward look. These coordinates include each acquisition clip's lead-in. [1–3]
+
+Existing bridge logs recover the recorded-row correspondence. Field's first cumulative sample count was 500 samples earlier than the historical assumption, equivalent to 4.013938 seconds on the old affine fit. The recovered catch maps to old feature centers 146–150 and lies within the broader historical A6 EET template. Contact's recovered labels change by approximately 0.22–0.33 seconds. Absolute display, transport, and audio latency remain partly unmeasured. Contact uses the documented transfer of its Control visual timing calibration to the other viewing branches. [1,3]
+
+The following values are Target-template cosine minus matched Control-template cosine to the SAME post-Target rest vector. They use each recording's historical EET feature panel. They are descriptive cosine differences.
+
+                                      Contact approach    Contact exchange    Field catch/look
+  Corrected native comparison              +0.576              +0.696              +0.689
+  Exclude local phase-crossing support      +0.587              +0.683              +0.708
+  Remove only NIP coordinate                +0.577              +0.693              +0.679
+  Baseline outer rescaling                  +0.354              -0.036              -0.203
+
+The positive native ordering survives NIP removal and the local phase-support check. Final-vector baseline rescaling reverses two direct comparisons. That rescaling retains inherited upstream normalization and composite construction. These observations motivate an explicit geometry commitment and an independent calibration test for the proposed new readout. [1,4]
+
+The corrected Target-over-Control contrast increases from the Baseline1 evaluation contrast by +2.081, +0.207, and +0.960 in the same episode order. Its change from post-Control rest is -0.206, +1.285, and +1.964. These are differences between similarity contrasts. The approach-associated Target-relative signature is already stronger in post-Control rest. The exchange and catch show a post-Target increase under the native recipe. Fixed condition order and repeated exposure remain relevant explanations. [1,4]
+
+Contact's historical NIP deliberately uses future theta, including across the Target-to-washout boundary. Requiring complete same-phase support leaves the late exchange unavailable. Dropping NIP has a small effect on its direct contrast, while dependencies among the remaining coordinates and inherited filtering continue. Artifact masking leaves too little data for some comparisons. Missing estimates carry an availability status. [1,4]
+
+The existing rest averages establish descriptive resemblance under stated settings. Persistence, intermittent recurrence, episode identity, and changes in understanding require the additional tests below. The projection proposed in section 2 has no fitted estimate in the corrected evidence table.
+
+4  Temporal reference and common test conditions
+
+Prospective tests define the stimulus-absent time origin from measured clip offset, with declared timing uncertainty. The corrected existing analyses use the recovered operational runner coordinates; physical display and transport latency remain incompletely calibrated. Their descriptive findings retain that timing qualification. The episode's own ending is a second time origin, also recorded with its uncertainty. The interval between episode ending and clip offset measures event recency. Contact recognition occurs much earlier in the clip than the late exchange, while Field catch has an intermediate delay to clip offset. A theory of decay must account for these different delays before comparing echo strength across episodes.
+
+The first eligible rest time is g, a guard determined from actual preprocessing support, timestamp uncertainty, and stimulus-delivery records. A prospective initial schedule uses g to g+30 seconds, g+30 to g+60, and g+60 to g+120. These are proposed fixed analysis intervals. All intervals are retained, including unavailable ones. The trajectory within them is analyzed at the resolution supported by acquisition and filtering.
+
+Templates contain only their declared source support. Candidate primary extraction uses local or explicitly bounded support, with complete separation between template observations and the tested rest observations. Future-looking composites require their actual dependency indices to be accounted for. Overlapping windows and shared baselines enter the dependence model. Independent sessions or participants determine inferential replication.
+
+Thresholds for continuity, return toward baseline, burst onset, and the smallest detectable effect are calibrated using independent baseline and known-signal sensitivity checks, then fixed. A weak result with insufficient sensitivity is inconclusive for the associated claim. A reliably measured failure of its declared prediction challenges that claim.
+
+5  Claims and decision criteria
+
+Claim 1  Exposure-associated carryover
+
+Prediction. After clip offset and the declared guard, the episode-directed component increases relative to independent pre-exposure evaluation. A Target-relative advantage also increases relative to post-Control and appropriate post-task rest when the hypothesis attributes that component specifically to Target exposure. Prior state and exposure history are included in the comparison.
+
+Support. A reproducible post-exposure increase on held-out recordings, preserved under fixed scaling and adequate source-support rules, supports physiological carryover. Comparable pre/post differences across counterbalanced conditions support attribution to exposure. The corrected exchange and Field catch provide descriptive examples of the predicted comparison under historical geometry.
+
+Challenge. Equivalent alignment before exposure, a stronger signature after a comparison condition, or prediction by generic recovery and state history without an episode-related increment challenges the Target-specific version. The Contact approach's stronger post-Control contrast is a current example of this attribution problem. The observed sign changes under alternative geometries expose measurement dependence and require a justified, frozen primary readout. Agreement across every alternative geometry is not a requirement for a theory whose measurement commitment has been independently justified.
+
+Current status. Positive descriptive post-Target comparisons exist. Exposure attribution is mixed, and the baseline-change readout remains a proposal.
+
+Claim 2  Persistence
+
+Prediction. An episode-associated component present near the end of viewing continues into eligible early rest, with a sustained elevation followed by a declared recovery tendency. A model that includes episode-to-offset delay predicts less remaining carryover for otherwise comparable episodes with longer delays. Any personal-relevance or familiarity moderation is specified before testing.
+
+Support. Continuous above-benchmark occupancy, reproducible across independent sessions, and a trajectory that improves prediction over baseline fluctuation and general recovery support persistence. The continuity criterion must exceed the temporal dependence imposed by the processing window.
+
+Challenge. A reliably measured return to baseline before offset followed only by later isolated excursions challenges continuous persistence for that episode. An equally good general-state recovery model, or loss of continuity after removing shared input support, challenges the proposed explanation. A failure to observe persistence after a long event-to-offset delay primarily constrains its duration.
+
+Current status. The corrected first30 and longer-rest summaries motivate trajectory tests. Their averages leave continuity and decay unresolved.
+
+Claim 3  Recurrence
+
+Prediction. Following an independently detectable interval near baseline, the episode-associated component rises again in temporally distinct excursions. Episode-specific recurrence additionally predicts greater evidence for the experienced template than for comparable alternatives during those excursions.
+
+Support. Repeated returns with calibrated onset and reset criteria, occurring more often or more strongly than expected from autocorrelated baseline and generic state models, support recurrence. After-rest reports that independently identify the episode provide a further predicted association.
+
+Challenge. Continuous elevation without an intervening reset favors the persistence account for that interval. Excursions reproduced by noise, smoothing, artifact indicators, or many unrelated templates challenge recurrence or its episode-specific extension. A mean cosine across rest supplies insufficient temporal information for this decision.
+
+Current status. Recurrence has no established event-level demonstration in the present EET results. Sequential replay would require an additional prediction about the order of distinguishable representations.
+
+Claim 4  Episode specificity and endogenous maintenance
+
+Prediction. After exposure, evidence increases preferentially for the experienced episode over comparably measured alternatives. The relationship remains after accounting for measured sensory offset, eye and muscle activity, breathing, task relief, and prior state. The experienced templates must first be distinguishable on independent observations.
+
+Support. Own-template selectivity that increases from pre-exposure rest and transfers to held-out episodes or sessions supports episode-specific carryover. Evidence during stimulus-absent periods, with documented source separation and alternative-explanation checks, supports an internally maintained or regenerated interpretation.
+
+Challenge. Similar advantages for unrelated or unexperienced templates, no independent template discrimination, or an account based on stable regional offsets challenges episode identification. A sensory aftereffect or task-recovery model that explains the result challenges the endogenous interpretation. Sparse covariate overlap or unavailable dedicated artifact measures leave that comparison unresolved.
+
+Current status. Matched Control and Override comparisons exist, with positive native contrasts and material geometry sensitivity. Selectivity among independently discriminable episodes and endogenous mechanism remain open. The corrected Field source mapping strengthens the event assignment while preserving those separate questions.
+
+Claim 5  Translation through a specified transformation or consequence
+
+Prediction. A declared after-state relates to a specified later change in interpretation, emotional response, memory, or behavior. A transformation hypothesis additionally predicts how an episode-associated representation changes into a distinguishable destination pattern. Its mapping and expected outcome are fixed using independent data before evaluation.
+
+Support. For a consequence claim, a frozen EET readout improves held-out prediction of an independently measured outcome beyond baseline response, initial understanding, and arousal. A transformation claim additionally requires a prespecified mapping that predicts a distinguishable destination pattern in held-out after-state data. For example, a theory of relational understanding could predict transfer of the episode's stated relational interpretation to a new vignette, scored by a predefined rubric. A brief account collected after rest can separately identify content that persisted or returned.
+
+Challenge. Failure of the declared directional transformation, no added outcome prediction under adequate sensitivity, or equal prediction from generic state changes challenges the particular translation claim. A mapping chosen after inspecting each rest period supplies no prospective test. A consequence measure sharing EET's physiological inputs supplies no independent outcome.
+
+Current status. The participant descriptions establish personally meaningful examples. The current recordings supply no independently tested mapping from EET to a changed interpretation or behavior.
+
+6  Competing explanations and the next decisive comparison
+
+The first prospective comparison tests the frozen episode-directed readout against general recovery, sustained task state, and stable individual feature profiles. It uses repeated episodes and balanced condition order, with pre-exposure rest and immediate rest after each condition. Comparable episodes span independently measured relevance and familiarity. Ratings are collected after the primary rest interval to avoid changing that interval through reporting.
+
+The primary outcome is a declared post-minus-pre episode-directed change. Episode specificity, persistence, recurrence, and translation each have their own prespecified outcome and comparison. Rest interruption can test a further causal prediction once its direction is specified, with interruption-related arousal and sensory effects measured alongside it.
+
+Template reliability, calibrated sensitivity, timing support, and coverage are established before an absence is interpreted theoretically. Repeated windows are modeled within session and participant. Feature selection, transformation parameters, thresholds, and any multiplicity correction are frozen before untouched evaluation data are used.
+
+EET's development contribution would be a reproducible account of which naturalistic experiences leave a persistent or recurring physiological component, how that component depends on prior state and personal relevance, and whether it predicts a declared later consequence. Published studies of pre/post pattern persistence, reactivation, and representational transformation supply comparison designs for those questions. [5–7]
+
+7  Evidence and version record
+
+Version 0.1 introduces the baseline-change preservation definition, a proposed projection readout, separate temporal claims, and claim-specific support and challenge criteria. The corrected historical cosine measurements retain their original feature definitions and evidence status. Proposed temporal thresholds, transformation parameters, and independent-outcome relationships require calibration and validation before an empirical version is declared.
+
+Local paths below are relative to C:\Users\hoytb\Desktop\5.6solPRAYCGSOURCE.
+
+[1] EET_Review_2026_11_14/scene_mapping_resolution/REPORT.txt. Corrected timing, comparisons, sensitivity results, source-support limits, and mapping assumptions.
+
+[2] TSP_Gamma_Review_2026_11_14/PROJECT_CONTEXT_UPDATE.txt and PARTICIPANT_MEANINGFUL_MOMENTS.txt. Participant episodes, retrospective-label scope, and the correction governing reuse of the earlier scene comparison.
+
+[3] EET_Review_2026_11_14/scene_mapping_resolution/contact/CONTACT_MAPPING_RESOLUTION.json and field/FIELD_MAPPING_RESOLUTION.json. Recorded-source correspondence, acquisition edition, and timing formulas.
+
+[4] EET_Review_2026_11_14/scene_mapping_resolution/eet_rerun/mapped_eet_comparisons.csv and audit/FINAL_MAPPING_AND_RERUN_AUDIT.txt. Complete numerical results and independent verification.
+
+[5] Tambini A and Davachi L. Persistence of hippocampal multivoxel patterns into postencoding rest is related to memory. PNAS, 2013. Pre/post task-pattern persistence and its relationship to later memory were studied with fMRI.
+https://pubmed.ncbi.nlm.nih.gov/24218550/
+
+[6] Huang Q and colleagues. Replay-triggered brain-wide activation in humans. Nature Communications, 2024. EEG-fMRI analyses found increased task-related reactivation during post-learning rest, with distinct tests of sequential replay.
+https://www.nature.com/articles/s41467-024-51582-5
+
+[7] Liu J and colleagues. Transformative neural representations support long-term episodic memory. Science Advances, 2021. Intracranial EEG analyses examined representational changes across encoding, maintenance, and retrieval in relation to memory.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC8500506/

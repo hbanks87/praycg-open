@@ -1,0 +1,110 @@
+NAST — OPENING REVIEW OF THE MEASURE AND EXISTING RESULTS
+14 November 2026
+Status: active review; opening assessment, not completed validation.
+
+NAST (Narrative Absorption State Transition) offers a testable question: can a combination of physiological changes distinguish entering narrative absorption from sensory capture and analytic task performance? The available sources define an exploratory proxy. The existing results preserve useful observations, but do not yet establish a validated detector of subjective absorption or its onset.
+
+The main issue is the connection between the proposed pattern and the actual decision rule. The documentation describes alpha suppression together with meaning-related activity and limited competing explanations. The general implementation instead thresholds a weighted sum. A large sum does not require all of those features to be present. Historical Contact and Field calculations also differ from the general NAST algorithm, so their results need separate interpretation.
+
+This opening review covers the specification, sampled packaged software, controlled calculation checks, saved-result reproduction, prior measurement audits and a bounded primary-literature comparison. It does not rerun the raw EEG pipeline or complete an all-recording validation. Original software, data and historical conclusions remain unchanged. The November 11 claim-by-claim reassessment provides the review approach; earlier decisions to park broad families are not treated as a fresh verdict on NAST. [S1–S3]
+
+What the measure proposes
+
+The NAST v0.1 document describes an EEG-proxy transition from idle/passive sensory processing into a sustained narrative-absorption candidate. It explicitly disclaims direct measurement of the fMRI-defined Default Mode Network. The stated contrasts are Baseline 1 to Control, Washout 1 to Target, and Washout 2 to Override. These compare each viewing condition with its own predecessor; they are not automatically matched Target-versus-Control effects. [S1]
+
+The general score is:
+
+  NAS_raw = .30 alpha_drop_z + .25 meaning_gamma_z + .25 tsp_z
+            + .10 api_a_z - .20 task_gamma_z
+            - .20 artifact_z - .10 visual_gamma_z
+
+  NAS_z = robust_z(NAS_raw)
+
+The inputs are normalized using the supplied recording. The robust transformation uses a median/MAD reference with a standard-deviation fallback; degenerate input can become zero. Alpha-drop compares overlap-weighted alpha in the preceding 10 seconds with alpha in the following 10 seconds, then standardizes that difference. It is a retrospective quantity, with additional temporal support inherited from the upstream feature windows. [S2]
+
+A candidate exceeds the 95th percentile of NAS_z in Baseline 1 plus Control, falls below the 90th percentile of artifact_z across the supplied run, and has a true validity flag. Without either named reference phase, the score threshold falls back to the whole run. A sustained candidate is a candidate with at least one additional candidate row in the inclusive interval [t, t+8 seconds] in the same phase; duplicate timestamps can count. Transition summaries separately compare the last 30 seconds of the predecessor with the first 30 seconds of the viewing phase. These three outputs—score, onset candidate and transition summary—answer different questions. [S2]
+
+The sampled AUL 1.10.0 NAST source is byte-identical to its counterpart in the locally available Public Alpha 11.10.0 archive. This identifies the reviewed packaged implementation, not every installed application or historical producer. PACKAGED_VERSION_CHECK.json records the comparison.
+
+The managed CAI adapter uses this NAST score but adds input-coverage checks and explicit adapters. It requires at least 70% reported coverage for meaning, TSP, alpha, task and artifact roles before derivation. Its automatic score is an input to another exploratory analysis, not an independently observed absorption state. The direct NAST worker's missing-input behavior should therefore not be attributed indiscriminately to every managed workflow. [S4]
+
+Findings that affect interpretation
+
+1. The weighted score does not enforce the proposed joint pattern. There is no separate requirement for positive alpha-drop or positive meaning/TSP change in the candidate rule. Signed task, artifact and visual terms can increase the score when they are below their reference centers. The transition description accepts an alpha decrease plus either meaning or TSP increase and does not first exclude dominant task activity. These choices are inspectable hypotheses, but the label alone is not evidence that the full narrative-specific pattern occurred. Controlled probes in IMPLEMENTATION_CHECKS.json test these behaviors; they are software counterexamples, not observations of a participant. [S2]
+
+In the strongest controlled example, alpha, MeaningGamma, TSP, API-A, task and visual inputs were all zero. A lower standardized artifact term during Target alone produced 21 candidate rows and 19 sustained rows across the 40-row input. A second probe supplied only phase, time and artifact to the direct canonicalizer: its fallback constructed TSP from the negative artifact term and again produced 19 sustained rows. Neither example supplied positive neural evidence of narrative absorption. The managed CAI adapter's required-role checks are a separate safeguard; these sparse-input probes do not establish that it admits the same inputs. All ten bounded implementation probes passed their stated behavioral checks.
+
+2. Missing or constant artifact evidence has a special consequence. The direct canonicalizer can turn missing artifact input into zero. The strict comparison artifact_z < artifact_q90 then fails everywhere when the resulting artifact column is constant. The score can still be finite while no candidate is admitted. A negative detection result in that situation is not evidence that absorption was absent. Conversely, a relative artifact percentile on a variable recording does not establish an absolute level of clean EEG. [S2]
+
+3. “Sustained” does not mean continuously elevated for eight seconds. Two candidate rows can satisfy the rule despite intervening noncandidate rows; overlapping rows are not independent confirmations. The algorithm requires neither continuous occupancy nor a minimum number of clean seconds. Onset also depends on future evidence through alpha-drop and the forward candidate neighborhood. Its reported time is a retrospective candidate location, not an online detection time. [S2]
+
+A controlled pair of peaks eight seconds apart, with seven noncandidate rows between them, produced one sustained label. Giving the two peaks the same timestamp produced two sustained labels. These cases make temporal coverage and duplicate rejection concrete requirements for further validation.
+
+4. Quality and reference estimation are not fully coupled. The validity flag excludes a row from candidate admission, but the direct worker does not restrict score/artifact reference percentiles or alpha's surrounding windows to valid rows. Alpha-drop can use observations from another phase. Phase-boundary support may be intentional for a transition, but it must be declared and distinguished from strictly within-phase state evidence. Actual sampling gaps and coverage matter. The 95th percentile is an empirical threshold, not a calibrated 5% false-positive rate for an entire recording or a significance test for absorption. [S2]
+
+5. Generic NAST is not necessarily independent of API-A. The +.10 API-A term is active when that input exists; it becomes zero when wholly absent in the direct canonicalizer. The reviewed Arrival canonical table has zero API-A input. Contact's historical NAS excludes API-A, and Field uses a different formula. An API-A/NAST association must therefore be interpreted from the actual producing version and inputs. Changing those inputs changes the measurement; naming the column NAS does not preserve independence. [S2, S5–S7]
+
+6. Component agreement is partly constructed. In the Contact producer, MeaningGamma and TSP share gamma inputs and artifact terms before both enter NAS. A downstream NIP or EET containing NAS is also not an independent validation of NAS. The useful empirical question is whether the composite predicts independent outcomes reliably compared with individual features, other prespecified summaries, and ordinary sensory/task predictors. A deterministic composite need not contain information absent from its complete inputs to provide useful constraints or predictive performance. [S5]
+
+Existing observations to preserve
+
+Arrival: the archived general-NAST output reports its first sustained Control candidate at 55 seconds and Target candidate at 3 seconds. Override has a peak labeled top_only_no_sustained_lock, not a sustained onset. Both Control and Target transition summaries show alpha suppression with meaning/TSP increases. Target's TSP transition is larger, while Control's MeaningGamma change is larger. The Target observation is worth retaining, and the Control observation is a specificity challenge. Neither is an independently observed psychological transition. [S7]
+
+Contact: its historical NAS uses negative posterior alpha as an alpha-drop proxy, rather than the general algorithm's rolling pre/post difference. In the saved 30-second Target transition, posterior alpha increases by 0.427, MeaningGamma by 3.198 and TSP by 2.781; task gamma increases by 2.453 and the artifact composite by 1.163. NAS increases by 0.365. The Override NAS transition is larger, +0.582. This is a mixed component pattern, not the complete proposed alpha-suppression pattern. It also does not negate the participant's reported Target absorption. The prior instrument audit recovered immediate Absorption ratings of 1/7/3 for Control/Target/Override; those branch ratings are independent of the EEG formula but do not label onset seconds. [S5, S8, S10]
+
+Contact's historical onset code selects local peaks separated by at least five rows and above the whole-table 90th percentile. It does not implement the general NAST worker's two-candidates-in-eight-seconds rule or its artifact veto. Its comment about sustained peaks does not change the actual rule. Historical onset lists must retain this distinction. [S5:272–283]
+
+Field of Dreams: its score uses .30 negative posterior alpha, .30 MeaningGamma, .25 TSP, minus .15 positive-clipped task gamma and .20 artifact. Its archived “transition” table subtracts whole-phase means, unlike Contact and general NAST's 30-second boundary comparisons. Target minus Washout 1 has alpha increasing by 0.745, MeaningGamma by 1.376 and TSP by 0.837, with NAS increasing by 0.417. Override minus Washout 2 NAS decreases by 0.217. This supports a descriptive phase contrast in this implementation, while missing the proposed alpha-decrease pattern in those phase means. It does not directly test a local boundary event. The interpretation column repeats a conditional description for every transition; it is not a computed pass/fail judgment. [S6, S9, S12]
+
+All of these numbers remain in their original within-run units. The algorithms, input features and references differ. Positive score changes, candidate counts, whole-phase averages and boundary contrasts must not be pooled as interchangeable replications. The saved-result replay and its exact numerical discrepancies are documented in SAVED_RESULT_CHECKS.json.
+
+Fresh saved-table reproduction matched Arrival's three onset and three transition rows, with maximum numerical discrepancy 6.66e-16. Its 1,378-row input produced 119 candidate rows and 92 sustained rows; those counts are not independent episodes. Contact's NAS was reproduced across all 1,503 rows with maximum error 1.78e-15, and Field's score across all 1,197 rows with maximum error 8.88e-16. Their saved transition values also matched within 4.45e-16. No checked text or finite/missing patterns differed. These checks establish computational reproduction from processed inputs, not raw-signal quality or psychological validity.
+
+Contact's original external event-log path was unavailable during this replay. Its transition boundaries were taken from the saved November 13 phase-boundary file. That reproduces the historical table using retained timing metadata; it is not a fresh verification of the original event log. The check file preserves this limitation and the exact source hashes.
+
+Measurement and outcome limits
+
+The November 13 EEG audit reproduced Contact's historical primitive calculations from raw data, but no run qualified for its newly specified common Contact R_int endpoint under the locked timing, montage, waveform and coverage rules. That endpoint is not NAST. Its failure is relevant evidence about the recordings and their measurement uncertainties; it is not a failed NAST prediction test or proof that all possible EEG analyses are unusable. This opening review relies on that prior audit and does not independently rerun its raw-data checks. [S11]
+
+The instrument audit found 30 original viewing-branch Absorption ratings across ten long recordings, with missingness and unresolved scale endpoints in some runs. These are repeated observations of one person. Their delayed branch-level reports can support a carefully scoped score-versus-Absorption comparison. They cannot by themselves establish moment-by-moment onset accuracy, a distinction from independently measured immersion, or population transfer. The known stimulus, repetition, order, auditory-access and task differences must be retained in the analysis. [S10]
+
+Relevant external evidence
+
+Dmochowski and colleagues found reproducible EEG correlations during film viewing, reduced correlations on repeat or temporally scrambled viewing, and alpha/beta reductions during heightened correlation. This supports investigating neural measures of naturalistic engagement and gives useful experimental comparisons. It does not validate NAST's particular weighted sum or assign narrative meaning to any gamma channel. [Dmochowski et al., 2012](https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2012.00112/full)
+
+Jokisch and Jensen found different alpha/gamma patterns when participants retained face identity versus orientation in a MEG working-memory task. This is evidence that these oscillations depend on task and region. The inference for NAST is that a single alpha-decrease interpretation needs task-specific justification; that study did not test narrative absorption. [Jokisch & Jensen, 2007](https://pmc.ncbi.nlm.nih.gov/articles/PMC6672464/)
+
+Whitham and colleagues compared scalp recordings with and without neuromuscular blockade in two subjects and demonstrated substantial muscle contamination above 20 Hz. That motivates direct scrutiny of gamma's origin in these recordings. It does not establish that every PRAYCG gamma observation is muscle activity or validate the current artifact subtraction. [Whitham et al., 2007](https://pubmed.ncbi.nlm.nih.gov/17574912/)
+
+Busselle and Bilandzic developed a narrative-engagement scale covering understanding, attentional focus, emotional engagement and narrative presence. An independently administered instrument can help define what the physiological measure should predict. Its existence does not validate NAST or retroactively change the wording or scale of the pilot Absorption item. This comparison used the accessible abstract and bibliographic record; it is not a full-text instrument audit. [Busselle & Bilandzic, 2009](https://www.tandfonline.com/doi/abs/10.1080/15213260903287259)
+
+These sources motivate specific controls and measurements. None supplies empirical justification for NAST's exact weights, temporal windows, thresholds or persistence rule. This was a bounded comparison, not an exhaustive literature search.
+
+Next review steps
+
+First, freeze a version-specific claim and measurement specification. Keep a continuous NAS score, a boundary response and an onset detector as separate endpoints. Specify required components, montage/bands, API-A inclusion, normalization reference, valid-row handling, gap and phase-boundary support, artifact eligibility, and the definition of persistence. Preserve the historical formulas for reproduction. Any repair becomes a separately named measurement version, evaluated without tuning to preferred film results.
+
+Second, extend the source-and-result inventory to every eligible historical recording, retaining cases without sufficient inputs or outcomes. Reconstruct scores under defensible timing and waveform rules before interpreting them as neural evidence. Compare the candidate output with the actual component pattern and explain discordance. Save Control and Override candidates as well as Target candidates.
+
+Third, test utility against independently defined outcomes. For historical branch ratings, prespecify a branch-level NAS summary and compare it with Absorption, accounting for repeated films and condition. Compare the composite with alpha alone, its gamma/semantic components, an additive feature model, and condition/stimulus/task predictors. Estimate preprocessing and any fitted model on training data only when claiming held-out prediction. One participant supports within-person evidence; population claims require additional participants.
+
+Finally, validate onset separately. Collect a justified independent temporal criterion and quantify false alarms, misses and timing error under equal-duration conditions, including engaging nonnarrative material and analytic tasks. Account for autocorrelation, overlapping windows and the detector's complete future support. Calibrate the entire event rule, not just its pointwise percentile. A branch rating or a high downstream composite cannot supply this temporal ground truth.
+
+The working disposition is to retain NAST as an active exploratory hypothesis with reproducible, version-specific calculations. The opening evidence warrants a targeted validation program; it does not justify either declaring narrative absorption detected or dismissing the underlying hypothesis.
+
+Local evidence map
+
+Paths are relative to C:\Users\hoytb\Desktop\5.6solPRAYCGSOURCE. SOURCE_MANIFEST.json records their exact paths and hashes. Fresh check files identify their own inputs and the scope of their calculations.
+
+[S1] praycg-open/research/measures/originals/master-suite-v1-5-5/NAST_v0_1_Narrative_Absorption_State_Transition.md
+[S2] AUL_1_10_0_Installation_01/checked_zip/PRAYCG_Workbench_AUL_Alpha_1_10_0/app/tools/MasterComprehensiveSuite_v1_6_1_CURRENT/scripts/praycg_nast_ocm_modules_v1_4_4.py, especially lines 17–26, 63–201, 220–226 and 254–309.
+[S3] Theory_Reassessment_2026_11_11/CURRENT_REVIEW_STATUS.txt
+[S4] AUL_1_10_0_Installation_01/checked_zip/PRAYCG_Workbench_AUL_Alpha_1_10_0/app/tools/CAI_SID_Exploratory_v0_2/scripts/praycg_cai_nast_adapter_v0_2.py, especially lines 156–179 and 247–296.
+[S5] API_A_EEG_Endpoint_2026_11_13/definition_audit/7c49152f3a_contact_analysis.py, especially lines 240–283; definition_audit/DEFINITION_AUDIT.txt distinguishes producing versions.
+[S6] API_A_EEG_Endpoint_2026_11_13/definition_audit/1f7a835d3e_analyze_field_run_latest_modules_v1_0.py, especially lines 222–233.
+[S7] praycg-open/research/studies/reports/Arrival_LatestMods/provenance/Arrival_Run1_canonical_feature_frame_for_NAST_OCM.csv; tables/arrival_nast_phase_transition_table.csv; tables/arrival_nast_absorption_onset_candidates.csv; report/Arrival_Run1_LatestModules_Rerun_Report_v1_0.md.
+[S8] praycg-open/research/studies/contact-pilot/supplementary_outputs/PRAYCG_Contact_Run1_MasterSuite_Amended_v1_1/tables/nast_phase_transition_table.csv.
+[S9] praycg-open/research/studies/reports/Field_FULL_v1_1/tables/field_nast_phase_transition_table.csv.
+[S10] API_A_Immersion_Construct_Audit_2026_11_13/REPORT.txt
+[S11] API_A_EEG_Endpoint_2026_11_13/REPORT.txt
+[S12] praycg-open/research/studies/reports/Field_FULL_v1_1/scripts/run_field_full_suite_v1_1.py, especially lines 132–142.
