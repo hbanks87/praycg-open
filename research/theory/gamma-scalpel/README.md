@@ -1,25 +1,13 @@
 # Gamma Scalpel and artifact screening
 
-Gamma Scalpel began with band-by-band inspection against measured artifacts and experimental context. Its methods program asks which signal and peripheral activity survive when screening rules retain equal recording duration.
+Gamma Scalpel asks which signal and measured peripheral activity survive screening rules that retain equal recording duration. Signal preservation, artifact exposure, amplitude estimation and neural-origin interpretation are distinct targets.
 
-The published v1.2 paper evaluates EESM19 and Cardiff benchmarks, a recorded stimulation-linked 40 Hz response, and a small MultiModal Vigilance supplement. The finer Gamma scores established no joint advantage over broad Gamma in preserving the recorded response and reducing eye activity. Retained response strength and response multiplied by retained duration are distinct outcomes.
+The current methods paper is v1.5, published 6 December 2026. Its initial 80-person reserved evaluation passed nine of thirteen gates but failed the joint criterion. Later development reused those people. The speech transfer retained selected-window membership without establishing reliable individual amplitudes. The [study page](../../studies/gamma-scalpel/README.md) links the paper, supplement, complete deposited lineage and verification instructions.
 
-The completed November 28 separate-risk development comparison improved planted-burst retention in several settings, while muscle control and amplitude preservation remained mixed. Most evaluation recordings had previously been inspected. The experimental candidate has yet to establish a validated replacement for the frozen rule.
+The completed 8 December follow-up improved known-added-component power recovery by averaging repeated measurements in six qualifying new participants. Matching background periods showed no clear incremental benefit. Duration bias and uncertainty calibration remain unresolved. Its summary is later than the published package; it does not change the Workbench worker or establish accuracy for a single brief meaningful moment.
 
-The public paper, code, source inventories, frozen models and notices provide the reproduction entrance. A planted burst, a recorded stimulation-linked response and a validated neural-origin signal require distinct interpretations.
+The earlier [separate-risk development report](SEPARATE_RISK_DEVELOPMENT_20261128.txt) remains dated historical evidence. Planted signals, recorded stimulation-linked responses and demonstrated cortical-origin activity support different claims. Further work must separate signal-transfer bias from background drift before claiming calibrated power or amplitude estimates.
 
-## Review documents
+Updated 9 December 2026 from the published v1.5 records and the completed 8 December project review. Later proposed analyses are not counted as completed.
 
-These are the dated source reviews and specifications behind the account above. Report-local paths identify the original research workspace. Reproduction requires the named source data, code and environment described in each report. The public program and publication links below identify the available replay packages.
-
-- [SEPARATE_RISK_DEVELOPMENT_20261128.txt](SEPARATE_RISK_DEVELOPMENT_20261128.txt)
-
-## Definitions, research and reproduction
-
-- [Methods paper and reproducibility package](../../studies/gamma-scalpel/README.md)
-- [Measured reference requirements](../../algorithms/public-alpha-11-13.md)
-- [Attribution](../../../docs/attribution/README.md)
-
-Reviewed 28 November 2026 against the latest completed work in the PRAYCG chat *Gamma Scalpel* and its saved research records.
-
-[All theory topics](../README.md) · [Algorithms](../../algorithms/README.md)
+[Studies and reproduction](../../studies/gamma-scalpel/README.md) · [Shipped endpoint map](../../algorithms/public-alpha-11-13.md) · [Attribution](../../../docs/attribution/README.md) · [All theory topics](../README.md)

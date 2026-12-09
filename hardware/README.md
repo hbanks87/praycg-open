@@ -15,6 +15,12 @@ For connecting equipment to Public Workbench **11.14.1**, start with [recording 
 
 The four- and five-EMG firmware bundles each have a matching reader. The compact three-EMG route requires its own firmware identity and register readback. Workbench 11.10.0 adds managed live acquisition for that route. The [11.9 integration guide](../workbench/docs/releases/alpha-11.9.2/package/INTEGRATION_11_9.md) documents its earlier closed-capture review.
 
+## Recent compact Cerelog evidence
+
+The completed joint compact-Cerelog/Cyton-Daisy work demonstrated off-body stream capture and light-transition timing review. The [current release workflow](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.1/CERELOG_DGA_WORKFLOW.md) and [build report](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.1/BUILD_REPORT.md) describe the software and qualification scope. Physical light timing, board timing, parser integrity and on-body physiological response are separate evidence requirements; the reviewed on-body follow-up remains incomplete.
+
+This documentation update leaves each published sketch, binary, checksum, toolchain record and notice unchanged. Match those identities to the exact hardware profile and tested reader before reuse.
+
 ## Use the right evidence
 
 The four- and five-EMG project folders include source and binary review packages. The compact profile links its matching firmware, the versioned source/relink archive, checksums and bench verification. Check the exact firmware and reader pairing before interpreting channel units or timing. A project listing does not qualify electrical safety or physical synchronization, and a shielding design does not establish signal validity.

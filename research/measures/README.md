@@ -1,6 +1,6 @@
 # Measures and method notes
 
-The [28 November theory reviews](../theory/README.md) and [algorithm guide](../algorithms/README.md) explain the current interpretation of these definitions, including MRED/K, Micro timing, NIP, EET, TTI and NAST.
+The [dated theory reviews, updated 9 December](../theory/README.md) and [algorithm guide](../algorithms/README.md) explain the current interpretation of these definitions, including MRED/K, Micro timing, NIP, EET, TTI and NAST.
 
 
 This index connects named quantities to their original definitions, equations, analysis guides, and version history. A computed quantity still needs construct validation; read its quality requirements and interpretation limits with the method.

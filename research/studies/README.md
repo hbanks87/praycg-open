@@ -2,12 +2,12 @@
 
 ## Published methods
 
-[Gamma Scalpel methods paper v1.2](gamma-scalpel/README.md) includes cross-dataset benchmarks, recorded-response tests, code, figures and source notices. [CET-R Research Snapshot v0.1](cetr/README.md) provides the sensory-prediction development record and its portable report.
+[Gamma Scalpel methods v1.5](gamma-scalpel/README.md), [CET-R v0.2](cetr/README.md) and [API-A v0.1](api-a/README.md) provide their papers, evidence packages, citation records and reproduction limits. Dated follow-ups on the study pages are distinguished from the published editions.
 
 
 Use this page to distinguish human pilot observations, synthetic tests and programs you can rerun. Each report keeps its own inputs, method version, results and limitations.
 
-**Maintained evidence catalog — reviewed 10 November 2026.** This catalog adds no new experimental results.
+**Maintained evidence catalog — updated 9 December 2026.** Original reports retain their dates and versions. Read the [Contact anchor and scene-comparison correction](contact-pilot/PROVENANCE_CORRECTION_2026_12_06.md) alongside the unchanged pilot records.
 
 ## November research and pilot updates
 

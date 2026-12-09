@@ -1,15 +1,41 @@
 # Research bibliography and software credits
 
-## Research deposits and later reviews
+## Current research deposits — 6 December 2026
+
+| PRAYCG publication | Citation and reuse records |
+| --- | --- |
+| Banks, H. (2026). *EEG artifact screening across datasets using peripheral recordings and gamma response preservation*, v1.5. | [Release](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-methods-v1.5-20261206) · [Citation](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-methods-v1.5-20261206/CITATION.cff) · [Rights](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-methods-v1.5-20261206/RIGHTS_AND_ATTRIBUTION.txt) |
+| Banks, H. (2026). *CET-R research paper*, v0.2. | [Release](https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.2-20261206) · [Citation](https://github.com/hbanks87/praycg-open/releases/download/cetr-research-v0.2-20261206/CITATION.cff) · [Rights](https://github.com/hbanks87/praycg-open/releases/download/cetr-research-v0.2-20261206/RIGHTS_AND_ATTRIBUTION.txt) |
+| Banks, H. (2026). *API-A research paper*, v0.1. | [Release](https://github.com/hbanks87/praycg-open/releases/tag/api-a-research-v0.1-20261206) · [Citation](https://github.com/hbanks87/praycg-open/releases/download/api-a-research-v0.1-20261206/CITATION.cff) · [Rights](https://github.com/hbanks87/praycg-open/releases/download/api-a-research-v0.1-20261206/RIGHTS_AND_ATTRIBUTION.txt) |
+
+The papers and original figures carry CC BY 4.0 terms; original PRAYCG code carries MIT terms. The grants apply to original PRAYCG material only. Each deposit's source inventory, evidence records and notices retain the dataset investigators, exact source revisions, software and method credits. AI-assisted work is disclosed in the deposits. Cite the version actually used; later [Gamma](../studies/gamma-scalpel/README.md) and [API-A](../studies/api-a/README.md) summaries do not rewrite those deposits.
+
+The December Opto-PING biological benchmark credits Russo, Claar et al. (2025), [Nature Communications, DOI 10.1038/s41467-025-58717-2](https://doi.org/10.1038/s41467-025-58717-2), for the original experiment. PRAYCG's secondary spike-endpoint reanalysis has different endpoint and unit-selection limits. It does not establish a new optical mechanism. The [Opto-PING account](../optoping/README.md) distinguishes that benchmark from the retained synthetic programs.
+
+## Dataset and method credits for the December papers
+
+These entries identify source work used in the named studies. The release inventories retain the full benchmark lists and exact file revisions; they are not new acquisition by PRAYCG.
+
+| Use | Source and version |
+| --- | --- |
+| Gamma Scalpel speech transfer and later repeated-power follow-up | Veillette, J., Rosen, J., Margoliash, D., and Nusbaum, H. *Delayed Auditory Feedback EEG/EGG*, OpenNeuro ds005403 v1.0.1. [Versioned metadata and authors](https://raw.githubusercontent.com/OpenNeuroDatasets/ds005403/1.0.1/dataset_description.json) · [Dataset DOI](https://doi.org/10.18112/openneuro.ds005403.v1.0.1). The dataset metadata declares CC0; upstream analysis code retains its own terms. |
+| CET-R acoustic benchmark | Di Liberto, G. M., Broderick, M. P., Bialas, O., and Lalor, E. C. *EEG responses to continuous naturalistic speech*, OpenNeuro ds004408 v1.0.8. [Versioned metadata](https://raw.githubusercontent.com/OpenNeuroDatasets/ds004408/1.0.8/dataset_description.json) · [Dataset DOI](https://doi.org/10.18112/openneuro.ds004408.v1.0.8). Preserve the original speech-study citations in the paper; the dataset metadata's CC0 declaration does not relabel third-party audiobook content. |
+| CET-R method lineage | Crosse, M. J., Di Liberto, G. M., Bednar, A., and Lalor, E. C. (2016). *The Multivariate Temporal Response Function (mTRF) Toolbox: A MATLAB Toolbox for Relating Neural Signals to Continuous Stimuli.* [DOI](https://doi.org/10.3389/fnhum.2016.00604). Method lineage does not imply that the MATLAB toolbox executed in every PRAYCG analysis. |
+| API-A Auricle pressure comparison | Christofferson, K., Bhalla, S., Kleinknecht, T., Varickanickal, J., Kim, B., De Luca, E., Simard, A., Ross, H., Cafazzo, J., and Mariakakis, A. (2026). *Auricle: A Multimodal Wearable Sensing Dataset for Cardiovascular and Hemodynamic Assessment*, v1.0.1. [Source, citation and terms](https://physionet.org/content/auricle/1.0.1/) · [DOI](https://doi.org/10.13026/pmet-th75). |
+| PhysioNet platform | Pollard, T., Moody, B. E., Lehman, L., Gow, B., Fernandes, C., Xie, C., Johnson, A., Mark, R. G., and Heldt, T. (2026). *PhysioNet as a global platform for biomedical research.* Nature Health. [DOI](https://doi.org/10.1038/s44360-026-00096-z). Retain this platform citation alongside Auricle's dataset citation. |
+
+API-A's other source comparisons retain the [Sugino gameplay dataset](https://zenodo.org/records/12662202) and Tabbaa et al.'s [VREED paper](https://doi.org/10.1145/3495002), with their distinct outcomes and source-access limitations. Gamma Scalpel's EESM19, Cardiff, flicker and other benchmark investigators remain credited in its paper and inventories. A follow-up's new subset does not transfer credit for the underlying acquisition.
+
+## Historical research deposits and later reviews
 
 - Banks, H. (2026). *EEG artifact screening across datasets using peripheral recordings and gamma response preservation*, v1.2. Includes the recorded-response evaluation, supplement, code, source inventories and dataset notices. Original code is MIT licensed; the manuscript and original figures are CC BY 4.0. AI-assisted implementation and drafting are disclosed. [Gamma Scalpel deposit](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-methods-v1.2-20261125)
 - Banks, H. (2026). *CET-R Research Snapshot*, v0.1. Includes the portable report, selected archival originals and licensing/provenance records, with its replay limits stated in the package. [CET-R deposit](https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.1-20261128)
 - Jamann, N., et al. (2021). *Sensory input drives rapid homeostatic scaling of the axon initial segment in mouse barrel cortex*. Nature Communications. The Opto-PING comparison uses the authors' same-cell AIS-length/current-threshold tables and attributes the original experiment and workbook to them. Its reproduced pooled associations retain their cell/animal linkage limitations. [Original article](https://doi.org/10.1038/s41467-020-20232-x)
 
-The [theory topics](../theory/README.md) record the later reviews by construct. The [11.13.1 attribution guide](../../docs/attribution/README.md) remains the versioned reference for the shipped Workbench's NeuroKit2, EEGLAB, optical and Decoder Gate credits.
+The [theory topics](../theory/README.md) record the later reviews by construct. The [11.14.1 attribution guide](../../docs/attribution/README.md) remains the versioned reference for the shipped Workbench's NeuroKit2, EEGLAB, optical and Decoder Gate credits.
 
 
-**Current public release: [Public Alpha 11.13.1](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.13.1).**
+**Current public release: [Public Alpha 11.14.1](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.14.1).**
 
 The versioned entries below identify which release and operation each review covers.
 

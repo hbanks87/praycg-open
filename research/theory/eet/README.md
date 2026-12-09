@@ -12,6 +12,12 @@ Baseline-state calibration and episode attribution therefore remain measurement 
 
 The [v0.2 specification](EET_Theory_Specification_v0_2.txt) defines claim-specific timing, sensitivity and support requirements. The [v0.1 source](EET_Theory_Specification_v0_1.txt) preserves the preceding geometry and development choices.
 
+## December calibration review
+
+The 2 December BBBD complete-channel pilot qualified calibration in eight of twelve new sessions. Only one of six templates and none of six participants met the complete qualification; artifact-quiet support was also limited. These observations leave EET unvalidated under that procedure. Failed calibration or unavailable support is not a demonstrated absence of an after-state.
+
+The next test must first qualify the measurement and template on independent support, then evaluate persistence or translation against the claim-specific outcome. No replacement algorithm is adopted here.
+
 ## Definitions, research and reproduction
 
 - [NIP/CET/EET original method](../../measures/originals/master-suite-v1-5-5/NIP_CET_EET_Method_v1_5_1.md)
@@ -19,6 +25,6 @@ The [v0.2 specification](EET_Theory_Specification_v0_2.txt) defines claim-specif
 - [CET-R sensory comparison](../../studies/cetr/README.md)
 - [Historical Contact EET reports](../../studies/reports/README.md)
 
-Reviewed 28 November 2026 against the latest completed work in the PRAYCG chat *Start EET review* and its saved research records.
+Updated 9 December 2026 from completed project reviews; the linked earlier source documents retain their dates. Development chat: *Start EET review*.
 
 [All theory topics](../README.md) · [Algorithms](../../algorithms/README.md)

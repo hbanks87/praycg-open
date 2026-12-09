@@ -2,7 +2,13 @@
 
 ## Published methods packages
 
-[Gamma Scalpel v1.2](../studies/gamma-scalpel/README.md) provides benchmark code, frozen models, tables, source inventories and checksum verification. Its raw-data downloads are separate. [CET-R Snapshot v0.1](../studies/cetr/README.md) provides a portable report and selected archival evidence, with the replay scope identified in the package.
+| Deposit | Inputs and first command | What the public check establishes |
+| --- | --- | --- |
+| [Gamma Scalpel v1.5](../studies/gamma-scalpel/README.md) | Extract the v1.5 publication ZIP; also retain the attached v1.4 historical base for the full lineage. Run `python verify_publication.py` in v1.5. | Shipped file and source-export identities; the base's saved-table checks retain their own scope. Raw-data analysis needs separately acquired sources and environment. |
+| [CET-R v0.2](../studies/cetr/README.md) | Extract its publication ZIP and run `python verify_publication.py`. | File/source-export identities. Raw-data replay requires pinned datasets, environment and regenerated omitted model arrays. |
+| [API-A v0.1](../studies/api-a/README.md) | Extract its publication ZIP and run `python verify_publication.py`. | File/source-export identities. The package does not include the later shared-reference follow-up or all raw ECG inputs. |
+
+Use each release's `SHA256SUMS.txt` before extraction and retain the verifier's output, environment and any deviations. These deposits are evidence packages, not turnkey data installers or independent replications. Later study-page summaries do not expand an older package's contents.
 
 
 This hub catalogs artifact-bearing synthetic reproduction kits, the NUPI reanalysis companion and human replication plans in PRAYCG's public research tree. Other analysis definitions are indexed under [measures](../measures/README.md) and [protocols](../protocols/README.md). A runnable script, an internal replay and an independent replication establish different things. This index does not rerun the analyses or change the status of their original evidence.

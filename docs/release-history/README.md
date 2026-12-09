@@ -25,6 +25,12 @@ This is a selected reading index. [All GitHub releases](https://github.com/hbank
 
 ## Research releases
 
+- [Gamma Scalpel methods v1.5](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-methods-v1.5-20261206), 6 December: completed reserved evaluation, later development and speech transfer, with the historical v1.4 base attached separately.
+- [CET-R research paper v0.2](https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.2-20261206), 6 December: acoustic benchmark, residual interpretation and corrected Contact anchor provenance.
+- [API-A research paper v0.1](https://github.com/hbanks87/praycg-open/releases/tag/api-a-research-v0.1-20261206), 6 December: fixed-composite comparisons and the Auricle expansion. The [study page](../../research/studies/api-a/README.md) separately records the later shared-reference sensitivity.
+
+The [9 December documentation changelog](../../workbench/CHANGELOG.md#repository-documentation--9-december-2026) records the subsequent repository update. Workbench's application release and signed-update pointer remain 11.14.1.
+
 - [Gamma Scalpel methods v1.3](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-methods-v1.3-20261129) adds later development and audit findings, failed tests, expanded limitations and the archived-table verification program. The paper, supplement, editable files and reproduction package have separate checksums.
 - [Gamma Scalpel methods v1.2](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-methods-v1.2-20261125) provides the methods manuscript, supplement and reproduction package.
 - [CET-R Research Snapshot v0.1](https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.1-20261128) was promoted to a standard research release on 29 November 2026. Its three downloads and original tag identify the report and evidence archive.

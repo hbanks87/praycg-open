@@ -6,7 +6,11 @@ K_HT, CandidateLocal KHT and K_HT-topo are human feature-model quantities. Earli
 
 The November 28 public-EEG follow-up separated training blocks 1–4 from testing blocks 5–6 in seven Corcoran recordings, yielding 1,780 held-out transition pairs. The current canonical Y contains E's gamma ingredient. Shared-feature alternatives and the historical recipe require their own comparisons. The review also identified a feature-column handoff defect. This leaves the reciprocal operational loop unresolved.
 
-The proposed next measurement defines Y_topo from state/topology components with independent information from E, repairs the reader handoff, and compares reciprocal, one-direction and common-input alternatives on separated periods. Those are development proposals and require a distinct implementation version.
+## December follow-up
+
+The reader handoff was repaired for a separately defined EEG-only state. The frozen two-second forecast did not improve both directions in seven development participants or 45 external participants. In 173 people, transferring the observed condition shift worsened held-out condition-mean prediction by 13.2%. The changing-state observation remains unvalidated; repeatable person-level averages do not establish repeatable moment-to-moment state changes.
+
+The [Opto-PING update](../../optoping/README.md#december-biological-benchmark-and-next-test) describes the separate mouse intervention benchmark. Recovering a known return-path intervention effect does not identify the proposed structural or optical mechanism. The next matched-probe forecast depends on qualifying signals and response linkage; it is not a completed result.
 
 ## Definitions, research and reproduction
 
@@ -16,6 +20,6 @@ The proposed next measurement defines Y_topo from state/topology components with
 - [Opto-PING research and reproduction](../../optoping/README.md)
 - [Identical-ending pilot](../../protocols/context-and-persistence/README.md)
 
-Reviewed 28 November 2026 against the latest completed work in the PRAYCG chat *Review OptoPING Reproducibility* and its saved research records.
+Updated 9 December 2026 from the completed 1 December Opto-PING theory and evidence review.
 
 [All theory topics](../README.md) · [Algorithms](../../algorithms/README.md)

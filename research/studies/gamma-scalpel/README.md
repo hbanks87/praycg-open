@@ -2,7 +2,23 @@
 
 Gamma Scalpel evaluates EEG artifact screening against recorded peripheral activity and signal preservation at equal retained duration.
 
-## Current methods paper v1.3
+## Current methods paper v1.5 — 6 December 2026
+
+The paper incorporates the completed 80-person reserved evaluation, later dual-band development, reference geometry and speech transfer. The first reserved evaluation passed 9 of 13 gates and failed the joint criterion; later analyses reused that cohort. Preserving average added response per retained second does not mean preserving every burst. The eight-person speech test preserved selected-window membership but did not establish reliable individual amplitudes or cortical origin.
+
+[Release](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-methods-v1.5-20261206) · [Paper PDF](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-methods-v1.5-20261206/Gamma_Scalpel_Methods_v1_5.pdf) · [Supplement PDF](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-methods-v1.5-20261206/Gamma_Scalpel_Supplementary_Information_v1_5.pdf) · [Checksums](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-methods-v1.5-20261206/SHA256SUMS.txt) · [Citation](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-methods-v1.5-20261206/CITATION.cff)
+
+For the complete deposited lineage, download both `Gamma_Scalpel_v1_5_Publication_Package.zip` and the separately attached historical `Gamma_Scalpel_Publication_Package_v1_4.zip`. Read the v1.5 paper and supplement as current; the base archive preserves its earlier claims and date. Run `python verify_publication.py` inside the extracted v1.5 package to check file and source-export identities. This does not rerun all waveform analyses. Raw recordings and large caches require the separately identified data and environment.
+
+Original PRAYCG code is MIT licensed; the manuscript and original figures are CC BY 4.0. Dataset and upstream software terms remain separate. [Rights and attribution](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-methods-v1.5-20261206/RIGHTS_AND_ATTRIBUTION.txt)
+
+## Follow-up reviewed 8 December 2026
+
+Repeated power averaging improved recovery of a known added component in six qualifying, previously unused participants from the public speech dataset. Moving from one to sixteen target windows reduced mean current-reference power error by 62.1% at 38.75 Hz and 64.9% at 53.75 Hz. Sixteen windows pool 32 seconds of target recording; this does not establish that precision for a single brief natural event.
+
+Matching independent background periods showed no clear additional benefit over random backgrounds, and pooling without time-background subtraction gave slightly lower mean error. Duration-dependent transfer bias and unreliable nominal uncertainty coverage remain unresolved. The screen is unchanged. This dated project-review summary is later than the v1.5 deposit; the follow-up workspace is not a new public reproduction package. The proposed next bias/drift separation is not reported as completed.
+
+## Earlier methods paper v1.3
 
 The 29 November 2026 revision retains the EESM19/Cardiff/Flicker benchmark and adds the later development and external-audit findings, including failed warning transfer, response-preservation trade-offs and limits on identifying artifact sources. No new automatic veto or replacement policy is adopted.
 
@@ -22,7 +38,7 @@ The publication package contains the manuscript, supplement, figures, tables, co
 
 Original benchmark code is MIT licensed. The manuscript and original figures are CC BY 4.0. Datasets and upstream software retain their own terms. Cite Banks, H. (2026), *EEG artifact screening across datasets using peripheral recordings and gamma response preservation*, version 1.2. AI-assisted implementation and drafting are disclosed in the deposit. [Paper and licensing record](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-methods-v1.2-20261125)
 
-## Later development
+## Earlier development — November 2026
 
 The completed November 28 separate-risk comparison retained 283 versus 275 planted 38.75 Hz bursts in EESM19, while 53.75 Hz retention fell from 299 to 290, across 390 assigned bursts per frequency and nine participants. The MMV comparison retained more bursts at both frequencies, while measured muscle exposure and amplitude preservation remained mixed. This is development evidence, with participant-separated fitting and substantial prior exposure to evaluation recordings.
 

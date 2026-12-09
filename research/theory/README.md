@@ -19,7 +19,9 @@ PRAYCG asks how prior context changes what a person recognizes in an experience,
 | [Cue-locked prediction and CET-R](cetr/README.md) | CET-R |
 | [Gamma Scalpel and artifact screening](gamma-scalpel/README.md) | Gamma Scalpel |
 
-The pages reflect completed reviews available on 28 November 2026. Ongoing analyses may produce later revisions. A study's independent outcome, timing, signal support and comparator determine the claim it can test.
+Updated 9 December 2026. Topic pages retain dated earlier findings and add completed developments through 8 December where available. A later review is not automatically a new public reproduction package or a shipped algorithm. Each study's independent outcome, timing, signal support and comparator determine the claim it can test.
+
+Read the [Contact anchor provenance correction](../studies/contact-pilot/PROVENANCE_CORRECTION_2026_12_06.md) with the historical Contact and Field of Dreams interpretations. Original definitions and source reports remain unchanged. The current public papers are indexed under [studies](../studies/README.md).
 
 ## Original framework and PDFs
 

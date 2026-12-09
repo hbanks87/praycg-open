@@ -1,5 +1,17 @@
 # PRAYCG Workbench changelog
 
+## Repository documentation — 9 December 2026
+
+- Links Gamma Scalpel methods v1.5, CET-R v0.2 and API-A v0.1 from the project, studies, reproduction and citation indexes; adds the API-A study entrance.
+- Adds the December 6 Contact anchor correction beside unchanged pilot files and links it from TSP, MRED and CET-R.
+- Updates existing theory pages with dated research status and measurement limits. Later Gamma and API-A follow-ups are distinguished from the December 6 deposits.
+- Reconciles bibliography and attribution navigation with Workbench 11.14.1; retains upstream method, software, optical, literary and dataset credits.
+- Adds a runnable documentation checker for local links, heading targets, current release references and excluded paths, with historical documents reported separately.
+- Refreshes contributor and Cerelog evidence guidance. Preserves original/core source documents, active pilot guides, published packages, stimulus companions and the parked-research exclusions.
+
+This is a repository documentation update. Public Workbench remains 11.14.1; its binaries, signed updater, tags and release assets are unchanged.
+
+
 ## Public Alpha 11.14.1 — GUI responsiveness
 
 Released 29 November 2026.

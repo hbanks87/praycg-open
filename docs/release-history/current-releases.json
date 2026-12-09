@@ -1,0 +1,52 @@
+{
+  "reviewed": "2026-12-09",
+  "workbench_tag": "PRAYCG_Workbench_Public_A11.14.1",
+  "research_tags": [
+    "gamma-scalpel-methods-v1.5-20261206",
+    "cetr-research-v0.2-20261206",
+    "api-a-research-v0.1-20261206"
+  ],
+  "required_text": {
+    "README.md": [
+      "Public Workbench 11.14.1",
+      "Gamma Scalpel methods v1.5",
+      "CET-R v0.2",
+      "API-A v0.1"
+    ],
+    "research/studies/gamma-scalpel/README.md": [
+      "Current methods paper v1.5",
+      "gamma-scalpel-methods-v1.5-20261206"
+    ],
+    "research/studies/cetr/README.md": [
+      "Current research paper v0.2",
+      "cetr-research-v0.2-20261206"
+    ],
+    "research/studies/api-a/README.md": [
+      "Research paper v0.1",
+      "api-a-research-v0.1-20261206"
+    ],
+    "research/bibliography/README.md": [
+      "**Current public release: [Public Alpha 11.14.1]",
+      "gamma-scalpel-methods-v1.5-20261206",
+      "cetr-research-v0.2-20261206",
+      "api-a-research-v0.1-20261206"
+    ],
+    "research/algorithms/README.md": [
+      "The public Workbench is 11.14.1."
+    ],
+    "docs/attribution/README.md": [
+      "Public Workbench 11.14.1"
+    ],
+    "docs/release-history/README.md": [
+      "Current public release, Public Alpha 11.14.1",
+      "gamma-scalpel-methods-v1.5-20261206",
+      "cetr-research-v0.2-20261206",
+      "api-a-research-v0.1-20261206"
+    ],
+    "research/reproducibility/README.md": [
+      "Gamma Scalpel v1.5",
+      "CET-R v0.2",
+      "API-A v0.1"
+    ]
+  }
+}

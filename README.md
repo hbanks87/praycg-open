@@ -19,7 +19,9 @@ Version 11.14.1 reduces GUI pauses during analysis reviews by reusing process ro
 | Original document collections | [Research archive](research/archive/README.md) |
 | References, licenses and project history | [Documentation](docs/README.md) · [Attribution](docs/attribution/README.md) |
 
-Research releases include the [Gamma Scalpel methods paper v1.3](research/studies/gamma-scalpel/README.md) and [CET-R research snapshot v0.1](research/studies/cetr/README.md). Each has its own report, version and reproduction scope.
+Research releases include [Gamma Scalpel methods v1.5](research/studies/gamma-scalpel/README.md), [CET-R v0.2](research/studies/cetr/README.md) and [API-A v0.1](research/studies/api-a/README.md), published 6 December 2026. The topic pages distinguish each deposit from later findings and identify the available reproduction material.
+
+The research guides were updated on 9 December. Read the [Contact anchor provenance correction](research/studies/contact-pilot/PROVENANCE_CORRECTION_2026_12_06.md) alongside historical Contact records. Original documents and active pilot materials retain their versions.
 
 Hoyt Banks develops PRAYCG. Method, software and material credits are recorded in the [bibliography](research/bibliography/README.md), [master attribution](CITATIONS_AND_ATTRIBUTION.md) and [software citation](CITATION.cff).
 

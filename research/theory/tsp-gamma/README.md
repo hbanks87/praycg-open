@@ -17,6 +17,12 @@ These are the dated source reviews and specifications behind the account above. 
 - [TSP_RA_LIU_REPORT_20261128.txt](TSP_RA_LIU_REPORT_20261128.txt)
 - [TSP_RA_ANALYSIS_FREEZE.txt](TSP_RA_ANALYSIS_FREEZE.txt)
 
+## December provenance update
+
+The original Contact scene anchors were predeclared by GPT-5.5 Pro and hidden from the participant before viewing. Runner anchor registration was unavailable or nonfunctional. Use the [6 December correction](../../studies/contact-pilot/PROVENANCE_CORRECTION_2026_12_06.md) when reading older labels; distinguish those anchors from later physiology-selected peaks and analysis-aligned subanchors.
+
+The scene-test retraction neither rejects nor independently confirms the established XDF results. Resolve differences by comparing the same event's recording, stimulus, clock, extraction and comparator. Proposed external validation and data-access requests are not completed EEG outcomes.
+
 ## Definitions, research and reproduction
 
 - [Origin and meaningful-moment account](../extensions/recognition-integration.md)
@@ -24,6 +30,6 @@ These are the dated source reviews and specifications behind the account above. 
 - [Worker inputs and timing](../../algorithms/public-alpha-11-13.md)
 - [Contact report collection](../../studies/reports/README.md)
 
-Reviewed 28 November 2026 against the latest completed work in the PRAYCG chat *Start a TSP review* and its saved research records.
+Updated 9 December 2026 from completed project reviews; the linked earlier source documents retain their dates. Development chat: *Start a TSP review*.
 
 [All theory topics](../README.md) · [Algorithms](../../algorithms/README.md)

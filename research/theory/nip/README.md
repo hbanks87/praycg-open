@@ -12,12 +12,18 @@ The Contact and Field of Dreams accounts remain qualitative episode anchors. The
 
 The [concise theoretical argument v0.1](NIP_Theoretical_Argument_v0_1.txt) develops the roles, multiplication prediction and weakening criteria. The [PDF](NIP_Theoretical_Argument_v0_1.pdf) provides the same source document in a reading format.
 
+## December boundary review
+
+The 2 December retrospective review assessed 12 original and three later accounts under the fixed charter and criteria. None clearly established integration beyond elaborated comprehension: six were ambiguous and nine unassessable. That is a limit of the available accounts, not evidence that integration was absent. Repeated descriptions of the same episode do not create independent cases.
+
+Future tests need an independently assessed relationship or update beyond comprehension, while preserving resonance, familiarity and reflective deepening as distinct possibilities. This interpretation update does not replace the frozen formula or claim new EEG evidence.
+
 ## Definitions, research and reproduction
 
 - [Original NIP/CET/EET method](../../measures/originals/master-suite-v1-5-5/NIP_CET_EET_Method_v1_5_1.md)
 - [Immersion and entrainment definitions](../../concepts/immersion-entrainment.md)
 - [Historical Contact analysis](../../studies/reports/README.md)
 
-Reviewed 28 November 2026 against the latest completed work in the PRAYCG chat *Start NIP review* and its saved research records.
+Updated 9 December 2026 from completed project reviews; the linked earlier source documents retain their dates. Development chat: *Start NIP review*.
 
 [All theory topics](../README.md) · [Algorithms](../../algorithms/README.md)

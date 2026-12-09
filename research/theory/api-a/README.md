@@ -6,7 +6,9 @@ The fixed score is −0.35 z(ΔHR) + 0.35 z(ΔRMSSD) + 0.15 z(ΔSDNN) − 0.15 z
 
 In 14 personal sessions, the primary full-block score ranked Target above Control in 14/14 and above Override in 13/14. HR and HR+RMSSD matched those counts. API-A and HR+RMSSD each identified 26/42 logged conditions in the held-out-film comparison. These repeated within-person observations motivate testing the composite's added information against simpler cardiac measures.
 
-The November 28 postural design proposes predicting a later blood-pressure deficit from prechallenge measurements with breathing and context available to every model. That work specifies a test and audits metadata. It supplies no new pressure-prediction outcome. The respiration eligibility rules are under review.
+The [v0.1 paper and subsequent shared-reference sensitivity](../../studies/api-a/README.md) now provide pressure-prediction results. The original Auricle advantage over HR + RMSSD was chiefly slope-related and had the opposite fitted direction to the proposed availability interpretation. Holding the pressure reference fixed reduced the mean-error advantage from 48.9% to 1.1%; predicting no change performed better on that secondary outcome. This limits the original result's scope without generally falsifying the construct.
+
+The next challenge test needs an independent outcome, eligible physiological support, measured respiration and reserved evaluation. The fixed formula is unchanged. The later sensitivity is identified separately from the published paper.
 
 ## Review documents
 
@@ -20,6 +22,6 @@ These are the dated source reviews and specifications behind the account above. 
 - [Formula report](../../archive/collections/public-docs/Formula_Module_Report_v1_0/PRAYCG_Formula_Module_Report_v1_0.md)
 - [Versioned implementation inspection](../../algorithms/public-alpha-11-2-1.md)
 
-Reviewed 28 November 2026 against the latest completed work in the PRAYCG chat *API-A* and its saved research records.
+Updated 9 December 2026 against the published v0.1 paper and completed 6 December shared-reference review.
 
 [All theory topics](../README.md) · [Algorithms](../../algorithms/README.md)

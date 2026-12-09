@@ -2,7 +2,7 @@
 
 ## Human translation and public biological comparison
 
-The [Topo-OSM topic](../theory/topo-osm/README.md) records the existing Arrival, Contact and other human KHT work, including the November 28 separated-period public EEG audit. The shared-feature and reader-column issues limit interpretation of the current reciprocal estimates. The proposed repair needs its own version and validation.
+The [Topo-OSM topic](../theory/topo-osm/README.md) records the historical human KHT work and the later repaired EEG-state implementation. Its frozen two-second forecast and external condition-transfer results leave the changing-state interpretation unvalidated. Historical and repaired definitions retain separate versions.
 
 A separate November 28 reanalysis reproduced Jamann et al.'s two published AIS-length/current-threshold associations from 13 and 11 cell rows, with R² 0.3631 and 0.7610. The adjusted animal-held-out prediction remains unestimated because the paired tables lack linked animal IDs and electrical covariates, and morphology followed recording. This supplies a structural-excitability comparison. The proposed optical carrier and reciprocal memory mechanism remain unresolved. [Jamann et al. (2021)](https://doi.org/10.1038/s41467-020-20232-x)
 
@@ -14,6 +14,14 @@ Opto-PING asks whether a measured electrical signal and a candidate hidden state
 This page brings the existing research back into the main reading path. The public record identifies the recovered 0A–0I packages and provides executable programs for 0J–0O. The original files, including unsuccessful gates, remain unchanged.
 
 [Research entrance](../README.md) · [Opto-PING research](README.md) · [Reproducibility programs](../reproducibility/README.md) · [Preserved Rung 0 collection](../studies/optoping-rung0/README.md)
+
+## December biological benchmark and next test
+
+The completed 1 December review records a reanalysis of four thalamus-targeted mice from Russo, Claar et al. (2025). Timed inhibition shifted the late cortical first-spike endpoint in the expected direction in each mouse, with mean shifts of 18.69 ms and 42.37 ms for the two intervention timings. This recovers a published intervention consequence. The primary LFP endpoint and exact author unit classification were unavailable, and the later intervention also reduced response availability. Neurons and trials retain their animal hierarchy.
+
+This is a biological benchmark, not identification of a unique Opto-PING loop. Functional feedback, structural contribution and an endogenous optical pathway require distinct observations. Laboratory optogenetic light is an intervention tool, not evidence for native optical transmission. Credit the source investigators and dataset before the PRAYCG secondary analysis. [Original study](https://doi.org/10.1038/s41467-025-58717-2)
+
+The next human matched-ping proposal uses OpenNeuro ds005779 only after qualifying native EEG, muscle-channel linkage, pulse markers and prestimulus support. No newly scored matched-ping result is reported here. The public programs below reproduce their original synthetic designs; they do not reproduce the mouse or human EEG follow-ups. Early 0A–0I archive redistribution remains unresolved.
 
 ## Start here
 

@@ -2,9 +2,9 @@
 
 **Current public PRAYCG Workbench release: [Public Alpha 11.14.1](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.14.1)**
 
-**Latest optical-credit correction: Public Alpha 11.4.1, retained in 11.14.0. Earlier source reviews retain their stated version and date.**
+**Latest optical-credit correction: Public Alpha 11.4.1, retained in 11.14.1. Earlier source reviews retain their stated version and date.**
 
-**Document revision:** 2.14 · **Updated:** 29 November 2026
+**Document revision:** 2.15 · **Updated:** 9 December 2026
 
 **PRAYCG development and protocol adaptation:** Hoyt Banks
 
@@ -31,6 +31,14 @@ Revision 2.10 checks the published Public Alpha 11.12.0 archive's selected requi
 Revision 2.11 adds the 11.13.0 software citation and a focused byte comparison of retained attribution records against 11.12.0. The new PRAYCG method revisions retain their declared evidence limits.
 
 Revision 2.12 records the Gamma and Decoder Gate attribution fixes in 11.13.1. See the [11.13.0 erratum and verification](docs/attribution/README.md#11130-erratum) and [machine-readable software citation](CITATION.cff).
+
+## December research documentation supplement
+
+Revision 2.15 reconciles the public reading indexes with Gamma Scalpel methods v1.5, CET-R v0.2 and API-A v0.1. Their release-specific citation files, source inventories and rights notices are linked from the [bibliography](research/bibliography/README.md). These manuscript versions do not change the Workbench software citation or its unchanged 11.14.1 notices.
+
+NeuroKit2's Makowski et al. (2021) reference and EEGLAB's Delorme and Makeig (2004) reference were checked against the projects' citation guidance on 9 December. Preserve algorithm-specific and plugin credits for operations actually used. MNE's EEGLAB-format import is distinct from running MATLAB EEGLAB. The corrected Delpy optical authorship and version-specific Decoder Gate literary sources remain applicable.
+
+The [Contact provenance correction](research/studies/contact-pilot/PROVENANCE_CORRECTION_2026_12_06.md) is a procedural clarification and does not rewrite historical execution receipts. New summaries credit upstream experiments separately from PRAYCG reanalysis and distinguish source data, software, methods and adapted material. Original PRAYCG licenses do not extend to upstream material. This supplement adds no new comprehensive source or redistribution clearance.
 
 ## Contents
 

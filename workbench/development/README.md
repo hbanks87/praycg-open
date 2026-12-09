@@ -12,6 +12,16 @@ Attach the seven-film and original Lantern ZIPs with their two manifests and two
 
 Record the ZIP's filename and SHA-256 before development. Keep the original archive unchanged, and give modified builds their own identities. Keep releases in separate folders and study recordings in separate data locations.
 
+## Current development and documentation checks
+
+Use the 11.14.1 release's source and build report for the current GUI implementation. Its numerical workers and attribution records retain their named versions; the research manuscript version is not an application version. The guidance below is explicitly historical.
+
+From a repository checkout, run `python tools/check_docs.py` before publishing documentation changes. It checks maintained Markdown/HTML relative links and heading targets, current release references and known excluded paths. It separately reports historical-document references; it does not rewrite archived originals. Run the same check before merging documentation changes. HTTP availability and release-asset digests require the separate live publication check.
+
+For new research deposits, retain the paper version, input/source identities, requirements, entry command, expected output, verification scope and applicable notices. Saved-table verification, raw-data replay, hardware tests and scientific validation remain distinct.
+
+The public application source is still supplied inside its release ZIP. A maintained extracted source tree and reproducible build pipeline remain a separately scoped roadmap task. Never copy a whole development workspace into the public repository.
+
 ## Historical 10.5.4 implementation guidance
 
 This section records the contracts and evidence inspected in 10.5.4.

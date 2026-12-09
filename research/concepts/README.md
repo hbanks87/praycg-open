@@ -1,6 +1,6 @@
 # Concepts
 
-Each guide defines the inputs, equations and time support of a research quantity. Its linked theory page records the latest interpretation and evidence.
+Each guide defines the inputs, equations and time support of a research quantity. Its linked theory page records the dated interpretation and evidence. December updates qualify several measurement candidates; they do not silently replace the original equations or the shipped algorithms.
 
 | Question | Guide |
 | --- | --- |

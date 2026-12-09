@@ -1,6 +1,18 @@
 # CET-R: sensory calibration, timing and interpretation
 
-## Research snapshot v0.1
+## Current research paper v0.2 — 6 December 2026
+
+The paper adds the acoustic benchmark through analysis v0.6: 19 people and 374 recordings, calibration and regularization comparisons, residual acoustic probes and unsuccessful personal penalty selection. The highest mean predictive skill is **0.23411% error reduction**, not 23.4% or a percentage of meaning. Acoustic information remains detectable in the residual.
+
+Subtracting the same sensory prediction from two conditions leaves their difference unchanged. Such a residual contrast cannot by itself establish meaning-specific activity. Sensory prediction, context effects and retained learning need distinct endpoints and evidence.
+
+[Release](https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.2-20261206) · [Paper PDF](https://github.com/hbanks87/praycg-open/releases/download/cetr-research-v0.2-20261206/CETR_Research_Paper_v0_2.pdf) · [Publication package](https://github.com/hbanks87/praycg-open/releases/download/cetr-research-v0.2-20261206/CETR_v0_2_Publication_Package.zip) · [Checksums](https://github.com/hbanks87/praycg-open/releases/download/cetr-research-v0.2-20261206/SHA256SUMS.txt) · [Citation](https://github.com/hbanks87/praycg-open/releases/download/cetr-research-v0.2-20261206/CITATION.cff) · [Rights](https://github.com/hbanks87/praycg-open/releases/download/cetr-research-v0.2-20261206/RIGHTS_AND_ATTRIBUTION.txt)
+
+Run `python verify_publication.py` from the extracted package to check the shipped file and source-export identities. Full analysis replay also needs the pinned source datasets, recorded environments and omitted model arrays/caches. The manuscript version v0.2 and benchmark version v0.6 identify different things.
+
+Read the [December 6 Contact anchor correction](../contact-pilot/PROVENANCE_CORRECTION_2026_12_06.md) with the historical snapshot. The original anchors were predeclared and participant-blinded; missing runner registration does not override that provenance.
+
+## Historical research snapshot v0.1
 
 The research snapshot, published on 28 November and promoted to a standard release on 29 November 2026, provides a portable 44-page HTML/PDF/text account, 22 unchanged archival originals, code and supporting evidence, source notices and checksums. Its research results run through 10 November, with the 18 and 21 November interpretation corrections incorporated. The package contains selected derived evidence and records the resources needed for further replay. [Research snapshot and downloads](https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.1-20261128)
 
