@@ -1,5 +1,15 @@
 # PRAYCG Workbench changelog
 
+## Public Alpha 11.15.0 | 12 December 2026
+
+The Protocol Atlas now offers 24 studies, 30 exploratory tasks and 10 calibrations. Fifteen tasks were retired and two older instruments remain historical. The definitions are preserved for reviewing past work. [Read all 81 decisions](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/ATLAS_REVIEW.md) or open [the research workflow](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/RESEARCH_REVIEW.md).
+
+[Public release](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.15.0) · [Test results](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/BUILD_REPORT.md) · [Research manuscripts](../research/studies/README.md)
+
+## Public Alpha 11.14.2 | 12 December 2026
+
+[The maintenance release](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.14.2) adds recording fingerprints and detached archive checks. It corrects evidence handling for response dates, shared support, Gamma comparisons and comparator receipts. Public 11.15.0 includes these changes.
+
 ## Repository documentation — 9 December 2026
 
 - Links Gamma Scalpel methods v1.5, CET-R v0.2 and API-A v0.1 from the project, studies, reproduction and citation indexes; adds the API-A study entrance.

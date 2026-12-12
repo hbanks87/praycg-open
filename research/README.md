@@ -1,5 +1,7 @@
 # Research
 
+Read the [seven research papers](studies/README.md) in the December 12 collection. The four new working drafts cover relationship recognition, optical timing, burst morphology and film editing. Their numerical companion retains the failed comparisons.
+
 The [theory topics](theory/README.md) connect PRAYCG's questions about recognition, significance, updating and persistence to their research records. The [concept guides](concepts/README.md) explain the quantities. The [algorithm guide](algorithms/README.md) identifies what each calculation can measure and which version implements it.
 
 | Read or run | Contents |

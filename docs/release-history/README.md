@@ -1,11 +1,13 @@
 # Release history
 
-**[Current public release, Public Alpha 11.14.1](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.14.1)**. Use the named Workbench ZIP and matching checksum. The [installation guide](../../workbench/docs/installation.md) covers manual installation and the signed companion required by Settings → Updates.
+**[Current public release, Public Alpha 11.15.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.15.0)**. Use the named Workbench ZIP and matching checksum. The [installation guide](../../workbench/docs/installation.md) covers manual installation and the signed companion required by Settings → Updates.
 
 ## Public releases and exact documentation
 
 | Release | Main change | Preserved documents |
 | --- | --- | --- |
+| [Public 11.15.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.15.0) | Curated Atlas, research reviews and seven papers | [Release notes](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/RELEASE_NOTES.md) · [Test record](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/BUILD_REPORT.md) · [Install](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/INSTALL_WORKFLOW.md) |
+| [Public 11.14.2](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.14.2) | Evidence and archive reliability patch | [Release notes](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.2/RELEASE_NOTES.md) · [Test record](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.2/BUILD_REPORT.md) · [Install](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.2/INSTALL_WORKFLOW.md) |
 | [Public 11.14.1](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.14.1) | GUI responsiveness during analysis reviews, process updates and durable workspace saves | [Changelog](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.1/CHANGELOG.md) · [Build report](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.1/BUILD_REPORT.md) · [Validation](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.1/RELEASE_VALIDATION.json) |
 | [11.14.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.14.0) | Movie completion, Atlas/hardware qualification and study-review tools | [Changelog](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.0/CHANGELOG.md) · [Build report](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.0/BUILD_REPORT.md) · [Execution validation](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.0/RELEASE_VALIDATION.json) |
 | [11.13.1](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.13.1) | Gamma and Decoder Gate credits, theory and implementation guides, Opto-PING source review | [Changelog](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.13.1/CHANGELOG.md) · [Build report](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.13.1/BUILD_REPORT.md) · [Attribution erratum](../attribution/README.md#11130-erratum) |
@@ -25,6 +27,10 @@ This is a selected reading index. [All GitHub releases](https://github.com/hbank
 
 ## Research releases
 
+### 12 December 2026
+
+The [seven-paper collection](../../research/studies/README.md) includes four new working drafts with an aggregate numerical companion. The previous three deposits retain their original versions.
+
 ### 11 December 2026
 
 - [Gamma Scalpel methods manuscript v1.6](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-methods-v1.6-20261211) covers screening, repeated measurements, spectral response and physical power.
@@ -37,7 +43,7 @@ This is a selected reading index. [All GitHub releases](https://github.com/hbank
 - [CET-R research paper v0.2](https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.2-20261206), 6 December: acoustic benchmark, residual interpretation and corrected Contact anchor provenance.
 - [API-A research paper v0.1](https://github.com/hbanks87/praycg-open/releases/tag/api-a-research-v0.1-20261206), 6 December: fixed-composite comparisons and the Auricle expansion. The [study page](../../research/studies/api-a/README.md) separately records the later shared-reference sensitivity.
 
-The [9 December documentation changelog](../../workbench/CHANGELOG.md#repository-documentation--9-december-2026) records the subsequent repository update. Workbench's application release and signed-update pointer remain 11.14.1.
+The [9 December documentation changelog](../../workbench/CHANGELOG.md#repository-documentation--9-december-2026) records the subsequent repository update. The current application at that time was 11.14.1.
 
 - [Gamma Scalpel methods v1.3](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-methods-v1.3-20261129) adds later development and audit findings, failed tests, expanded limitations and the archived-table verification program. The paper, supplement, editable files and reproduction package have separate checksums.
 - [Gamma Scalpel methods v1.2](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-methods-v1.2-20261125) provides the methods manuscript, supplement and reproduction package.

@@ -1,8 +1,12 @@
 # Attribution guide
 
-**[Public Workbench 11.14.1](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.14.1)** · [Software citation](../../CITATION.cff)
+**[Public Workbench 11.15.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.15.0)** · [Software citation](../../CITATION.cff)
 
 Use this guide to find the references for the software, methods and materials actually used in a study. The [master attribution record](../../CITATIONS_AND_ATTRIBUTION.md) contains the project citation and retained source reviews; the [research bibliography](../../research/bibliography/README.md) supplies method and software references.
+
+## Public 11.15.0 and the December 12 manuscripts
+
+The attribution registries and 234 notice files match Public 11.14.1. Cite the [software version](../../CITATION.cff) and the [individual papers](../../research/studies/README.md) used in your study. New working drafts remain under review.
 
 ## Research documentation — 9 December 2026
 

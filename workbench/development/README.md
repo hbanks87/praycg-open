@@ -14,7 +14,7 @@ Record the ZIP's filename and SHA-256 before development. Keep the original arch
 
 ## Current development and documentation checks
 
-Use the 11.14.1 release's source and build report for the current GUI implementation. Its numerical workers and attribution records retain their named versions; the research manuscript version is not an application version. The guidance below is explicitly historical.
+Use the 11.15.0 release's source and build report for the current GUI implementation. Its numerical workers and attribution records retain their named versions; the research manuscript version is not an application version. The guidance below is explicitly historical.
 
 From a repository checkout, run `python tools/check_docs.py` before publishing documentation changes. It checks maintained Markdown/HTML relative links and heading targets, current release references and known excluded paths. It separately reports historical-document references; it does not rewrite archived originals. Run the same check before merging documentation changes. HTTP availability and release-asset digests require the separate live publication check.
 

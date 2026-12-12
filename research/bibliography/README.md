@@ -1,5 +1,7 @@
 # Research bibliography and software credits
 
+See the [December 12 collection](../studies/README.md) for all seven papers, including four working drafts and their aggregate checks.
+
 ## Current research deposits — 11 December 2026
 
 | PRAYCG publication | Citation and reuse records |
@@ -34,10 +36,10 @@ API-A's other source comparisons retain the [Sugino gameplay dataset](https://ze
 - Banks, H. (2026). *CET-R Research Snapshot*, v0.1. Includes the portable report, selected archival originals and licensing/provenance records, with its replay limits stated in the package. [CET-R deposit](https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.1-20261128)
 - Jamann, N., et al. (2021). *Sensory input drives rapid homeostatic scaling of the axon initial segment in mouse barrel cortex*. Nature Communications. The Opto-PING comparison uses the authors' same-cell AIS-length/current-threshold tables and attributes the original experiment and workbook to them. Its reproduced pooled associations retain their cell/animal linkage limitations. [Original article](https://doi.org/10.1038/s41467-020-20232-x)
 
-The [theory topics](../theory/README.md) record the later reviews by construct. The [11.14.1 attribution guide](../../docs/attribution/README.md) remains the versioned reference for the shipped Workbench's NeuroKit2, EEGLAB, optical and Decoder Gate credits.
+The [theory topics](../theory/README.md) record the later reviews by construct. The [11.15.0 attribution guide](../../docs/attribution/README.md) remains the versioned reference for the shipped Workbench's NeuroKit2, EEGLAB, optical and Decoder Gate credits.
 
 
-**Current public release: [Public Alpha 11.14.1](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.14.1).**
+**Current public release: [Public Alpha 11.15.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.15.0).**
 
 The versioned entries below identify which release and operation each review covers.
 

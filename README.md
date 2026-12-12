@@ -2,11 +2,13 @@
 
 PRAYCG investigates how context, personal significance and analytic tasks affect the experience of a narrative and what persists afterward. The Workbench prepares studies, records supported brain and body signals, and analyzes saved recordings.
 
-**[Download Public Workbench 11.14.1](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.14.1)** · [Installation](workbench/docs/installation.md) · [Changelog](workbench/CHANGELOG.md)
+**[Download Public Workbench 11.15.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.15.0)** · [Installation](workbench/docs/installation.md) · [Changelog](workbench/CHANGELOG.md)
 
-The application and its source are in `PRAYCG_Workbench_Public_Alpha_11_14_1.zip`. The release also provides signed update metadata, checksums, and the optional seven-film and original Lantern Bridge stimulus installers.
+The application and its source are in `PRAYCG_Workbench_Public_Alpha_11_15_0.zip`. The release also provides signed update metadata, checksums, and the optional seven-film and original Lantern Bridge stimulus installers.
 
-Version 11.14.1 reduces GUI pauses during analysis reviews by reusing process rows, consolidating repeated path checks and saving study workspaces in the background. It includes the movie, hardware and study-review improvements from 11.14.0.
+The Protocol Atlas now offers 24 studies, 30 exploratory tasks and 10 calibrations. Fifteen tasks were retired and two older instruments remain historical. The definitions are preserved for reviewing past work. [Read all 81 decisions](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/ATLAS_REVIEW.md) or open [the research workflow](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/RESEARCH_REVIEW.md).
+
+Read the [seven research papers](research/studies/README.md) in the December 12 collection. The four new working drafts cover relationship recognition, optical timing, burst morphology and film editing. Their numerical companion retains the failed comparisons.
 
 | Find | Open |
 | --- | --- |

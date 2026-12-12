@@ -1,5 +1,7 @@
 # Analyze a recording and interpret results
 
+In Public 11.15.0, open **Analysis Forge → Results → Evidence and comparisons** to review a saved research record. Use [the review guide](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/RESEARCH_REVIEW.md) for supported formats, timing diagnostics, response records and interpretation limits. These read-only checks preserve the original analysis.
+
 Analysis Forge records the selected source, method version and usable support for each result. For an endpoint marked unavailable, inspect its prerequisites and coverage before comparing conditions. The [11.13 endpoint map](../../research/algorithms/public-alpha-11-13.md) explains how to interpret partial support. The [11.9.2 workspace guide](releases/alpha-11.9.2/package/GUIDED_WORKSPACE_11_8.md) preserves earlier workflow details.
 
 ## Run and inspect an analysis

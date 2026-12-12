@@ -1,5 +1,23 @@
 # Studies and reproducibility
 
+## Research papers | 12 December 2026
+
+The four version 0.1 working drafts below await author and peer review. The three earlier manuscripts retain their original versions and separate supporting deposits.
+
+| Manuscript | Evidence and limits |
+| --- | --- |
+| [When the Wrong Connection Lasts](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/01_MRED_Relationship_Recognition_v0_1_Public.pdf) | MRED. The same-session prediction gain was concentrated in eight cases. The public edition omits the case appendix. Delayed transfer remains open. |
+| [Low-Cost Optical Synchronization of Independent EEG and EMG Acquisition Systems](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/02_Dual_Optical_Timing_v0_1.pdf) | Two off-body board comparisons. The separate movie diagnostic timed out and missed a timing criterion. |
+| [How Burst Morphology Can Reverse Apparent Gamma–Theta Temporal Order](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/03_Burst_Morphology_v0_1.pdf) | Simulations. Paired sign reversals occurred only in the ideal envelopes. |
+| [Does Neural Activity Follow an Action or Its Narrative Relationship?](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/04_Action_or_Relationship_v0_1.pdf) | The primary film comparison failed. A secondary contrast warrants a fresh test. |
+| [Gamma Scalpel methods v1.6](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/Gamma_Scalpel_Methods_v1_6.pdf) | Artifact screening and burst preservation. [Supporting deposit](gamma-scalpel/README.md). |
+| [CET-R v0.3](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/CETR_Research_Paper_v0_3.pdf) | Sensory prediction and timing controls. [Supporting deposit](cetr/README.md). |
+| [API-A v0.2](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/API_A_Research_Paper_v0_2.pdf) | Autonomic response and limits on the availability interpretation. [Supporting deposit](api-a/README.md). |
+
+[Aggregate tables and numerical checks](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/Four_Studies_Public_Companion_20261212.zip) · [Gamma Scalpel supplement](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/Gamma_Scalpel_Supplementary_Information_v1_6.pdf) · [File checksums](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/SHA256SUMS.txt)
+
+The companion starts with derived tables. It omits individual response files and raw recordings. See each paper for its sources and analysis limits.
+
 ## Published methods
 
 [Gamma Scalpel methods v1.6](gamma-scalpel/README.md), [CET-R v0.3](cetr/README.md) and [API-A v0.2](api-a/README.md) provide their papers, evidence packages, citation records and reproduction limits. Dated follow-ups on the study pages are distinguished from the published editions.

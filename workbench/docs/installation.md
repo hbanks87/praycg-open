@@ -1,18 +1,18 @@
 # Installation and first launch
 
-## Public Alpha 11.14.1
+## Public Alpha 11.15.0
 
-1. Finish recording and close Workbench. Download the [public ZIP](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.1/PRAYCG_Workbench_Public_Alpha_11_14_1.zip) and its [checksum](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.1/PRAYCG_Workbench_Public_Alpha_11_14_1.zip.sha256). On Windows, run `Get-FileHash .\PRAYCG_Workbench_Public_Alpha_11_14_1.zip -Algorithm SHA256` and compare the full digest with the checksum.
-   Expected size: **47,626,409 bytes**. SHA-256: `0b6b70f2ba0689714f257d3de6f2c47abff8f8abe66825c4a955d7235f05b843`.
+1. Finish recording and close Workbench. Download the [public ZIP](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/PRAYCG_Workbench_Public_Alpha_11_15_0.zip) and its [checksum](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/PRAYCG_Workbench_Public_Alpha_11_15_0.zip.sha256). On Windows, run `Get-FileHash .\PRAYCG_Workbench_Public_Alpha_11_15_0.zip -Algorithm SHA256` and compare the full digest with the checksum.
+   Expected size: **48,104,424 bytes**. SHA-256: `95607137ef20c36c8a8baae6e6d09912f7f43e8d86020b0a500c831ed9d621fe`.
 2. Extract into a new writable folder. Keep your prior installation for rollback and keep study data outside the application folder.
 3. Use native Windows Python 3.11 with Tcl/Tk. Run `INSTALL.bat`, then `START.bat`. Verify your selected workspace, recording destinations and external program paths.
 4. For a first run, use `CREATE_SYNTHETIC_EXAMPLE.bat`. In Analysis Forge, select the generated run, complete the required checks and inspect Results.
 
-**Updating an existing installation.** Settings → Updates discovers signed public releases. For a local import, place the [signed update file](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.1/PRAYCG_Workbench_Public_Alpha_11_14_1.zip.update.json) beside the matching ZIP. Preserve your current shared Zuna location.
+**Updating an existing installation.** Open Settings → Updates. For a local import, place the [signed update file](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/PRAYCG_Workbench_Public_Alpha_11_15_0.zip.update.json) beside the matching ZIP. Preserve your current shared Zuna location.
 
 **Optional stimuli.** `INSTALL_STIMULUS_PACKAGE.bat` uses the pinned sources for the seven-film pack and original Lantern Bridge. The [stimulus catalog](../../examples/stimulus-masters/README.md) gives the release downloads, editions and rights.
 
-[Full release workflow](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.1/INSTALL_WORKFLOW.md) · [Hardware and recording](hardware-support.md) · [Troubleshooting](troubleshooting.md) · [Release history](../../docs/release-history/README.md)
+[Full release workflow](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/INSTALL_WORKFLOW.md) · [Hardware and recording](hardware-support.md) · [Troubleshooting](troubleshooting.md) · [Release history](../../docs/release-history/README.md)
 
 ## Earlier installation guides
 
