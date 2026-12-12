@@ -2,7 +2,7 @@
 
 ## Published methods
 
-[Gamma Scalpel methods v1.5](gamma-scalpel/README.md), [CET-R v0.2](cetr/README.md) and [API-A v0.1](api-a/README.md) provide their papers, evidence packages, citation records and reproduction limits. Dated follow-ups on the study pages are distinguished from the published editions.
+[Gamma Scalpel methods v1.6](gamma-scalpel/README.md), [CET-R v0.3](cetr/README.md) and [API-A v0.2](api-a/README.md) provide their papers, evidence packages, citation records and reproduction limits. Dated follow-ups on the study pages are distinguished from the published editions.
 
 
 Use this page to distinguish human pilot observations, synthetic tests and programs you can rerun. Each report keeps its own inputs, method version, results and limitations.

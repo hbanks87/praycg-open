@@ -1,14 +1,16 @@
 # CET-R: sensory calibration, timing and interpretation
 
-## Current research paper v0.2 — 6 December 2026
+## Current research paper v0.3 — 11 December 2026
 
-The paper adds the acoustic benchmark through analysis v0.6: 19 people and 374 recordings, calibration and regularization comparisons, residual acoustic probes and unsuccessful personal penalty selection. The highest mean predictive skill is **0.23411% error reduction**, not 23.4% or a percentage of meaning. Acoustic information remains detectable in the residual.
+The original audiobook benchmark through analysis v0.6 included 19 people and 374 recordings, calibration and regularization comparisons, residual acoustic probes and unsuccessful personal penalty selection. Its highest mean predictive skill is **0.23411% error reduction**, not 23.4% or a percentage of meaning. Acoustic information remains detectable in the residual.
+
+In a separate experiment, all 19 listeners reported a clarity benefit from matching text. All six adjusted intervals for the EEG cue effects included zero. Scaling the predicted EEG on separate sentences moved forward skill from −0.0912% to +0.0314%. The positive average concealed opposite errors across the two speech formats. Sound still predicted part of the residual.
 
 Subtracting the same sensory prediction from two conditions leaves their difference unchanged. Such a residual contrast cannot by itself establish meaning-specific activity. Sensory prediction, context effects and retained learning need distinct endpoints and evidence.
 
-[Release](https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.2-20261206) · [Paper PDF](https://github.com/hbanks87/praycg-open/releases/download/cetr-research-v0.2-20261206/CETR_Research_Paper_v0_2.pdf) · [Publication package](https://github.com/hbanks87/praycg-open/releases/download/cetr-research-v0.2-20261206/CETR_v0_2_Publication_Package.zip) · [Checksums](https://github.com/hbanks87/praycg-open/releases/download/cetr-research-v0.2-20261206/SHA256SUMS.txt) · [Citation](https://github.com/hbanks87/praycg-open/releases/download/cetr-research-v0.2-20261206/CITATION.cff) · [Rights](https://github.com/hbanks87/praycg-open/releases/download/cetr-research-v0.2-20261206/RIGHTS_AND_ATTRIBUTION.txt)
+[Release](https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.3-20261211) · [Paper PDF](https://github.com/hbanks87/praycg-open/releases/download/cetr-research-v0.3-20261211/CETR_Research_Paper_v0_3.pdf) · [Publication package](https://github.com/hbanks87/praycg-open/releases/download/cetr-research-v0.3-20261211/CETR_v0_3_Publication_Package.zip) · [Checksums](https://github.com/hbanks87/praycg-open/releases/download/cetr-research-v0.3-20261211/SHA256SUMS.txt) · [Citation](https://github.com/hbanks87/praycg-open/releases/download/cetr-research-v0.3-20261211/CITATION.cff) · [Rights](https://github.com/hbanks87/praycg-open/releases/download/cetr-research-v0.3-20261211/RIGHTS_AND_ATTRIBUTION.txt)
 
-Run `python verify_publication.py` from the extracted package to check the shipped file and source-export identities. Full analysis replay also needs the pinned source datasets, recorded environments and omitted model arrays/caches. The manuscript version v0.2 and benchmark version v0.6 identify different things.
+Run `python verify_publication.py` from the extracted package to check the shipped file and source-export identities. Full analysis replay also needs the pinned source datasets, recorded environments and omitted model arrays/caches. Paper v0.3 covers benchmark versions through 0.9. [The preceding deposit](https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.2-20261206) retains the earlier material.
 
 Read the [December 6 Contact anchor correction](../contact-pilot/PROVENANCE_CORRECTION_2026_12_06.md) with the historical snapshot. The original anchors were predeclared and participant-blinded; missing runner registration does not override that provenance.
 

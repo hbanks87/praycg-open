@@ -25,6 +25,14 @@ This is a selected reading index. [All GitHub releases](https://github.com/hbank
 
 ## Research releases
 
+### 11 December 2026
+
+- [Gamma Scalpel methods manuscript v1.6](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-methods-v1.6-20261211) covers screening, repeated measurements, spectral response and physical power.
+- [CET-R research paper v0.3](https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.3-20261211) covers acoustic calibration, cue effects and prediction on unseen sentences.
+- [API-A research paper v0.2](https://github.com/hbanks87/praycg-open/releases/tag/api-a-research-v0.2-20261211) covers the pressure-reference comparison and the POPANE measurement audit.
+
+### Previous research releases
+
 - [Gamma Scalpel methods v1.5](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-methods-v1.5-20261206), 6 December: completed reserved evaluation, later development and speech transfer, with the historical v1.4 base attached separately.
 - [CET-R research paper v0.2](https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.2-20261206), 6 December: acoustic benchmark, residual interpretation and corrected Contact anchor provenance.
 - [API-A research paper v0.1](https://github.com/hbanks87/praycg-open/releases/tag/api-a-research-v0.1-20261206), 6 December: fixed-composite comparisons and the Auricle expansion. The [study page](../../research/studies/api-a/README.md) separately records the later shared-reference sensitivity.

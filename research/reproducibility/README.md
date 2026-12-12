@@ -4,9 +4,9 @@
 
 | Deposit | Inputs and first command | What the public check establishes |
 | --- | --- | --- |
-| [Gamma Scalpel v1.5](../studies/gamma-scalpel/README.md) | Extract the v1.5 publication ZIP; also retain the attached v1.4 historical base for the full lineage. Run `python verify_publication.py` in v1.5. | Shipped file and source-export identities; the base's saved-table checks retain their own scope. Raw-data analysis needs separately acquired sources and environment. |
-| [CET-R v0.2](../studies/cetr/README.md) | Extract its publication ZIP and run `python verify_publication.py`. | File/source-export identities. Raw-data replay requires pinned datasets, environment and regenerated omitted model arrays. |
-| [API-A v0.1](../studies/api-a/README.md) | Extract its publication ZIP and run `python verify_publication.py`. | File/source-export identities. The package does not include the later shared-reference follow-up or all raw ECG inputs. |
+| [Gamma Scalpel v1.6](../studies/gamma-scalpel/README.md) | Extract the publication ZIP. Run `python verify_publication.py`, then `python manuscript_source/derive.py` in a copy. | Checks the listed files and rebuilds Table 9 and Figure 9 data. The v1.5 release retains the earlier archives. |
+| [CET-R v0.3](../studies/cetr/README.md) | Extract the publication ZIP. Run `python verify_publication.py`, then `python manuscript_source/derive.py` in a copy. | Checks the listed files and rebuilds Tables 2 and 3 using the degraded-speech exports. Source recordings and fitted arrays remain separate. |
+| [API-A v0.2](../studies/api-a/README.md) | Extract the publication ZIP. Run `python verify_publication.py`, then `python manuscript_source/derive.py` in a copy. | Checks the listed files and reconstructs Table 4 from held-out predictions. The POPANE checks address measurement eligibility only. |
 
 Use each release's `SHA256SUMS.txt` before extraction and retain the verifier's output, environment and any deviations. These deposits are evidence packages, not turnkey data installers or independent replications. Later study-page summaries do not expand an older package's contents.
 

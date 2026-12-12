@@ -2,21 +2,29 @@
 
 Gamma Scalpel evaluates EEG artifact screening against recorded peripheral activity and signal preservation at equal retained duration.
 
-## Current methods paper v1.5 — 6 December 2026
+## Current methods paper v1.6 — 11 December 2026
 
 The paper incorporates the completed 80-person reserved evaluation, later dual-band development, reference geometry and speech transfer. The first reserved evaluation passed 9 of 13 gates and failed the joint criterion; later analyses reused that cohort. Preserving average added response per retained second does not mean preserving every burst. The eight-person speech test preserved selected-window membership but did not establish reliable individual amplitudes or cortical origin.
 
-[Release](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-methods-v1.5-20261206) · [Paper PDF](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-methods-v1.5-20261206/Gamma_Scalpel_Methods_v1_5.pdf) · [Supplement PDF](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-methods-v1.5-20261206/Gamma_Scalpel_Supplementary_Information_v1_5.pdf) · [Checksums](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-methods-v1.5-20261206/SHA256SUMS.txt) · [Citation](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-methods-v1.5-20261206/CITATION.cff)
+[Release](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-methods-v1.6-20261211) · [Paper PDF](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-methods-v1.6-20261211/Gamma_Scalpel_Methods_v1_6.pdf) · [Supplement PDF](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-methods-v1.6-20261211/Gamma_Scalpel_Supplementary_Information_v1_6.pdf) · [Checksums](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-methods-v1.6-20261211/SHA256SUMS.txt) · [Citation](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-methods-v1.6-20261211/CITATION.cff)
 
-For the complete deposited lineage, download both `Gamma_Scalpel_v1_5_Publication_Package.zip` and the separately attached historical `Gamma_Scalpel_Publication_Package_v1_4.zip`. Read the v1.5 paper and supplement as current; the base archive preserves its earlier claims and date. Run `python verify_publication.py` inside the extracted v1.5 package to check file and source-export identities. This does not rerun all waveform analyses. Raw recordings and large caches require the separately identified data and environment.
+[Publication package](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-methods-v1.6-20261211/Gamma_Scalpel_v1_6_Publication_Package.zip) · [Previous v1.5 deposit and v1.4 base archive](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-methods-v1.5-20261206)
 
-Original PRAYCG code is MIT licensed; the manuscript and original figures are CC BY 4.0. Dataset and upstream software terms remain separate. [Rights and attribution](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-methods-v1.5-20261206/RIGHTS_AND_ATTRIBUTION.txt)
+Extract v1.6 and run `python verify_publication.py` to check the listed files. Run `python manuscript_source/derive.py` in a working copy to rebuild Table 9 and the Figure 9 data. The earlier archives remain separate. Raw recordings and model caches require separate access.
 
-## Follow-up reviewed 8 December 2026
+Original PRAYCG code is MIT licensed; the manuscript and original figures are CC BY 4.0. Dataset and upstream software terms remain separate. [Rights and attribution](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-methods-v1.6-20261211/RIGHTS_AND_ATTRIBUTION.txt)
+
+## Known additions and background choice
+
+In 15 participants with enough data for 16-window averages, the local measurement covered its own known spectral response at both electrodes in 96.5% and 96.6% of estimates at 38.75 and 53.75 Hz. For total injected power those rates were 81.3% and 78.6%. Nearby controls lowered average error for a different, wider band measurement, but individual estimates remained imprecise.
+
+The two-control follow-up used the original eight development participants. Across all retained time, it improved error by only 1.1% and 2.2%. See Supplement S19 for support and selection limits.
+
+## Earlier repeated-measurement study, 8 December 2026
 
 Repeated power averaging improved recovery of a known added component in six qualifying, previously unused participants from the public speech dataset. Moving from one to sixteen target windows reduced mean current-reference power error by 62.1% at 38.75 Hz and 64.9% at 53.75 Hz. Sixteen windows pool 32 seconds of target recording; this does not establish that precision for a single brief natural event.
 
-Matching independent background periods showed no clear additional benefit over random backgrounds, and pooling without time-background subtraction gave slightly lower mean error. Duration-dependent transfer bias and unreliable nominal uncertainty coverage remain unresolved. The screen is unchanged. This dated project-review summary is later than the v1.5 deposit; the follow-up workspace is not a new public reproduction package. The proposed next bias/drift separation is not reported as completed.
+Matching independent background periods showed no clear advantage over random backgrounds in that six-person comparison. The later test of nearby controls changed the distance in time between target and reference. The two comparisons answer different questions.
 
 ## Earlier methods paper v1.3
 
