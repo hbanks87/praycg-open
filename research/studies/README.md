@@ -2,11 +2,11 @@
 
 ## Research papers | 12 December 2026
 
-The four version 0.1 working drafts below await author and peer review. The three earlier manuscripts retain their original versions and separate supporting deposits.
+MRED is now at draft 0.2. The other three December 12 drafts remain at 0.1. All four await author and peer review. The three earlier manuscripts retain their original versions and separate supporting deposits.
 
 | Manuscript | Evidence and limits |
 | --- | --- |
-| [When the Wrong Connection Lasts](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/01_MRED_Relationship_Recognition_v0_1_With_Appendix.pdf) | MRED, draft 0.1 with appendix. Eight cases accounted for 99.3% of the net prediction gain with predictions held fixed. Page 7 gives the eight cases and the results by story. Delayed transfer remains untested. |
+| [When the Wrong Connection Persists Within a Session](https://github.com/hbanks87/praycg-open/releases/download/mred-research-v0.2-20261212/MRED_Relationship_Recognition_v0_2.pdf) | [MRED 0.2 and numerical companion](https://github.com/hbanks87/praycg-open/releases/tag/mred-research-v0.2-20261212). Eight cases drove 99.3% of the net gain. The interval included zero. Applying a relationship the next day remains untested. |
 | [Low-Cost Optical Synchronization of Independent EEG and EMG Acquisition Systems](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/02_Dual_Optical_Timing_v0_1.pdf) | Two off-body board comparisons. The separate movie diagnostic timed out and missed a timing criterion. |
 | [How Burst Morphology Can Reverse Apparent Gamma–Theta Temporal Order](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/03_Burst_Morphology_v0_1.pdf) | Simulations. Paired sign reversals occurred only in the ideal envelopes. |
 | [Does Neural Activity Follow an Action or Its Narrative Relationship?](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/04_Action_or_Relationship_v0_1.pdf) | The primary film comparison failed. A secondary contrast warrants a fresh test. |
@@ -16,9 +16,9 @@ The four version 0.1 working drafts below await author and peer review. The thre
 
 [Aggregate tables and numerical checks](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/Four_Studies_Public_Companion_20261212.zip) · [Gamma Scalpel supplement](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/Gamma_Scalpel_Supplementary_Information_v1_6.pdf) · [Original release checksums](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/SHA256SUMS.txt)
 
-**MRED appendix.** [Grob et al. (2023), Universität Hamburg](https://doi.org/10.25592/uhhfdm.12928) released the source data under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [seven-page edition](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/01_MRED_Relationship_Recognition_v0_1_With_Appendix.pdf) adds the case and story tables without changing the main analysis. The earlier six-page PDF, original release notes and original checksum list remain available for reference. The seven-page edition has its own [SHA-256 checksum](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/01_MRED_Relationship_Recognition_v0_1_With_Appendix.pdf.sha256).
+**MRED version history.** [Draft 0.2](https://github.com/hbanks87/praycg-open/releases/tag/mred-research-v0.2-20261212) retains both appendix tables and shows all eight predictions. The [earlier draft with appendix](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/01_MRED_Relationship_Recognition_v0_1_With_Appendix.pdf) remains available. The title of the original draft was *When the Wrong Connection Lasts*. Source data come from [Grob et al. (2023)](https://doi.org/10.25592/uhhfdm.12928) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-The companion starts with derived tables. It omits individual response files and raw recordings. See each paper for its sources and analysis limits.
+The four-study companion starts with derived tables. It omits individual response files and raw recordings. See each paper for its sources and analysis limits.
 
 ## Published methods
 

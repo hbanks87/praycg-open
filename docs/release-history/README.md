@@ -29,6 +29,8 @@ This is a selected reading index. [All GitHub releases](https://github.com/hbank
 
 ### 12 December 2026
 
+- [MRED research paper v0.2](https://github.com/hbanks87/praycg-open/releases/tag/mred-research-v0.2-20261212) revises the first manuscript in the collection. Both appendix tables remain available. The gain depended on eight cases and failed the uncertainty criterion.
+
 The [seven-paper collection](../../research/studies/README.md) includes four new working drafts with an aggregate numerical companion. The previous three deposits retain their original versions.
 
 ### 11 December 2026
