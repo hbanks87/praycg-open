@@ -1,18 +1,22 @@
 # Studies and reproducibility
 
-## Research papers | 12 December 2026
+## Research papers | 15 December 2026
 
-MRED is now at draft 0.2. The other three December 12 drafts remain at 0.1. All four await author and peer review. The three earlier manuscripts retain their original versions and separate supporting deposits.
+Six revised papers open with a two-page update dated 15 December. Cite update pages separately from the earlier manuscript that follows. Its original page numbers, figures, negative tests and appendices are intact. API-A v0.3 is unchanged from its [own deposit](https://github.com/hbanks87/praycg-open/releases/tag/api-a-research-v0.3-20261215). All seven are research drafts awaiting peer review.
 
-| Manuscript | Evidence and limits |
+| Paper and edition | What the update tests |
 | --- | --- |
-| [When the Wrong Connection Persists Within a Session](https://github.com/hbanks87/praycg-open/releases/download/mred-research-v0.2-20261212/MRED_Relationship_Recognition_v0_2.pdf) | [MRED 0.2 and numerical companion](https://github.com/hbanks87/praycg-open/releases/tag/mred-research-v0.2-20261212). Eight cases drove 99.3% of the net gain. The interval included zero. Applying a relationship the next day remains untested. |
-| [Low-Cost Optical Synchronization of Independent EEG and EMG Acquisition Systems](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/02_Dual_Optical_Timing_v0_1.pdf) | Two off-body board comparisons. The separate movie diagnostic timed out and missed a timing criterion. |
-| [How Burst Morphology Can Reverse Apparent Gamma–Theta Temporal Order](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/03_Burst_Morphology_v0_1.pdf) | Simulations. Paired sign reversals occurred only in the ideal envelopes. |
-| [Does Neural Activity Follow an Action or Its Narrative Relationship?](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/04_Action_or_Relationship_v0_1.pdf) | The primary film comparison failed. A secondary contrast warrants a fresh test. |
-| [Gamma Scalpel methods v1.6](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/Gamma_Scalpel_Methods_v1_6.pdf) | Artifact screening and burst preservation. [Supporting deposit](gamma-scalpel/README.md). |
-| [CET-R v0.3](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/CETR_Research_Paper_v0_3.pdf) | Sensory prediction and timing controls. [Supporting deposit](cetr/README.md). |
-| [API-A v0.2](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/API_A_Research_Paper_v0_2.pdf) | Autonomic response and limits on the availability interpretation. [Supporting deposit](api-a/README.md). |
+| [Gamma Scalpel methods v1.7](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/Gamma_Scalpel_Methods_v1_7.pdf) | A detector can preserve a signal during screening and still miss it in the retained data. In speech EEG, weak simulated bursts were barely distinguishable from background even after pooling 16 repetitions. |
+| [CET-R v0.4](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/CETR_Research_Paper_v0_4.pdf) | Viewers who correctly anticipated the original action more often remembered a changed ending one week later. Adding neural measurements produced small, uncertain gains across separate studies. |
+| [MRED v0.3 · When the Wrong Connection Persists Within a Session](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/MRED_Relationship_Recognition_v0_3.pdf) | Misleading feedback shifted first choices on new pairs. The most informative test of a remembered relationship, where neither choice appeared in the misleading comparison, remained inconclusive. |
+| [Low-Cost Optical Synchronization of Independent EEG and EMG Acquisition Systems v0.2](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/02_Dual_Optical_Timing_v0_2.pdf) | Turning the laptop screen from 20% to 80% raised the median white reading nearly sixfold. The contrast-to-noise ratio barely moved. The source of the variation remains unresolved. |
+| [How Burst Morphology Can Reverse Apparent Gamma–Theta Temporal Order v0.2](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/03_Burst_Morphology_v0_2.pdf) | At 125 and 250 Hz the directional test passed 45 of 98 simulated conditions. Comparing the same conditions by name shows that only 44 passed at both rates. |
+| [Does Neural Activity Follow an Action or Its Narrative Relationship? v0.2](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/04_Action_or_Relationship_v0_2.pdf) | Counting each viewer equally left the two films pointing in opposite directions. In the primary film, the original and reordered edits still disagreed about whether the second shot produced the larger response. |
+| [API-A v0.3](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/API_A_Research_Paper_v0_3.pdf) | The fixed cardiac score showed a repeatable pattern during development. General predictive advantage and an interpretation as autonomic availability remain unestablished. |
+
+Download the [aggregate tables and checks](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/Research_Evidence_20261215.zip) and the [original Gamma Scalpel screening supplement v1.6](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/Gamma_Scalpel_Supplementary_Information_v1_6.pdf). The supplement covers the earlier benchmark. The new companion checks selected aggregate results. It cannot reproduce the entire analysis from raw observations. See the [source studies and credits](https://github.com/hbanks87/praycg-open/blob/main/research/bibliography/README.md).
+
+## Earlier deposits and supporting material
 
 [Aggregate tables and numerical checks](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/Four_Studies_Public_Companion_20261212.zip) · [Gamma Scalpel supplement](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/Gamma_Scalpel_Supplementary_Information_v1_6.pdf) · [Original release checksums](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/SHA256SUMS.txt)
 
@@ -20,7 +24,7 @@ MRED is now at draft 0.2. The other three December 12 drafts remain at 0.1. All 
 
 The four-study companion starts with derived tables. It omits individual response files and raw recordings. See each paper for its sources and analysis limits.
 
-## Published methods
+## Earlier methods packages
 
 [Gamma Scalpel methods v1.6](gamma-scalpel/README.md), [CET-R v0.3](cetr/README.md) and [API-A v0.2](api-a/README.md) provide their papers, evidence packages, citation records and reproduction limits. Dated follow-ups on the study pages are distinguished from the published editions.
 

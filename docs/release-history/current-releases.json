@@ -1,7 +1,9 @@
 {
-  "reviewed": "2026-12-12",
-  "workbench_tag": "PRAYCG_Workbench_Public_A11.15.0",
+  "reviewed": "2026-12-15",
+  "workbench_tag": "PRAYCG_Workbench_Public_A11.16.0",
   "research_tags": [
+    "PRAYCG_Workbench_Public_A11.16.0",
+    "api-a-research-v0.3-20261215",
     "mred-research-v0.2-20261212",
     "gamma-scalpel-methods-v1.6-20261211",
     "cetr-research-v0.3-20261211",
@@ -10,45 +12,45 @@
   ],
   "required_text": {
     "README.md": [
-      "Public Workbench 11.15.0",
-      "Gamma Scalpel methods v1.6",
-      "CET-R v0.3",
-      "API-A v0.2"
+      "Public Workbench 11.16.0",
+      "Gamma Scalpel methods v1.7",
+      "CET-R v0.4",
+      "API-A v0.3"
     ],
     "research/studies/gamma-scalpel/README.md": [
-      "Current methods paper v1.6",
+      "Current methods paper v1.7",
       "gamma-scalpel-methods-v1.6-20261211"
     ],
     "research/studies/cetr/README.md": [
-      "Current research paper v0.3",
+      "Current research paper v0.4",
       "cetr-research-v0.3-20261211"
     ],
     "research/studies/api-a/README.md": [
-      "Research paper v0.2",
-      "api-a-research-v0.2-20261211"
+      "Research paper v0.3",
+      "api-a-research-v0.3-20261215"
     ],
     "research/bibliography/README.md": [
-      "**Current public release: [Public Alpha 11.15.0]",
+      "**Current public release: [Public Alpha 11.16.0]",
       "gamma-scalpel-methods-v1.6-20261211",
       "cetr-research-v0.3-20261211",
-      "api-a-research-v0.2-20261211"
+      "api-a-research-v0.3-20261215"
     ],
     "research/algorithms/README.md": [
-      "The public Workbench is 11.15.0."
+      "The public Workbench is 11.16.0."
     ],
     "docs/attribution/README.md": [
-      "Public Workbench 11.15.0"
+      "Public Workbench 11.16.0"
     ],
     "docs/release-history/README.md": [
-      "Current public release, Public Alpha 11.15.0",
+      "Current public release, Public Alpha 11.16.0",
       "gamma-scalpel-methods-v1.6-20261211",
       "cetr-research-v0.3-20261211",
-      "api-a-research-v0.2-20261211"
+      "api-a-research-v0.3-20261215"
     ],
     "research/reproducibility/README.md": [
-      "Gamma Scalpel v1.6",
-      "CET-R v0.3",
-      "API-A v0.2"
+      "Gamma Scalpel methods v1.7",
+      "CET-R v0.4",
+      "API-A v0.3"
     ],
     "research/studies/README.md": [
       "When the Wrong Connection Lasts",
@@ -56,13 +58,26 @@
       "Four_Studies_Public_Companion_20261212.zip",
       "Low-Cost Optical Synchronization",
       "Does Neural Activity Follow an Action",
-      "API-A v0.2",
-      "Gamma Scalpel methods v1.6",
-      "CET-R v0.3"
+      "API-A v0.3",
+      "Gamma Scalpel methods v1.7",
+      "CET-R v0.4",
+      "Research_Evidence_20261215.zip",
+      "MRED v0.3",
+      "Gamma_Scalpel_Supplementary_Information_v1_6.pdf"
     ],
     "workbench/docs/installation.md": [
-      "PRAYCG_Workbench_Public_Alpha_11_15_0.zip",
-      "95607137ef20c36c8a8baae6e6d09912f7f43e8d86020b0a500c831ed9d621fe"
+      "PRAYCG_Workbench_Public_Alpha_11_16_0.zip",
+      "bd3b1cd4373822bc7e1e1d4c790624d9131063c3e01299899c65829034add2b0"
+    ],
+    "docs/attribution/alpha-11.16.0/README.md": [
+      "EMG Monitor 0.1.0",
+      "1883b793419815b4155f0c9374da414509131486",
+      "10.1162/IMAG.a.136"
+    ],
+    "CITATIONS_AND_ATTRIBUTION.md": [
+      "2.17",
+      "11.16.0",
+      "EMG Monitor"
     ]
   }
 }

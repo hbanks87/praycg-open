@@ -2,7 +2,13 @@
 
 Gamma Scalpel evaluates EEG artifact screening against recorded peripheral activity and signal preservation at equal retained duration.
 
-## Current methods paper v1.6 — 11 December 2026
+## Current methods paper v1.7 | 15 December 2026
+
+[Gamma Scalpel methods v1.7](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/Gamma_Scalpel_Methods_v1_7.pdf). A detector can preserve a signal during screening and still miss it in the retained data. In speech EEG, weak simulated bursts were barely distinguishable from background even after pooling 16 repetitions.
+
+The experiment adds bursts after selection. A screen that retains a window and a detector that finds a signal in it answer different questions. See the [aggregate tables and checks](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/Research_Evidence_20261215.zip).
+
+## Earlier methods paper v1.6 — 11 December 2026
 
 The paper incorporates the completed 80-person reserved evaluation, later dual-band development, reference geometry and speech transfer. The first reserved evaluation passed 9 of 13 gates and failed the joint criterion; later analyses reused that cohort. Preserving average added response per retained second does not mean preserving every burst. The eight-person speech test preserved selected-window membership but did not establish reliable individual amplitudes or cortical origin.
 

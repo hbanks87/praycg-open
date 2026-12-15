@@ -1,6 +1,12 @@
 # CET-R: sensory calibration, timing and interpretation
 
-## Current research paper v0.3 — 11 December 2026
+## Current research paper v0.4 | 15 December 2026
+
+[CET-R v0.4](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/CETR_Research_Paper_v0_4.pdf). Viewers who correctly anticipated the original action more often remembered a changed ending one week later. Adding neural measurements produced small, uncertain gains across separate studies.
+
+The ending analysis estimates prediction error on ten held-out viewers. The confidence interval includes zero. The separate spoken and imaging studies use different samples. See the [aggregate tables and checks](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/Research_Evidence_20261215.zip).
+
+## Earlier research paper v0.3 — 11 December 2026
 
 The original audiobook benchmark through analysis v0.6 included 19 people and 374 recordings, calibration and regularization comparisons, residual acoustic probes and unsuccessful personal penalty selection. Its highest mean predictive skill is **0.23411% error reduction**, not 23.4% or a percentage of meaning. Acoustic information remains detectable in the residual.
 

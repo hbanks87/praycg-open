@@ -1,6 +1,10 @@
 # Reproducibility and replication
 
-## Published methods packages
+## 15 December research checks
+
+[Gamma Scalpel methods v1.7](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/Gamma_Scalpel_Methods_v1_7.pdf), [CET-R v0.4](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/CETR_Research_Paper_v0_4.pdf), [MRED v0.3 · When the Wrong Connection Persists Within a Session](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/MRED_Relationship_Recognition_v0_3.pdf) and the optical timing, burst morphology and film EEG papers share the [aggregate tables and checks](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/Research_Evidence_20261215.zip). Extract the ZIP and run python check_tables.py with Python 3.10 or later. It checks the included file digests, selected reported numbers, paired simulation outcomes and film contrasts. It does not refit models or reconstruct raw recordings. [API-A v0.3](https://github.com/hbanks87/praycg-open/releases/tag/api-a-research-v0.3-20261215) carries its own evidence limits.
+
+## Earlier methods packages
 
 | Deposit | Inputs and first command | What the public check establishes |
 | --- | --- | --- |

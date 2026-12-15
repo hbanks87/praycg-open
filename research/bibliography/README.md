@@ -1,8 +1,22 @@
 # Research bibliography and software credits
 
-See the [December 12 collection](../studies/README.md) for all seven papers, including four working drafts and their aggregate checks.
+## December 15 research editions
 
-## Current research deposits — 11 December 2026
+Banks, H. (2026). Cite the title printed in the manuscript, its edition below and its [versioned deposit](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.16.0). For the two-page updates, include the update title and date. Sources for new analyses follow each paper. Earlier methods, data credits and licenses remain in the appended manuscripts.
+
+- [Gamma Scalpel methods v1.7](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/Gamma_Scalpel_Methods_v1_7.pdf). [OpenNeuro ds005403 v1.0.1 · Delayed Auditory Feedback EEG/EGG](https://openneuro.org/datasets/ds005403/versions/1.0.1) · [Original screening benchmark, supplementary methods and archived code](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-methods-v1.6-20261211).
+- [CET-R v0.4](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/CETR_Research_Paper_v0_4.pdf). [Sievers et al. · Ambiguous films and consensus](https://doi.org/10.1038/s41467-023-43253-8) · [Stawarczyk et al. · Activity changes and fMRI](https://pmc.ncbi.nlm.nih.gov/articles/PMC7703536/) · [Stawarczyk et al. · Spoken predictions and later memory](https://pubmed.ncbi.nlm.nih.gov/37384437/) · [CET-R acoustic benchmark and original supplement](https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.3-20261211).
+- [MRED v0.3 · When the Wrong Connection Persists Within a Session](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/MRED_Relationship_Recognition_v0_3.pdf). [Ciranka et al. · Learning ranked items and inferring new relations](https://doi.org/10.1038/s41562-021-01263-w) · [Illusory implications · Experiment 2 and author-keyed outcomes](https://doi.org/10.1098/rsos.240716) · [Wilson and Bauer · Integration of separate facts](https://doi.org/10.3758/s13421-021-01155-4) · [Nelli et al. · Linking two learned rankings](https://doi.org/10.1016/j.neuron.2023.02.014).
+- [Low-Cost Optical Synchronization of Independent EEG and EMG Acquisition Systems v0.2](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/02_Dual_Optical_Timing_v0_2.pdf). [OpenBCI · Cyton external trigger and analog input documentation](https://docs.openbci.com/Cyton/CytonExternal/) · [LabRecorder issue 149 · Reproduction and local test scope](https://github.com/labstreaminglayer/App-LabRecorder/issues/149) · [LabRecorder pull request 162 · Timestamp correction](https://github.com/labstreaminglayer/App-LabRecorder/pull/162) · [LabRecorder 1.19.0 release](https://github.com/labstreaminglayer/App-LabRecorder/releases/tag/v1.19.0).
+- [How Burst Morphology Can Reverse Apparent Gamma–Theta Temporal Order v0.2](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/03_Burst_Morphology_v0_2.pdf). [Original simulation paper and calibration rules](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/03_Burst_Morphology_v0_1.pdf) · [Archived simulation tables and code · 03_direction.csv](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/Four_Studies_Public_Companion_20261212.zip).
+- [Does Neural Activity Follow an Action or Its Narrative Relationship? v0.2](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/04_Action_or_Relationship_v0_2.pdf). [Papp-Zipernovszky et al. (2023) · Film comprehension, nCognito](https://doi.org/10.14232/ncognito/2023.1.40-58) · [Csanády EEG study and earlier PRAYCG methods](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/04_Action_or_Relationship_v0_1.pdf) · [Original group contrasts · 04_sensitivity.csv](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/Four_Studies_Public_Companion_20261212.zip).
+- [API-A v0.3](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/API_A_Research_Paper_v0_3.pdf). [API-A manuscript and source document](https://github.com/hbanks87/praycg-open/releases/tag/api-a-research-v0.3-20261215).
+
+The MRED follow-ups include the [ranked-item materials](https://doi.org/10.5281/zenodo.5561411) and [implication study materials](https://github.com/derekpowell/illusory-implication/tree/af73baa1374dace5a2ee6b2cddde08f9d2ecce64). The [aggregate tables and checks](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/Research_Evidence_20261215.zip) include selected group-level results. Please cite the original studies and observe their data terms.
+
+For the live signal display, see the [EMG Monitor software and method credits](https://github.com/hbanks87/praycg-open/blob/main/docs/attribution/alpha-11.16.0/README.md). The [master attribution record](https://github.com/hbanks87/praycg-open/blob/main/CITATIONS_AND_ATTRIBUTION.md) and the distributed license notices have separate purposes.
+
+## Earlier research deposits — 11 December 2026
 
 | PRAYCG publication | Citation and reuse records |
 | --- | --- |
@@ -36,10 +50,10 @@ API-A's other source comparisons retain the [Sugino gameplay dataset](https://ze
 - Banks, H. (2026). *CET-R Research Snapshot*, v0.1. Includes the portable report, selected archival originals and licensing/provenance records, with its replay limits stated in the package. [CET-R deposit](https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.1-20261128)
 - Jamann, N., et al. (2021). *Sensory input drives rapid homeostatic scaling of the axon initial segment in mouse barrel cortex*. Nature Communications. The Opto-PING comparison uses the authors' same-cell AIS-length/current-threshold tables and attributes the original experiment and workbook to them. Its reproduced pooled associations retain their cell/animal linkage limitations. [Original article](https://doi.org/10.1038/s41467-020-20232-x)
 
-The [theory topics](../theory/README.md) record the later reviews by construct. The [11.15.0 attribution guide](../../docs/attribution/README.md) remains the versioned reference for the shipped Workbench's NeuroKit2, EEGLAB, optical and Decoder Gate credits.
+The [theory topics](../theory/README.md) record the later reviews by construct. The [11.16.0 attribution guide](../../docs/attribution/README.md) remains the versioned reference for the shipped Workbench's NeuroKit2, EEGLAB, optical and Decoder Gate credits.
 
 
-**Current public release: [Public Alpha 11.15.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.15.0).**
+**Current public release: [Public Alpha 11.16.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.16.0).**
 
 The versioned entries below identify which release and operation each review covers.
 

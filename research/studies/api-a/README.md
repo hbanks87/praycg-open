@@ -1,6 +1,12 @@
 # API-A: fixed cardiac composite and independent outcomes
 
-## Research paper v0.2 — 11 December 2026
+## Research paper v0.3 | 15 December 2026
+
+[API-A v0.3](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/API_A_Research_Paper_v0_3.pdf). The fixed cardiac score showed a repeatable pattern during development. General predictive advantage and an interpretation as autonomic availability remain unestablished.
+
+The [original v0.3 release](https://github.com/hbanks87/praycg-open/releases/tag/api-a-research-v0.3-20261215) includes the editable manuscript and PDF. The earlier evidence package below covers v0.2.
+
+## Earlier research paper v0.2 — 11 December 2026
 
 API-A combines baseline-referenced heart rate, RMSSD, SDNN and absolute heart-rate slope. The [theory page](../../theory/api-a/README.md) and [concept definition](../../concepts/autonomic-availability.md) specify the fixed score. Its proposed availability interpretation requires an independent demand or regulatory outcome and comparisons with simpler cardiac measures.
 

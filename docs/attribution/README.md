@@ -1,8 +1,12 @@
 # Attribution guide
 
-**[Public Workbench 11.15.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.15.0)** · [Software citation](../../CITATION.cff)
+**[Public Workbench 11.16.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.16.0)** · [Software citation](../../CITATION.cff)
 
 Use this guide to find the references for the software, methods and materials actually used in a study. The [master attribution record](../../CITATIONS_AND_ATTRIBUTION.md) contains the project citation and retained source reviews; the [research bibliography](../../research/bibliography/README.md) supplies method and software references.
+
+## Public 11.16.0 and the December 15 research updates
+
+Public Alpha 11.16.0 carries forward the two attribution registries and 234 notice files from 11.15.0 without modification. The [EMG Monitor credits](https://github.com/hbanks87/praycg-open/blob/main/docs/attribution/alpha-11.16.0/README.md) identify its dependencies, signal processing and design references. The [research bibliography](https://github.com/hbanks87/praycg-open/blob/main/research/bibliography/README.md) lists sources for the updated papers. Cite the edition and method actually used.
 
 ## Public 11.15.0 and the December 12 manuscripts
 

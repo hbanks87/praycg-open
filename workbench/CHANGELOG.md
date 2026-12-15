@@ -1,5 +1,13 @@
 # PRAYCG Workbench changelog
 
+## Public Alpha 11.16.0 | 15 December 2026
+
+Open **Live Monitor & Offline Replay → EMG Monitor → Synthetic demo**. From the same menu, choose selected live streams, a loaded recording or a local XDF. The viewer shows muscle activity alongside available EEG, EOG, light and marker tracks. It runs separately and leaves recordings unchanged.
+
+The two compact EMG previews now keep both extremes in each occupied display bin. The previous preview lost a 20 ms synthetic burst at 20 of 40 tested starting positions. Both revised previews retained the peaks at all 40. This checks display behavior only. See the [viewer guide](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/EMG_MONITOR.md), [synthetic example](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/EMG_Demo.png) and [methods and credits](https://github.com/hbanks87/praycg-open/blob/main/docs/attribution/alpha-11.16.0/README.md).
+
+The installer now checks the viewer dependencies. The public release retains the 11.15.0 Atlas and includes the [updated studies](https://github.com/hbanks87/praycg-open/blob/main/research/studies/README.md). [Test report](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/BUILD_REPORT.md) · [Release validation](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/RELEASE_VALIDATION.json)
+
 ## Public Alpha 11.15.0 | 12 December 2026
 
 The Protocol Atlas now offers 24 studies, 30 exploratory tasks and 10 calibrations. Fifteen tasks were retired and two older instruments remain historical. The definitions are preserved for reviewing past work. [Read all 81 decisions](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/ATLAS_REVIEW.md) or open [the research workflow](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/RESEARCH_REVIEW.md).
