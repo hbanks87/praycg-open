@@ -2,7 +2,17 @@
 
 Gamma Scalpel evaluates EEG artifact screening against recorded peripheral activity and signal preservation at equal retained duration.
 
-## Current methods paper v1.8 | 15 December 2026
+## Research manuscripts • 15 December 2026
+
+The two Gamma Scalpel papers supersede the combined v1.8 draft. Screening asks which windows survive selection. Correction asks which detections survive processing of a fixed selection. The correction experiments repeatedly use eight speech recordings. The burst study and SMED timing study also share motor imagery data. Reused observations count once.
+
+[Gamma Scalpel screening v1.9](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/Gamma_Scalpel_Screening_v1_9.pdf) · Screening on the response band can exclude an added burst. Protecting a band still failed four artifact criteria.
+
+[Gamma Scalpel correction v0.1](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/Gamma_Scalpel_Correction_v0_1.pdf) · Timing calibration helped when the simulated path stayed stable. Adaptation under drift improved recovery while increasing sham detections. No correction qualified for routine use.
+
+[Editable manuscripts, source tables and reproducibility checks](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/Six_Studies_Companion_20261215.zip) · [SHA-256 checksums](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/SHA256SUMS.txt)
+
+## Earlier combined paper v1.8 | 15 December 2026
 
 [Gamma Scalpel methods v1.8](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/Gamma_Scalpel_Methods_v1_8.pdf) · [Editable papers, figure tables, code and checks](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/Five_Studies_Companion_20261215.zip) · [SHA-256 checksums](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/SHA256SUMS.txt)
 

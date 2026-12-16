@@ -1,6 +1,21 @@
 # Studies and reproducibility
 
-## Current research manuscripts • 15 December 2026
+## Research manuscripts • 15 December 2026
+
+| Current draft | Finding and limit |
+| --- | --- |
+| [SMED timing v0.2](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/SMED_Timing_v0_2.pdf) | The public-file rerun reproduced seven tables. A publisher check flagged 4,395 of 4,400 task sample indices. Matching by onset time recovered every visual prediction on the fitted clock. |
+| [LabRecorder timestamps v0.2](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/LabRecorder_Timestamps_v0_2.pdf) | The official Windows 1.19.0 command-line recorder preserved all 12,786 synthetic timestamps. No tested scientific conclusion was shown to reverse. |
+| [Burst morphology v0.4](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/Burst_Morphology_v0_4.pdf) | Opposite pulse skews can reverse the lag score at fixed peak times. Overlapping injections on measured EEG exposed additional timing errors. |
+| [Gamma Scalpel screening v1.9](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/Gamma_Scalpel_Screening_v1_9.pdf) | Screening on the response band can exclude an added burst. Protecting a band still failed four artifact criteria. |
+| [Gamma Scalpel correction v0.1](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/Gamma_Scalpel_Correction_v0_1.pdf) | Timing calibration helped when the simulated path stayed stable. Adaptation under drift improved recovery while increasing sham detections. No correction qualified for routine use. |
+| [MRED v0.5](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/MRED_Relationship_Recognition_v0_5.pdf) | A simple preference rule outperformed the larger model retrospectively. An external test predicted 19 of 26 eligible errors, but its held-out advantage over response habits remained uncertain. |
+
+[Editable manuscripts, source tables and reproducibility checks](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/Six_Studies_Companion_20261215.zip) · [SHA-256 checksums](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/SHA256SUMS.txt)
+
+The two Gamma Scalpel papers supersede the combined v1.8 draft. Screening asks which windows survive selection. Correction asks which detections survive processing of a fixed selection. The correction experiments repeatedly use eight speech recordings. The burst study and SMED timing study also share motor imagery data. Reused observations count once.
+
+## Earlier combined release • 15 December 2026
 
 Two new timing studies and three revised methods papers. All five are research drafts awaiting independent review. The SMED sample-index discrepancy and LabRecorder issue 149 have different causes.
 

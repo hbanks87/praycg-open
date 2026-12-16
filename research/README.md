@@ -1,6 +1,6 @@
 # Research
 
-[Five research manuscripts](https://github.com/hbanks87/praycg-open/releases/tag/praycg-five-studies-20261215) includes first drafts on SMED timing and LabRecorder timestamps, plus revisions to burst morphology, Gamma Scalpel and MRED. The [study index](studies/README.md) also links CET-R, API-A, dual optical timing and action versus relationship.
+[Six research manuscripts](https://github.com/hbanks87/praycg-open/releases/tag/praycg-six-studies-20261215) cover SMED, LabRecorder, burst timing, two Gamma Scalpel studies and MRED. These public drafts include failed tests and unresolved questions. The [study index](studies/README.md) also links CET-R, API-A, dual optical timing and action versus relationship.
 
 The [theory topics](theory/README.md) connect PRAYCG's questions about recognition, significance, updating and persistence to their research records. The [concept guides](concepts/README.md) explain the quantities. The [algorithm guide](algorithms/README.md) identifies what each calculation can measure and which version implements it.
 
