@@ -2,16 +2,18 @@
 
 ## Human translation and public biological comparison
 
-The [Topo-OSM topic](../theory/topo-osm/README.md) records the historical human KHT work and the later repaired EEG-state implementation. Its frozen two-second forecast and external condition-transfer results leave the changing-state interpretation unvalidated. Historical and repaired definitions retain separate versions.
 
-A separate November 28 reanalysis reproduced Jamann et al.'s two published AIS-length/current-threshold associations from 13 and 11 cell rows, with R² 0.3631 and 0.7610. The adjusted animal-held-out prediction remains unestimated because the paired tables lack linked animal IDs and electrical covariates, and morphology followed recording. This supplies a structural-excitability comparison. The proposed optical carrier and reciprocal memory mechanism remain unresolved. [Jamann et al. (2021)](https://doi.org/10.1038/s41467-020-20232-x)
-
-The early-package redistribution review still covers the recovered 12 original ZIPs and their metadata below. Complete-archive distribution rights remain unspecified. The public 0J–0O programs retain their original packages and criteria.
 
 
 Opto-PING asks whether a measured electrical signal and a candidate hidden state could form a detectable reciprocal loop. The preserved Rung 0 programs test that question in simulated data; human translation uses separately defined EEG proxies. They do not establish that the proposed cellular mechanism exists or that scalp EEG measures it.
 
 This page brings the existing research back into the main reading path. The public record identifies the recovered 0A–0I packages and provides executable programs for 0J–0O. The original files, including unsuccessful gates, remain unchanged.
+
+The [Topo-OSM topic](../theory/topo-osm/README.md) records the historical human KHT work and the later repaired EEG-state implementation. Its frozen two-second forecast and external condition-transfer results leave the changing-state interpretation unvalidated. Historical and repaired definitions retain separate versions.
+
+A separate November 28 reanalysis reproduced Jamann et al.'s two published AIS-length/current-threshold associations from 13 and 11 cell rows, with R² 0.3631 and 0.7610. The adjusted animal-held-out prediction remains unestimated because the paired tables lack linked animal IDs and electrical covariates, and morphology followed recording. This supplies a structural-excitability comparison. The proposed optical carrier and reciprocal memory mechanism remain unresolved. [Jamann et al. (2021)](https://doi.org/10.1038/s41467-020-20232-x)
+
+The early-package redistribution review still covers the recovered 12 original ZIPs and their metadata below. Complete-archive distribution rights remain unspecified. The public 0J–0O programs retain their original packages and criteria.
 
 [Research entrance](../README.md) · [Opto-PING research](README.md) · [Reproducibility programs](../reproducibility/README.md) · [Preserved Rung 0 collection](../studies/optoping-rung0/README.md)
 
