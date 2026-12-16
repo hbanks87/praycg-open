@@ -8,7 +8,7 @@ The application and its source are in `PRAYCG_Workbench_Public_Alpha_11_16_0.zip
 
 The new [EMG Monitor](workbench/README.md) displays live and recorded muscle signals with available eye, EEG, optical and event channels. Start with the synthetic example. The compact previews now preserve brief peaks.
 
-The [seven research papers](research/studies/README.md) include six revised manuscripts and API-A v0.3. The December 15 collection includes source citations and a small set of calculations readers can reproduce.
+[Five research manuscripts](https://github.com/hbanks87/praycg-open/releases/tag/praycg-five-studies-20261215) includes first drafts on SMED timing and LabRecorder timestamps, plus revisions to burst morphology, Gamma Scalpel and MRED. The [study index](research/studies/README.md) also links CET-R, API-A, dual optical timing and action versus relationship.
 
 | Find | Open |
 | --- | --- |
@@ -21,7 +21,7 @@ The [seven research papers](research/studies/README.md) include six revised manu
 | Original document collections | [Research archive](research/archive/README.md) |
 | References, licenses and project history | [Documentation](docs/README.md) · [Attribution](docs/attribution/README.md) |
 
-Read the updated guides for [Gamma Scalpel methods v1.7](research/studies/gamma-scalpel/README.md), [CET-R v0.4](research/studies/cetr/README.md) and [API-A v0.3](research/studies/api-a/README.md). [Aggregate tables and checks](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/Research_Evidence_20261215.zip) accompany the follow-up analyses.
+Read the updated guides for [Gamma Scalpel methods v1.8](research/studies/gamma-scalpel/README.md), [CET-R v0.4](research/studies/cetr/README.md) and [API-A v0.3](research/studies/api-a/README.md). [Editable papers, figure tables, code and checks](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/Five_Studies_Companion_20261215.zip). [Earlier aggregate tables and checks](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/Research_Evidence_20261215.zip) accompany the follow-up analyses.
 
 Read the [Contact anchor provenance correction](research/studies/contact-pilot/PROVENANCE_CORRECTION_2026_12_06.md) alongside historical Contact records. Original documents and active pilot materials retain their versions.
 

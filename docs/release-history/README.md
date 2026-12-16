@@ -2,6 +2,10 @@
 
 **[Current public release, Public Alpha 11.16.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.16.0)**. Use the named Workbench ZIP and matching checksum. The [installation guide](../../workbench/docs/installation.md) covers manual installation and the signed companion required by Settings → Updates.
 
+## Research release • 15 December 2026
+
+[Five research manuscripts](https://github.com/hbanks87/praycg-open/releases/tag/praycg-five-studies-20261215) includes first drafts on SMED timing and LabRecorder timestamps, plus revisions to burst morphology, Gamma Scalpel and MRED. [Editable papers, figure tables, code and checks](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/Five_Studies_Companion_20261215.zip) · [SHA-256 checksums](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/SHA256SUMS.txt)
+
 ## Public releases and exact documentation
 
 | Release | Main change | Preserved documents |

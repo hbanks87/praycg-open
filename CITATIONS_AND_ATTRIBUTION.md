@@ -4,7 +4,9 @@
 
 **Latest optical-credit correction: Public Alpha 11.4.1, retained in 11.16.0. Earlier source reviews retain their stated version and date.**
 
-**Document revision 2.17** · 15 December 2026
+**Document revision 2.18** · 15 December 2026
+
+[Five research manuscripts](https://github.com/hbanks87/praycg-open/releases/tag/praycg-five-studies-20261215) includes first drafts on SMED timing and LabRecorder timestamps, plus revisions to burst morphology, Gamma Scalpel and MRED. See the [bibliography](research/bibliography/README.md) for author, dataset, software and license credits. The Workbench notices remain as distributed.
 
 **PRAYCG development and protocol adaptation:** Hoyt Banks
 

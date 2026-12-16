@@ -1,6 +1,14 @@
 # Reproducibility and replication
 
-## 15 December research checks
+## Five research manuscripts • 15 December 2026
+
+[Editable papers, figure tables, code and checks](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/Five_Studies_Companion_20261215.zip) · [SHA-256 checksums](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/SHA256SUMS.txt)
+
+Extract the named companion and run `python -B check.py` with Python 3.11 or later. The checks cover reported aggregates and selected calculations. Original recordings are held by their custodians. The XDF example checks the encoding pattern. Independent timing evidence is needed for a historical diagnosis. The comparison of peak order with covariance includes full and matched windows.
+
+[Gamma Scalpel methods v1.8](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/Gamma_Scalpel_Methods_v1_8.pdf) · [MRED v0.4](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/MRED_Relationship_Recognition_v0_4.pdf) · [SMED timing v0.1](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/SMED_Timing_v0_1.pdf) · [LabRecorder timestamps v0.1](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/LabRecorder_Timestamps_v0_1.pdf) · [Burst morphology v0.3](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/Burst_Morphology_v0_3.pdf)
+
+## Earlier checks from the Workbench 11.16.0 release
 
 [Gamma Scalpel methods v1.7](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/Gamma_Scalpel_Methods_v1_7.pdf), [CET-R v0.4](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/CETR_Research_Paper_v0_4.pdf), [MRED v0.3 · When the Wrong Connection Persists Within a Session](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/MRED_Relationship_Recognition_v0_3.pdf) and the optical timing, burst morphology and film EEG papers share the [aggregate tables and checks](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/Research_Evidence_20261215.zip). Extract the ZIP and run python check_tables.py with Python 3.10 or later. It checks the included file digests, selected reported numbers, paired simulation outcomes and film contrasts. It does not refit models or reconstruct raw recordings. [API-A v0.3](https://github.com/hbanks87/praycg-open/releases/tag/api-a-research-v0.3-20261215) carries its own evidence limits.
 

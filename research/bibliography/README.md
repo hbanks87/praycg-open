@@ -1,6 +1,22 @@
 # Research bibliography and software credits
 
-## December 15 research editions
+## Five research manuscripts • 15 December 2026
+
+- Banks, H. (2026). *One marker, three sample indices. Timing sensitivity in the SMED EEG dataset*. [SMED timing v0.1](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/SMED_Timing_v0_1.pdf).
+- Banks, H. (2026). *When a two-millisecond interval becomes one in LabRecorder*. [LabRecorder timestamps v0.1](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/LabRecorder_Timestamps_v0_1.pdf).
+- Banks, H. (2026). *How burst morphology can reverse apparent gamma–theta temporal order*. [Burst morphology v0.3](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/Burst_Morphology_v0_3.pdf).
+- Banks, H. (2026). *When EEG artifact screening rejects the response under study*. [Gamma Scalpel methods v1.8](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/Gamma_Scalpel_Methods_v1_8.pdf).
+- Banks, H. (2026). *When the wrong connection lasts within a session*. [MRED v0.4](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/MRED_Relationship_Recognition_v0_4.pdf).
+
+[Five research manuscripts](https://github.com/hbanks87/praycg-open/releases/tag/praycg-five-studies-20261215) · [Editable papers, figure tables, code and checks](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/Five_Studies_Companion_20261215.zip) · [SHA-256 checksums](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/SHA256SUMS.txt)
+
+Cite the upstream sources as well as the analysis. Chen, Shi and De Silva released [SMED v1](https://doi.org/10.34740/kaggle/dsv/16646295). [LabRecorder issue 149](https://github.com/labstreaminglayer/App-LabRecorder/issues/149) documents the report by Banks. Chadwick Boulay committed the upstream fix in [pull request 162](https://github.com/labstreaminglayer/App-LabRecorder/pull/162). Brain Products supplied the [optical verification](https://pressrelease.brainproducts.com/timing-verification/) and [marker comparison](https://bci.plus/lsl-markers-vs-hardware-triggers/) files.
+
+The MRED case and influence tables adapt [Grob et al. (2023)](https://doi.org/10.25592/uhhfdm.12928) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with episode selection, added predictions and aggregate analysis. Gamma Scalpel v1.8 cites dataset versions, comparison software and the longer benchmark archive. See the manuscripts for method records and limitations.
+
+Original manuscripts and figures © 2026 Hoyt Banks, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). MIT applies to the original companion code. External data and software retain their own terms.
+
+## Earlier research collection accompanying Public Workbench 11.16.0
 
 Banks, H. (2026). Cite the title printed in the manuscript, its edition below and its [versioned deposit](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.16.0). For the two-page updates, include the update title and date. Sources for new analyses follow each paper. Earlier methods, data credits and licenses remain in the appended manuscripts.
 

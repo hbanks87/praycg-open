@@ -1,6 +1,22 @@
 # Studies and reproducibility
 
-## Research papers | 15 December 2026
+## Current research manuscripts • 15 December 2026
+
+Two new timing studies and three revised methods papers. All five are research drafts awaiting independent review. The SMED sample-index discrepancy and LabRecorder issue 149 have different causes.
+
+| Paper | What the evidence supports |
+| --- | --- |
+| [SMED timing v0.1](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/SMED_Timing_v0_1.pdf) | The median last-trial discrepancy was 2.017 seconds on the fitted EEG clock. Matching the published onset times restored all visual class predictions. The imagery result did not reproduce. |
+| [LabRecorder timestamps v0.1](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/LabRecorder_Timestamps_v0_1.pdf) | The historical timestamp error reproduced. No candidate coincided with a tested trigger or light rise. Seventeen exploratory lookups moved one row before smoothing and none after. |
+| [Burst morphology v0.3](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/Burst_Morphology_v0_3.pdf) | Changing burst shape reversed the ideal lag score at fixed peak times. Direct peak picking also failed on noisy, simultaneous peaks. |
+| [Gamma Scalpel methods v1.8](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/Gamma_Scalpel_Methods_v1_8.pdf) | At equal retained time, an in-band screen discarded some assigned bursts. Bounded waveform correction improved recovery in aligned simulations but failed the false-alarm criterion. |
+| [MRED v0.4](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/MRED_Relationship_Recognition_v0_4.pdf) | Eight rival preferences accounted for 99.3% of the net prediction gain. The crossed uncertainty interval included zero. The observations were within one session. |
+
+[Five research manuscripts](https://github.com/hbanks87/praycg-open/releases/tag/praycg-five-studies-20261215) · [Editable papers, figure tables, code and checks](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/Five_Studies_Companion_20261215.zip) · [SHA-256 checksums](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/SHA256SUMS.txt)
+
+CET-R, API-A, dual optical timing and the action-versus-relationship study remain at the editions linked below. Use the table above for the revised Gamma Scalpel, MRED and burst morphology manuscripts.
+
+## Earlier collection accompanying Public Workbench 11.16.0
 
 Six revised papers open with a two-page update dated 15 December. Cite update pages separately from the earlier manuscript that follows. Its original page numbers, figures, negative tests and appendices are intact. API-A v0.3 is unchanged from its [own deposit](https://github.com/hbanks87/praycg-open/releases/tag/api-a-research-v0.3-20261215). All seven are research drafts awaiting peer review.
 

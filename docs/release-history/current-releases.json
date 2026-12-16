@@ -2,6 +2,7 @@
   "reviewed": "2026-12-15",
   "workbench_tag": "PRAYCG_Workbench_Public_A11.16.0",
   "research_tags": [
+    "praycg-five-studies-20261215",
     "PRAYCG_Workbench_Public_A11.16.0",
     "api-a-research-v0.3-20261215",
     "mred-research-v0.2-20261212",
@@ -13,12 +14,12 @@
   "required_text": {
     "README.md": [
       "Public Workbench 11.16.0",
-      "Gamma Scalpel methods v1.7",
+      "Gamma Scalpel methods v1.8",
       "CET-R v0.4",
       "API-A v0.3"
     ],
     "research/studies/gamma-scalpel/README.md": [
-      "Current methods paper v1.7",
+      "Current methods paper v1.8",
       "gamma-scalpel-methods-v1.6-20261211"
     ],
     "research/studies/cetr/README.md": [
@@ -48,7 +49,7 @@
       "api-a-research-v0.3-20261215"
     ],
     "research/reproducibility/README.md": [
-      "Gamma Scalpel methods v1.7",
+      "Gamma Scalpel methods v1.8",
       "CET-R v0.4",
       "API-A v0.3"
     ],
@@ -59,11 +60,14 @@
       "Low-Cost Optical Synchronization",
       "Does Neural Activity Follow an Action",
       "API-A v0.3",
-      "Gamma Scalpel methods v1.7",
+      "Gamma Scalpel methods v1.8",
       "CET-R v0.4",
       "Research_Evidence_20261215.zip",
-      "MRED v0.3",
-      "Gamma_Scalpel_Supplementary_Information_v1_6.pdf"
+      "MRED v0.4",
+      "Gamma_Scalpel_Supplementary_Information_v1_6.pdf",
+      "SMED timing v0.1",
+      "LabRecorder timestamps v0.1",
+      "Burst morphology v0.3"
     ],
     "workbench/docs/installation.md": [
       "PRAYCG_Workbench_Public_Alpha_11_16_0.zip",
@@ -75,7 +79,7 @@
       "10.1162/IMAG.a.136"
     ],
     "CITATIONS_AND_ATTRIBUTION.md": [
-      "2.17",
+      "2.18",
       "11.16.0",
       "EMG Monitor"
     ]
