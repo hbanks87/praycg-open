@@ -2,11 +2,13 @@
 
 ## Research manuscripts • 19 December 2026
 
-[LabRecorder timestamps v0.3](https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.3-20261219/LabRecorder_Timestamps_v0_3.pdf) · [Gamma Scalpel screening v2.0](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-studies-20261219/Gamma_Scalpel_Screening_v2_0.pdf) · [Gamma Scalpel correction v0.2](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-studies-20261219/Gamma_Scalpel_Correction_v0_2.pdf)
+[LabRecorder timestamps v0.4](https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.4-20261219/LabRecorder_Timestamps_v0_4.pdf) · [Gamma Scalpel screening v2.0](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-studies-20261219/Gamma_Scalpel_Screening_v2_0.pdf) · [Gamma Scalpel correction v0.2](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-studies-20261219/Gamma_Scalpel_Correction_v0_2.pdf)
 
-[LabRecorder release and verification files](https://github.com/hbanks87/praycg-open/releases/tag/labrecorder-timestamps-v0.3-20261219) · [Gamma Scalpel release and verification files](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-studies-20261219)
+[LabRecorder reproduction ZIP](https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.4-20261219/LabRecorder_Timestamps_v0_4_Reproducibility.zip) · [Release and checks](https://github.com/hbanks87/praycg-open/releases/tag/labrecorder-timestamps-v0.4-20261219) · [Gamma Scalpel release and verification files](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-studies-20261219)
 
 These are public research drafts. The December 19 revisions supersede the corresponding December 15 manuscripts. Earlier results reused in a revision count once.
+
+For LabRecorder, extract the ZIP and follow README.md. The offline run uses the preserved samples and original submitted clocks. It regenerates both figures and the sensitivity analysis. The [test record](https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.4-20261219/VERIFICATION.txt) lists the checks and scope. A separate live test uses the official Windows v1.19.0 application. The original historical executables are external dependencies for fresh acquisition.
 
 The check scripts verify hashes, aggregate calculations and figure inputs. The LabRecorder work includes an independent decode of synthetic captures. The Gamma Scalpel work includes independent signal calculations on the phantom and checks of human selection and correction results. Neither archive includes participant recordings or constitutes independent laboratory replication.
 
