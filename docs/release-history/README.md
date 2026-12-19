@@ -2,7 +2,15 @@
 
 **[Current public release, Public Alpha 11.16.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.16.0)**. Use the named Workbench ZIP and matching checksum. The [installation guide](../../workbench/docs/installation.md) covers manual installation and the signed companion required by Settings → Updates.
 
-## Research manuscripts • 15 December 2026
+## Research manuscripts • 19 December 2026
+
+[LabRecorder timestamps v0.3](https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.3-20261219/LabRecorder_Timestamps_v0_3.pdf) · [Gamma Scalpel screening v2.0](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-studies-20261219/Gamma_Scalpel_Screening_v2_0.pdf) · [Gamma Scalpel correction v0.2](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-studies-20261219/Gamma_Scalpel_Correction_v0_2.pdf)
+
+[LabRecorder release and verification files](https://github.com/hbanks87/praycg-open/releases/tag/labrecorder-timestamps-v0.3-20261219) · [Gamma Scalpel release and verification files](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-studies-20261219)
+
+These are public research drafts. The December 19 revisions supersede the corresponding December 15 manuscripts. Earlier results reused in a revision count once.
+
+## Previous manuscripts • 15 December 2026
 
 [Six research manuscripts](https://github.com/hbanks87/praycg-open/releases/tag/praycg-six-studies-20261215) cover SMED, LabRecorder, burst timing, two Gamma Scalpel studies and MRED. These public drafts include failed tests and unresolved questions.
 

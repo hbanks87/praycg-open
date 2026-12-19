@@ -1,19 +1,23 @@
 # Research bibliography and software credits
 
-## Research manuscripts • 15 December 2026
+## Research manuscripts • 19 December 2026
 
 - Banks, H. (2026). *One marker, three sample indices. Timing sensitivity in the SMED EEG dataset*. [SMED timing v0.2](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/SMED_Timing_v0_2.pdf).
-- Banks, H. (2026). *When a two-millisecond interval becomes one in LabRecorder*. [LabRecorder timestamps v0.2](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/LabRecorder_Timestamps_v0_2.pdf).
+- Banks, H. (2026). *When a two-millisecond interval becomes one in LabRecorder*. [LabRecorder timestamps v0.3](https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.3-20261219/LabRecorder_Timestamps_v0_3.pdf).
 - Banks, H. (2026). *How burst morphology can reverse apparent gamma–theta temporal order*. [Burst morphology v0.4](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/Burst_Morphology_v0_4.pdf).
-- Banks, H. (2026). *When EEG artifact screening rejects the response under study*. [Gamma Scalpel screening v1.9](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/Gamma_Scalpel_Screening_v1_9.pdf).
-- Banks, H. (2026). *When reference-assisted gamma correction fails under changing timing*. [Gamma Scalpel correction v0.1](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/Gamma_Scalpel_Correction_v0_1.pdf).
+- Banks, H. (2026). *When EEG artifact screening rejects the response under study*. [Gamma Scalpel screening v2.0](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-studies-20261219/Gamma_Scalpel_Screening_v2_0.pdf).
+- Banks, H. (2026). *When reference-assisted gamma correction fails under changing timing*. [Gamma Scalpel correction v0.2](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-studies-20261219/Gamma_Scalpel_Correction_v0_2.pdf).
 - Banks, H. (2026). *When the wrong connection lasts within a session*. [MRED v0.5](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/MRED_Relationship_Recognition_v0_5.pdf).
 
-Hoyt Banks, 15 December 2026. Public research drafts with AI assistance. Independent review and new participant validation remain outstanding. Original manuscripts and figures are CC BY 4.0. MIT covers original companion code. Upstream data and software retain their own terms.
+Hoyt Banks, 15 and 19 December 2026. Public research drafts with AI assistance. Independent review and new participant validation remain outstanding. Original manuscripts and figures are CC BY 4.0. MIT covers original companion code. Upstream data and software retain their own terms.
 
 New comparisons draw on [Chen et al., SMED](https://doi.org/10.34740/kaggle/dsv/16646295), [Saba-Sadiya, OpenBCI oddball](https://github.com/sari-saba-sadiya/cognitive-experiments-with-openbci-and-lsl), [Brain Products timing data](https://pressrelease.brainproducts.com/timing-verification/), [hardware triggers](https://bci.plus/lsl-markers-vs-hardware-triggers/), [RealNoi](https://doi.org/10.7554/eLife.51501), [delayed auditory feedback](https://openneuro.org/datasets/ds005403/versions/1.0.1), [Grob et al.](https://doi.org/10.25592/uhhfdm.12928) and [McClary et al.](https://doi.org/10.1038/s41598-026-69464-9). Banks reported [LabRecorder #149](https://github.com/labstreaminglayer/App-LabRecorder/issues/149). Chadwick Boulay implemented the [upstream fix](https://github.com/labstreaminglayer/App-LabRecorder/pull/162). The [v1.19.0 release](https://github.com/labstreaminglayer/App-LabRecorder/releases/tag/v1.19.0) supplied the Windows command-line binary.
 
-[Editable manuscripts, source tables and reproducibility checks](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/Six_Studies_Companion_20261215.zip) · [SHA-256 checksums](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/SHA256SUMS.txt)
+[LabRecorder release and verification files](https://github.com/hbanks87/praycg-open/releases/tag/labrecorder-timestamps-v0.3-20261219) · [Gamma Scalpel release and verification files](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-studies-20261219)
+
+The new analyses draw on [D’Amico et al.](https://doi.org/10.3390/s26041153) and [their analysis files](https://github.com/ollie-d/brainamp_cyton/tree/285354a609ce5dcfd6073b6f397a9523cb1f86e4), [KU Leuven SVAD by Yao, De Swaef, Geirnaert and Bertrand](https://doi.org/10.5281/zenodo.15665101) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), filtered and summarized with controlled additions), and [Downey and Ferris’s conductive phantom](https://doi.org/10.18112/openneuro.ds004784.v1.0.4) (CC0). The correction experiments reuse the [delayed auditory feedback recordings](https://openneuro.org/datasets/ds005403/versions/1.0.1). Original article text and figures are CC BY 4.0. The original companion code is MIT. Upstream data, dependencies and software retain their respective terms.
+
+[December 15 archive, including the other three papers and historical versions](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/Six_Studies_Companion_20261215.zip) · [SHA-256 checksums](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/SHA256SUMS.txt)
 
 ## Earlier five manuscripts • 15 December 2026
 

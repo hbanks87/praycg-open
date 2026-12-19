@@ -4,7 +4,15 @@
 
 **Latest optical-credit correction: Public Alpha 11.4.1, retained in 11.16.0. Earlier source reviews retain their stated version and date.**
 
-**Document revision 2.19** · 15 December 2026
+**Document revision 2.20** · 19 December 2026
+
+[LabRecorder timestamps v0.3](https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.3-20261219/LabRecorder_Timestamps_v0_3.pdf) · [Gamma Scalpel screening v2.0](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-studies-20261219/Gamma_Scalpel_Screening_v2_0.pdf) · [Gamma Scalpel correction v0.2](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-studies-20261219/Gamma_Scalpel_Correction_v0_2.pdf)
+
+[LabRecorder release and verification files](https://github.com/hbanks87/praycg-open/releases/tag/labrecorder-timestamps-v0.3-20261219) · [Gamma Scalpel release and verification files](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-studies-20261219)
+
+These are public research drafts. The December 19 revisions supersede the corresponding December 15 manuscripts. Earlier results reused in a revision count once.
+
+The new analyses draw on [D’Amico et al.](https://doi.org/10.3390/s26041153) and [their analysis files](https://github.com/ollie-d/brainamp_cyton/tree/285354a609ce5dcfd6073b6f397a9523cb1f86e4), [KU Leuven SVAD by Yao, De Swaef, Geirnaert and Bertrand](https://doi.org/10.5281/zenodo.15665101) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), filtered and summarized with controlled additions), and [Downey and Ferris’s conductive phantom](https://doi.org/10.18112/openneuro.ds004784.v1.0.4) (CC0). The correction experiments reuse the [delayed auditory feedback recordings](https://openneuro.org/datasets/ds005403/versions/1.0.1). Original article text and figures are CC BY 4.0. The original companion code is MIT. Upstream data, dependencies and software retain their respective terms.
 
 [Six research manuscripts](https://github.com/hbanks87/praycg-open/releases/tag/praycg-six-studies-20261215) cover SMED, LabRecorder, burst timing, two Gamma Scalpel studies and MRED. These public drafts include failed tests and unresolved questions. See the [bibliography](research/bibliography/README.md) for study and dataset credits. This research revision leaves the software notices unchanged.
 
