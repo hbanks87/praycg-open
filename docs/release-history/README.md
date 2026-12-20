@@ -1,6 +1,10 @@
 # Release history
 
-**[Current public release, Public Alpha 11.16.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.16.0)**. Use the named Workbench ZIP and matching checksum. The [installation guide](../../workbench/docs/installation.md) covers manual installation and the signed companion required by Settings → Updates.
+**[Current public release, Public Alpha 11.17.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.17.0)**. Use the named Workbench ZIP and matching checksum. The [installation guide](../../workbench/docs/installation.md) covers manual installation and the signed companion required by Settings → Updates.
+
+## Public Workbench · 20 December 2026
+
+[Public Alpha 11.17.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.17.0) adds the Study record window, dual optical review, gamma screening checks and delayed-visit records. [Features](../../workbench/docs/features.md) · [Workflow](../../workbench/docs/workflow.md) · [Changelog](../../workbench/CHANGELOG.md)
 
 ## Research manuscripts • 19 December 2026
 
@@ -26,6 +30,7 @@ These are public research drafts. The December 19 revisions supersede the corres
 
 | Release | Main change | Preserved documents |
 | --- | --- | --- |
+| [Public 11.17.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.17.0) | Reconnect recordings, check saved results and audit event and visit support | [Workflow](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.17.0/INSTALL_WORKFLOW.md) · [Validation](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.17.0/BUILD_REPORT.md) · [Credits](../attribution/alpha-11.17.0/README.md) |
 | [Public 11.16.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.16.0) | Separate live and replay EMG viewer, peak-preserving previews and six research revisions | [Workflow](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/INSTALL_WORKFLOW.md) · [Validation](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/BUILD_REPORT.md) · [Credits](https://github.com/hbanks87/praycg-open/blob/main/docs/attribution/alpha-11.16.0/README.md) |
 | [Public 11.15.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.15.0) | Curated Atlas, research reviews and seven papers | [Release notes](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/RELEASE_NOTES.md) · [Test record](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/BUILD_REPORT.md) · [Install](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/INSTALL_WORKFLOW.md) |
 | [Public 11.14.2](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.14.2) | Evidence and archive reliability patch | [Release notes](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.2/RELEASE_NOTES.md) · [Test record](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.2/BUILD_REPORT.md) · [Install](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.14.2/INSTALL_WORKFLOW.md) |

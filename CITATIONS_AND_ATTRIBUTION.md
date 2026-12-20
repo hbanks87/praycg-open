@@ -1,10 +1,12 @@
 # PRAYCG — Master Citations and Attribution
 
-**Current public PRAYCG Workbench release: [Public Alpha 11.16.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.16.0)**
+**Current public PRAYCG Workbench release: [Public Alpha 11.17.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.17.0)**
 
-**Latest optical-credit correction: Public Alpha 11.4.1, retained in 11.16.0. Earlier source reviews retain their stated version and date.**
+**Latest optical-credit correction: Public Alpha 11.4.1, retained in 11.17.0. Earlier source reviews retain their stated version and date.**
 
-**Document revision 2.20** · 19 December 2026
+**Document revision 2.21** · 20 December 2026
+
+[Public 11.17.0 attribution and methods](docs/attribution/alpha-11.17.0/README.md) covers the study record, dual optical display, planted gamma probes and visit checks. Cite each analysis worker and dataset used in addition to the software release.
 
 [LabRecorder timestamps v0.4](https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.4-20261219/LabRecorder_Timestamps_v0_4.pdf) · [Gamma Scalpel screening v2.0](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-studies-20261219/Gamma_Scalpel_Screening_v2_0.pdf) · [Gamma Scalpel correction v0.2](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-studies-20261219/Gamma_Scalpel_Correction_v0_2.pdf)
 

@@ -1,5 +1,30 @@
 # PRAYCG Workbench changelog
 
+## Public Alpha 11.17.0 | 20 December 2026
+
+### Reopening a study
+
+- Use [Study record](docs/study-record.md) to compare XDFs, inspect stream identities and reconnect moved files by saved fingerprint.
+- Follow the locked plan through attempts, retries, interruptions and output files. A failed review clears the prior report. The local HTML and JSON summary can link measurements back to their original fields.
+- Retain missing measurements and unsupported events explicitly. A complete file list alone cannot establish a usable estimate.
+
+### Signals and timing
+
+- EMG Monitor displays two distinct light streams alongside available eye and muscle signals. This supersedes the earlier single-light description in the bundled viewer notes.
+- Timing review separates board agreement from marker-to-light delay. Check gaps, unmatched codes, event support and reference reuse before interpreting a comparison.
+- The offline gamma screen audit tests whether a screening rule drops known synthetic bursts at equal retained time. It requires supported six-channel native 200 Hz data. The 125 Hz movie workflow remains separate.
+
+### Study design and follow-up
+
+- Review calibration and historical entries in Protocol Atlas. Compare original anchors, later selected events, alternative baselines and shared observations.
+- Check materials, pilot records and next-day response order in the twelve-story relationship study. Matching investigator materials are separate. The visit log records actual return timing and interruptions.
+
+### Validation and limits
+
+The [build report](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.17.0/BUILD_REPORT.md) records 973 passing checks and four skips. Two saved wearable EEG sessions each produced eight completed analyses, four unavailable estimates and one dependency skip. The workflow reopened six time-frequency views and checked 98 listed files per session. Some operations can still pause. These checks cover software behavior on saved and synthetic inputs. Live equipment, a second computer and hosted AI remain outside this validation.
+
+[Release](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.17.0) · [Features](docs/features.md) · [Installation](docs/installation.md) · [Workflow](docs/workflow.md)
+
 ## Public Alpha 11.16.0 | 15 December 2026
 
 Open **Live Monitor & Offline Replay → EMG Monitor → Synthetic demo**. From the same menu, choose selected live streams, a loaded recording or a local XDF. The viewer shows muscle activity alongside available EEG, EOG, light and marker tracks. It runs separately and leaves recordings unchanged.

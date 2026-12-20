@@ -1,12 +1,18 @@
 # PRAYCG
 
-PRAYCG investigates how context, personal significance and analytic tasks affect the experience of a narrative and what persists afterward. The Workbench prepares studies, records supported brain and body signals, and analyzes saved recordings.
+PRAYCG has two parts. The **[Workbench](workbench/README.md)** is a local Windows application for designing studies, checking signals, recording sessions and analyzing what was captured. The **[neuroscience research program](research/README.md)** asks how context, personal significance and competing tasks change the experience of a story and what lasts after it ends.
 
-**[Download Public Workbench 11.16.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.16.0)** · [Installation](workbench/docs/installation.md) · [Changelog](workbench/CHANGELOG.md)
+## Public Workbench 11.17.0
 
-The application and its source are in `PRAYCG_Workbench_Public_Alpha_11_16_0.zip`. The release also provides signed update metadata, checksums, and the optional seven-film and original Lantern Bridge stimulus installers.
+**[Download the Windows application and source ZIP](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.17.0/PRAYCG_Workbench_Public_Alpha_11_17_0.zip)** · [Release and checksums](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.17.0) · [Install or update](workbench/docs/installation.md)
 
-The new [EMG Monitor](workbench/README.md) displays live and recorded muscle signals with available eye, EEG, optical and event channels. Start with the synthetic example. The compact previews now preserve brief peaks.
+[Feature list](workbench/docs/features.md) · [Study workflow](workbench/docs/workflow.md) · [Hardware support](workbench/docs/hardware-support.md) · [Optional films](examples/stimulus-masters/README.md) · [Changelog](workbench/CHANGELOG.md)
+
+**First time here?** Install with Windows Python 3.11, run `CREATE_SYNTHETIC_EXAMPLE.bat` and open `START_HERE.txt`. Compare a programmed 10 Hz signal with a recording too short for one of the estimates. You can do this without sensors, movies or an AI account.
+
+**Already have a recording?** Open **Analysis Forge → [Study record](workbench/docs/study-record.md)** to choose the right XDF, reconnect a moved recording, check saved outputs and see why a result is missing. The new review tools can compare two optical tracks, test whether a gamma screen discards a known signal and check the order of next-day responses.
+
+## Research papers and reproducibility
 
 [LabRecorder timestamps v0.4](https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.4-20261219/LabRecorder_Timestamps_v0_4.pdf) · [Gamma Scalpel screening v2.0](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-studies-20261219/Gamma_Scalpel_Screening_v2_0.pdf) · [Gamma Scalpel correction v0.2](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-studies-20261219/Gamma_Scalpel_Correction_v0_2.pdf)
 
@@ -27,7 +33,7 @@ The [December 15 manuscripts](https://github.com/hbanks87/praycg-open/releases/t
 | Original document collections | [Research archive](research/archive/README.md) |
 | References, licenses and project history | [Documentation](docs/README.md) · [Attribution](docs/attribution/README.md) |
 
-Read the updated guides for [Gamma Scalpel screening v1.9 and correction v0.1](research/studies/gamma-scalpel/README.md), [CET-R v0.4](research/studies/cetr/README.md) and [API-A v0.3](research/studies/api-a/README.md). [Editable papers, figure tables, code and checks](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/Five_Studies_Companion_20261215.zip). [Earlier aggregate tables and checks](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/Research_Evidence_20261215.zip) accompany the follow-up analyses.
+Read the guides for [Gamma Scalpel screening v2.0 and correction v0.2](research/studies/gamma-scalpel/README.md), [CET-R v0.4](research/studies/cetr/README.md) and [API-A v0.3](research/studies/api-a/README.md). [December 15 papers, figure tables, code and checks](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/Five_Studies_Companion_20261215.zip). [Earlier aggregate tables and checks](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/Research_Evidence_20261215.zip) accompany the follow-up analyses.
 
 Read the [Contact anchor provenance correction](research/studies/contact-pilot/PROVENANCE_CORRECTION_2026_12_06.md) alongside historical Contact records. Original documents and active pilot materials retain their versions.
 

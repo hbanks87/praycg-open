@@ -1,8 +1,12 @@
 # Attribution guide
 
-**[Public Workbench 11.16.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.16.0)** · [Software citation](../../CITATION.cff)
+**[Public Workbench 11.17.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.17.0)** · [Software citation](../../CITATION.cff)
 
 Use this guide to find the references for the software, methods and materials actually used in a study. The [master attribution record](../../CITATIONS_AND_ATTRIBUTION.md) contains the project citation and retained source reviews; the [research bibliography](../../research/bibliography/README.md) supplies method and software references.
+
+## Public 11.17.0 · 20 December 2026
+
+[Software and method credits](alpha-11.17.0/README.md) identify the new review tools and continuity with the earlier EMG Monitor. [Study record](../../workbench/docs/study-record.md) explains when a result can be traced to its source.
 
 ## Public 11.16.0 and the December 15 research updates
 

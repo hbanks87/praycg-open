@@ -1,6 +1,6 @@
 # Workbench development
 
-Download the application ZIP and its checksum from the [current public Workbench release](https://github.com/hbanks87/praycg-open/releases/latest). Verify the archive, then make a separate development copy. The release's build report identifies its tested scope.
+Download the application ZIP and its checksum from the [current public Workbench release](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.17.0). Verify the archive, then make a separate development copy. The release's build report identifies its tested scope.
 
 Extract the complete package into a new local development folder. Its `app/` directory contains the Control Center, tools, configuration, documentation and deployment resources. Keep the public launchers beside that directory, and follow the [installation guide](../docs/installation.md). `START.bat` and `START_PRAYCG.bat` are supported entry points. Core, Live Monitor and Hardware Connectors use separate release-local environments; optional Zuna is installed separately.
 
@@ -14,7 +14,7 @@ Record the ZIP's filename and SHA-256 before development. Keep the original arch
 
 ## Current development and documentation checks
 
-Use the 11.15.0 release's source and build report for the current GUI implementation. Its numerical workers and attribution records retain their named versions; the research manuscript version is not an application version. The guidance below is explicitly historical.
+Use the 11.17.0 release's source and build report for the current GUI implementation. Its numerical workers and attribution records retain their named versions; the research manuscript version is not an application version. The guidance below is explicitly historical.
 
 From a repository checkout, run `python tools/check_docs.py` before publishing documentation changes. It checks maintained Markdown/HTML relative links and heading targets, current release references and known excluded paths. It separately reports historical-document references; it does not rewrite archived originals. Run the same check before merging documentation changes. HTTP availability and release-asset digests require the separate live publication check.
 

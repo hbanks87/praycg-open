@@ -1,6 +1,6 @@
 # Hardware and recording support
 
-Use the [current Workbench hardware workflow](https://github.com/hbanks87/praycg-open/releases/latest/download/CERELOG_DGA_WORKFLOW.md) for compact capture and the [hardware index](../../hardware/README.md) for firmware, notices and device-specific records. The [11.9 integration guide](releases/alpha-11.9.2/package/INTEGRATION_11_9.md) documents the earlier review routes.
+Use the [current Workbench hardware workflow](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.17.0/CERELOG_DGA_WORKFLOW.md) for compact capture and the [hardware index](../../hardware/README.md) for firmware, notices and device-specific records. The [11.9 integration guide](releases/alpha-11.9.2/package/INTEGRATION_11_9.md) documents the earlier review routes.
 
 ## Before recording
 
@@ -38,6 +38,12 @@ Athena's separate raw Optical stream must be selected in LabRecorder for later o
 | Cerelog 16 | Withheld/catalog candidate: exact firmware, transport, scaling, timing and physical contract remain unresolved. |
 
 Preserve the exact Cerelog layout and capture identity with each result. The compact route has provisional functional evidence. Electrical safety, amplitude calibration and simultaneous physical Cyton/Cerelog timing require separate qualification. To review a closed standalone capture, follow the [retained compact review workflow](releases/alpha-11.9.2/package/INTEGRATION_11_9.md#compact-cerelog-capture-review).
+
+## Check both optical streams
+
+For compact Cerelog with Cyton+Daisy, record the two light outlets separately, including their stream IDs, rates and markers. In EMG Monitor assign one distinct stream to each of **ALS** and **ALS 2**. Resolve duplicate names manually and leave unsupported or ambiguous inputs unassigned. A copied channel cannot provide independent timing evidence.
+
+In [Study record](study-record.md), inspect local gaps, missing or duplicate codes, time origins and units. Compare matched light edges to assess board agreement. Compare each light edge with the corresponding software marker on a common clock to examine display delay. Keep the two comparisons separate. An off-body timing test alone cannot qualify a participant recording.
 
 ## Review the recording
 

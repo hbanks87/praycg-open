@@ -2,6 +2,13 @@
 
 These proposals identify useful next tests for the software. For shipped changes, read the [Workbench changelog](CHANGELOG.md). For research hypotheses and study design, see the [research program](../research/README.md).
 
+## After 11.17.0
+
+- Repeat installation and moved-recording recovery on a second Windows system. Compare the file checks and unavailable results across machines.
+- Measure pauses during long analysis and review operations, including cancellation and switching recordings.
+- Test the two optical inputs on fresh off-body recordings. Preserve unmatched events and compare each sensor with independent timing evidence.
+- Check gamma selection effects on additional eligible recordings and validate the return-visit procedure with separately reviewed materials.
+
 ## Release acceptance
 
 Exercise the complete path from selecting materials or a recording to reopening the saved result. Keep physical-device evidence, provider/model evaluation and independent scientific reproduction separate when reporting which checks passed. The [11.2.2 workflow record](../docs/README.md) documents an earlier application of these checks.

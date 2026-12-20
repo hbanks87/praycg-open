@@ -1,6 +1,6 @@
 {
-  "reviewed": "2026-12-19",
-  "workbench_tag": "PRAYCG_Workbench_Public_A11.16.0",
+  "reviewed": "2026-12-20",
+  "workbench_tag": "PRAYCG_Workbench_Public_A11.17.0",
   "research_tags": [
     "gamma-scalpel-studies-20261219",
     "labrecorder-timestamps-v0.4-20261219",
@@ -17,7 +17,7 @@
   ],
   "required_text": {
     "README.md": [
-      "Public Workbench 11.16.0",
+      "Public Workbench 11.17.0",
       "Gamma Scalpel screening v2.0",
       "CET-R v0.4",
       "API-A v0.3"
@@ -35,19 +35,19 @@
       "api-a-research-v0.3-20261215"
     ],
     "research/bibliography/README.md": [
-      "**Current public release: [Public Alpha 11.16.0]",
+      "**Current public release: [Public Alpha 11.17.0]",
       "gamma-scalpel-methods-v1.6-20261211",
       "cetr-research-v0.3-20261211",
       "api-a-research-v0.3-20261215"
     ],
     "research/algorithms/README.md": [
-      "The public Workbench is 11.16.0."
+      "The public Workbench is 11.17.0."
     ],
     "docs/attribution/README.md": [
-      "Public Workbench 11.16.0"
+      "Public Workbench 11.17.0"
     ],
     "docs/release-history/README.md": [
-      "Current public release, Public Alpha 11.16.0",
+      "Current public release, Public Alpha 11.17.0",
       "gamma-scalpel-methods-v1.6-20261211",
       "cetr-research-v0.3-20261211",
       "api-a-research-v0.3-20261215"
@@ -75,8 +75,8 @@
       "Gamma Scalpel correction v0.2"
     ],
     "workbench/docs/installation.md": [
-      "PRAYCG_Workbench_Public_Alpha_11_16_0.zip",
-      "bd3b1cd4373822bc7e1e1d4c790624d9131063c3e01299899c65829034add2b0"
+      "PRAYCG_Workbench_Public_Alpha_11_17_0.zip",
+      "f7dcbd1c35cd345244cb423fb5c88b89000db11e2aae33fbb4a730ee1f047702"
     ],
     "docs/attribution/alpha-11.16.0/README.md": [
       "EMG Monitor 0.1.0",
@@ -84,9 +84,29 @@
       "10.1162/IMAG.a.136"
     ],
     "CITATIONS_AND_ATTRIBUTION.md": [
-      "2.20",
-      "11.16.0",
+      "2.21",
+      "11.17.0",
       "EMG Monitor"
+    ],
+    "workbench/docs/features.md": [
+      "Public Workbench 11.17.0 features",
+      "Study record"
+    ],
+    "workbench/docs/study-record.md": [
+      "Check receipts",
+      "Gamma screen audit",
+      "20 to 28 hours"
+    ],
+    "workbench/docs/workflow.md": [
+      "Attempt history",
+      "Save local summary"
+    ],
+    "docs/attribution/alpha-11.17.0/README.md": [
+      "Public Workbench 11.17.0 attribution",
+      "praycg_protected_probe.py"
+    ],
+    "workbench/CHANGELOG.md": [
+      "Public Alpha 11.17.0 | 20 December 2026"
     ]
   }
 }
