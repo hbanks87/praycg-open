@@ -64,7 +64,7 @@ optional: PolarECG
 
 ```bash
 python scripts/praycg_build_ica_library.py artifact_control_run.xdf \
-  --out outputs/ica_artifact_library_hoyt \
+  --out outputs/ica_artifact_library_demo \
   --channel-map config/openbci_16_default_montage.csv \
   --make-figures \
   --overwrite
@@ -74,7 +74,7 @@ python scripts/praycg_build_ica_library.py artifact_control_run.xdf \
 
 ```bash
 python scripts/praycg_apply_ica_library.py praycg_run.xdf \
-  --library outputs/ica_artifact_library_hoyt \
+  --library outputs/ica_artifact_library_demo \
   --out outputs/praycg_run_ica_reference \
   --channel-map config/openbci_16_default_montage.csv \
   --make-figures
@@ -86,7 +86,7 @@ To auto-clean only after you trust the library and threshold:
 
 ```bash
 python scripts/praycg_apply_ica_library.py praycg_run.xdf \
-  --library outputs/ica_artifact_library_hoyt \
+  --library outputs/ica_artifact_library_demo \
   --out outputs/praycg_run_ica_reference \
   --channel-map config/openbci_16_default_montage.csv \
   --auto-clean

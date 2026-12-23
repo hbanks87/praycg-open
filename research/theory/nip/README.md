@@ -22,7 +22,7 @@ Future tests need an independently assessed relationship or update beyond compre
 
 - [Original NIP/CET/EET method](../../measures/originals/master-suite-v1-5-5/NIP_CET_EET_Method_v1_5_1.md)
 - [Immersion and entrainment definitions](../../concepts/immersion-entrainment.md)
-- [Historical Contact analysis](../../studies/reports/README.md)
+- [Pilot methods and limitations](../../studies/reports/README.md)
 
 Updated 9 December 2026 from completed project reviews; the linked earlier source documents retain their dates. Development chat: *Start NIP review*.
 

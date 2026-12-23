@@ -10,4 +10,4 @@ This archive preserves earlier PRAYCG software collections and version-specific 
 
 Historical theory, protocol explanations and study outputs remain discoverable through the [Research Program](../research/README.md), including materials originally distributed inside software collections.
 
-Original ZIPs, notices, source files, manifests and checksums are preserved unchanged. Some historical files refer to old paths or external dependencies. Their archival presence is not a claim that they are current, validated or ready to run on a new system.
+Some older packages are withheld because they contained participant records, personal interpretations or local paths. The retained source and notices document earlier methods. Historical manifests can refer to the original private set. The checksum inventory for this edition covers only the included files. Read [the privacy notes](../PRIVACY.md) before using any older copy.

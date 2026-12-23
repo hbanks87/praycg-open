@@ -1,6 +1,8 @@
 NUPI: WORKING DEFINITION OF PHYSIOLOGICAL COST AND ITS LATER TRACE
+
+Privacy edition. Original observations and participant-level inputs are retained separately.
 Version 0.1 | 28 November 2026
-Applies to existing Contact R035 / Field of Dreams R050 records
+Applies to the historical comparison of the Contact and Field pilot methods.
 Conceptual scope: NUPI v0.2 revision 2
 
 1. THE DEFINITION
@@ -48,19 +50,10 @@ The present Contact/Field evidence reaches the first two descriptions. It does n
 
 The existing regional analysis stores q = W(episode mean - template-reference mean), with fixed within-record scales/family weights. The following meaning-region entries are copied from q; the two contrasts are arithmetic differences of those saved entries. They are weighted within-panel calibration units, not energetic cost, and are not harmonized across recordings. Contact uses gamma_pt_30_45; Field uses gamma_meaning_raw, with different producer ROI/band/units. [S2]
 
-Episode                    q_Target   q_Target-q_Control   q_Target-q_Override
-Contact approach              -0.420               -0.037                +0.052
-Contact late exchange         -0.315               +0.245                +0.234
-Field catch/look              -0.705               +1.683                +1.130
-
-This is a useful existing-data qualification:
-- All three selected meaning-region responses are below the fixed template reference. A nonzero vector norm cannot be called increased recruitment or expenditure on that basis.
-- Late Contact and Field have higher meaning-region values than both matched comparators. They are candidates for relative update-related recruitment/preservation, subject to the demand interpretation, nuisance and precision limits above.
-- Contact approach does not exceed Control on this primitive coordinate. Its positive historical adjusted-score/EET findings concern different measurements, not proof that this raw regional cost criterion passed.
-
-The full primary Field vector has negative displacement on all five regional coordinates. Positive later projection onto that direction can preserve decreases. It cannot automatically mean continued high activation or continuing energetic work. Historical adjusted semantic scores may express a different component; keep both versions rather than choosing a preferred sign.
-
-These descriptions are retrospective development diagnostics. Neither a positive number nor the two favorable comparator signs is, by itself, a validated cost threshold. No cost ranking between films or total cost integral is calculated. Episode duration and feature support are reported separately; 32, 12 and 5 saved Target centers are not independent trials or equal-duration demand observations.
+Signs depend on the reference. A negative baseline-centered value can exceed
+a matched comparison when that comparison is more negative. Positive relative
+alignment does not establish greater absolute demand. The development checks
+were retrospective and did not adequately control all nuisance sources.
 
 4. HOW TO LINK THE COST CANDIDATE TO A LATER STATE
 
@@ -99,37 +92,20 @@ Reported narrative persistence can corroborate the experiential scope without pr
 
 5. WHAT THE EXISTING LINK NUMBERS SAY
 
-The first two columns below retain the saved whole-panel readouts. The last two allocate those same readouts to the selected meaning-region coordinate by subtracting its exported directional contributions. These are arithmetic diagnostics, not a new cost score or an independent feature effect. [S2,S4]
+The existing whole-panel and single-coordinate calculations separated
+relative alignment from absolute emergence. The directions could differ.
+No episode met the full requirement for a supported cost and a qualified
+link. The underlying episode values are withheld.
 
-Episode                    Full E_T   Full S   Meaning-coordinate E_T   Meaning-coordinate S
-Contact approach             -0.003   -0.026                    -0.133                 +0.044
-Contact late exchange        +0.012   +0.105                    -0.091                 +0.070
-Field catch/look             -0.609   +0.470                    -0.206                 +0.821
+6. TIMING AND INTERVENING MATERIAL
 
-The candidate meaning-region coordinate contributes positively to relative S, but negatively to absolute E_T, in all three episodes. Field's positive contribution exceeds full S because other coordinates oppose it; it is not a percentage or independent causal share. Contact approach's normalization/comparator pattern also illustrates why a positive S contribution cannot establish a passed raw recruitment criterion.
-
-Consequences:
-Contact late exchange -- a favorable relative during-update gamma comparison, reported line echo, and positive relative afterstate change form a coherent exploratory candidate. The small whole-panel E_T does not demonstrate new emergence of that gamma component; its E_T contribution is negative. Cost qualification and a source-separated cost-specific link remain open.
-Field catch/look -- favorable relative gamma comparisons and positive relative S (including the gamma coordinate) support an exploratory relative-link candidate. Negative absolute emergence and different drivers of the full state preclude a simple claim that the measured demand response persisted as a newly produced absolute component.
-Contact approach -- primitive gamma does not exceed Control, and the primary whole-panel emergence/condition-change estimates are negative. Historical adjusted-score resemblance remains a separate positive observation; it does not complete this proposed cost-to-echo chain.
-
-No episode currently satisfies the full supported-cost-plus-qualified-link claim under this working standard. That finding does not negate meaningful experience, the original physiological contrasts or the broader NUPI question.
-
-6. TIMING MAKES THESE THREE LINKS DIFFERENT
-
-Using the saved operational readout clock, the start of the guarded [2,32) s post-Target interval occurs this long after the last selected episode feature center:
-
-Contact approach          187.68 s
-Contact late exchange       3.79 s
-Field catch/look           57.75 s
-
-These are metadata differences, not physical response latencies or subjective onsets. Contact's visual transfer, host timing and incomplete physical audiovisual calibration remain explicit. Feature centers are not episode endings, and local aggregation extends around them. [S5]
-
-The practical implication is important: washout has intervening narrative processing after the approach and catch, whereas the late exchange is adjacent to clip offset. One generic immediate-echo window cannot stand for all three. The same Contact washout is evaluated against both Contact templates, so their alignments do not isolate each template's causal contribution. Final B2 is more cumulative still.
+The interval between an event and a common post-clip window differs by event.
+It can include additional narrative material. These intervals describe the
+design and cannot establish the latency of a subjective response.
 
 7. PRESENT APPLICATION AND OUTPUT RULE
 
-Contact late exchange and Field catch are the better existing candidates for a relative update-demand / relative-afterstate relationship. The approach is weaker under this specific primitive endpoint and still retains its historical evidence in other versions. This is an assessment of measurements and comparisons, not a ranking of meaning or energetic cost.
+Specify the candidate demand component and its comparator prospectively.
 
 For each episode retain:
 1. Independent meaning/update identity and mapped source support.
@@ -145,7 +121,7 @@ This standard fixes an operational interpretation and identifies what existing v
 
 SOURCE MAP
 
-All paths relative to C:\Users\hoytb\Desktop\5.6solPRAYCGSOURCE. OPERATIONAL_RULES.json records the definition and acceptance distinctions. EXISTING_RECORD_APPLICATION.json preserves computed scalar diagnostics, original values, timing conventions and decisions. SOURCE_MANIFEST.json records exact input versions; STANDARD_CHECKS.json verifies the arithmetic without re-estimating physiology.
+All paths relative to STUDY_ROOT. OPERATIONAL_RULES.json records the definition and acceptance distinctions. EXISTING_RECORD_APPLICATION.json preserves computed scalar diagnostics, original values, timing conventions and decisions. SOURCE_MANIFEST.json records exact input versions; STANDARD_CHECKS.json verifies the arithmetic without re-estimating physiology.
 
 [S0] NUPI_Review_2026_11_14/conceptual_spec_v0_2_revision2_2026_11_28/NUPI_v0_2_SCOPE_CORRECTED_SPECIFICATION.txt; USER_SCOPE_CLARIFICATION.txt; NUPI_Review_2026_11_14/PROJECT_CONTEXT_UPDATE.txt
 [S1] TSP_Gamma_Review_2026_11_14/PROJECT_CONTEXT_UPDATE.txt; handoff_lineage/HANDOFF_TRACE.txt

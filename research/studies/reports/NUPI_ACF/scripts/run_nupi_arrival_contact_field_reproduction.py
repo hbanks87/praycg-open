@@ -30,8 +30,8 @@ P = {
     'contact_self': Path('/mnt/data/PRAYCG_Contact_Run1_Analysis_v1_0/tables/final_master_subjective_report.csv'),
     'field_full': Path('/mnt/data/PRAYCG_FieldOfDreams_Run1_MasterComprehensive_FULL_v1_1/tables'),
     'field_b2': Path('/mnt/data/PRAYCG_FieldOfDreams_Run1_MasterSuite_v1_0/tables/field_baseline1_vs_baseline2_summary.csv'),
-    'field_final': Path('/mnt/data/PRAYCG_v2_0_hoyt_banks_s0007_field_of_dreams2_20260818_060321_events_final_master_report(1).json'),
-    'field_target': Path('/mnt/data/PRAYCG_v2_0_hoyt_banks_s0007_field_of_dreams2_20260818_060321_events_TARGET_1_AFTER_WASHOUT_2_core_report(1).json'),
+    'field_final': Path('/mnt/data/EXAMPLE_FIELD_events_final_master_report(1).json'),
+    'field_target': Path('/mnt/data/EXAMPLE_FIELD_events_TARGET_1_AFTER_WASHOUT_2_core_report(1).json'),
 }
 
 def summarize_cii(run):

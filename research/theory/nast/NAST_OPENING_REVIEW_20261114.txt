@@ -1,4 +1,6 @@
 NAST — OPENING REVIEW OF THE MEASURE AND EXISTING RESULTS
+
+Privacy edition. Original observations and participant-level inputs are retained separately.
 14 November 2026
 Status: active review; opening assessment, not completed validation.
 
@@ -48,13 +50,19 @@ A controlled pair of peaks eight seconds apart, with seven noncandidate rows bet
 
 Existing observations to preserve
 
-Arrival: the archived general-NAST output reports its first sustained Control candidate at 55 seconds and Target candidate at 3 seconds. Override has a peak labeled top_only_no_sustained_lock, not a sustained onset. Both Control and Target transition summaries show alpha suppression with meaning/TSP increases. Target's TSP transition is larger, while Control's MeaningGamma change is larger. The Target observation is worth retaining, and the Control observation is a specificity challenge. Neither is an independently observed psychological transition. [S7]
-
-Contact: its historical NAS uses negative posterior alpha as an alpha-drop proxy, rather than the general algorithm's rolling pre/post difference. In the saved 30-second Target transition, posterior alpha increases by 0.427, MeaningGamma by 3.198 and TSP by 2.781; task gamma increases by 2.453 and the artifact composite by 1.163. NAS increases by 0.365. The Override NAS transition is larger, +0.582. This is a mixed component pattern, not the complete proposed alpha-suppression pattern. It also does not negate the participant's reported Target absorption. The prior instrument audit recovered immediate Absorption ratings of 1/7/3 for Control/Target/Override; those branch ratings are independent of the EEG formula but do not label onset seconds. [S5, S8, S10]
+The Arrival replay returned candidate events. A top-ranked peak need not
+qualify as sustained. Contact used negative posterior alpha as its proxy
+instead of a rolling pre/post difference. The mixed component pattern did
+not demonstrate the proposed alpha suppression. A rating of a whole branch
+cannot label the time of a transition. [S5, S7, S8, S10]
 
 Contact's historical onset code selects local peaks separated by at least five rows and above the whole-table 90th percentile. It does not implement the general NAST worker's two-candidates-in-eight-seconds rule or its artifact veto. Its comment about sustained peaks does not change the actual rule. Historical onset lists must retain this distinction. [S5:272–283]
 
-Field of Dreams: its score uses .30 negative posterior alpha, .30 MeaningGamma, .25 TSP, minus .15 positive-clipped task gamma and .20 artifact. Its archived “transition” table subtracts whole-phase means, unlike Contact and general NAST's 30-second boundary comparisons. Target minus Washout 1 has alpha increasing by 0.745, MeaningGamma by 1.376 and TSP by 0.837, with NAS increasing by 0.417. Override minus Washout 2 NAS decreases by 0.217. This supports a descriptive phase contrast in this implementation, while missing the proposed alpha-decrease pattern in those phase means. It does not directly test a local boundary event. The interpretation column repeats a conditional description for every transition; it is not a computed pass/fail judgment. [S6, S9, S12]
+The Field implementation used .30 negative posterior alpha, .30 MeaningGamma,
+.25 TSP, minus .15 positive-clipped task gamma and .20 artifact. A difference
+of whole-phase means cannot answer the same question as a local 30-second
+boundary comparison. The archived interpretation was a conditional label,
+not a computed decision. [S6, S9, S12]
 
 All of these numbers remain in their original within-run units. The algorithms, input features and references differ. Positive score changes, candidate counts, whole-phase averages and boundary contrasts must not be pooled as interchangeable replications. The saved-result replay and its exact numerical discrepancies are documented in SAVED_RESULT_CHECKS.json.
 
@@ -94,7 +102,7 @@ The working disposition is to retain NAST as an active exploratory hypothesis wi
 
 Local evidence map
 
-Paths are relative to C:\Users\hoytb\Desktop\5.6solPRAYCGSOURCE. SOURCE_MANIFEST.json records their exact paths and hashes. Fresh check files identify their own inputs and the scope of their calculations.
+Paths are relative to STUDY_ROOT. SOURCE_MANIFEST.json records their exact paths and hashes. Fresh check files identify their own inputs and the scope of their calculations.
 
 [S1] praycg-open/research/measures/originals/master-suite-v1-5-5/NAST_v0_1_Narrative_Absorption_State_Transition.md
 [S2] AUL_1_10_0_Installation_01/checked_zip/PRAYCG_Workbench_AUL_Alpha_1_10_0/app/tools/MasterComprehensiveSuite_v1_6_1_CURRENT/scripts/praycg_nast_ocm_modules_v1_4_4.py, especially lines 17–26, 63–201, 220–226 and 254–309.
@@ -102,9 +110,9 @@ Paths are relative to C:\Users\hoytb\Desktop\5.6solPRAYCGSOURCE. SOURCE_MANIFEST
 [S4] AUL_1_10_0_Installation_01/checked_zip/PRAYCG_Workbench_AUL_Alpha_1_10_0/app/tools/CAI_SID_Exploratory_v0_2/scripts/praycg_cai_nast_adapter_v0_2.py, especially lines 156–179 and 247–296.
 [S5] API_A_EEG_Endpoint_2026_11_13/definition_audit/7c49152f3a_contact_analysis.py, especially lines 240–283; definition_audit/DEFINITION_AUDIT.txt distinguishes producing versions.
 [S6] API_A_EEG_Endpoint_2026_11_13/definition_audit/1f7a835d3e_analyze_field_run_latest_modules_v1_0.py, especially lines 222–233.
-[S7] praycg-open/research/studies/reports/Arrival_LatestMods/provenance/Arrival_Run1_canonical_feature_frame_for_NAST_OCM.csv; tables/arrival_nast_phase_transition_table.csv; tables/arrival_nast_absorption_onset_candidates.csv; report/Arrival_Run1_LatestModules_Rerun_Report_v1_0.md.
-[S8] praycg-open/research/studies/contact-pilot/supplementary_outputs/PRAYCG_Contact_Run1_MasterSuite_Amended_v1_1/tables/nast_phase_transition_table.csv.
-[S9] praycg-open/research/studies/reports/Field_FULL_v1_1/tables/field_nast_phase_transition_table.csv.
+[S7–S9] Private Arrival, Contact and Field exports. The earlier source
+references identify archived analyses. Individual event and score tables
+are withheld.
 [S10] API_A_Immersion_Construct_Audit_2026_11_13/REPORT.txt
 [S11] API_A_EEG_Endpoint_2026_11_13/REPORT.txt
 [S12] praycg-open/research/studies/reports/Field_FULL_v1_1/scripts/run_field_full_suite_v1_1.py, especially lines 132–142.

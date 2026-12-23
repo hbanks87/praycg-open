@@ -71,17 +71,9 @@ Use this page to distinguish human pilot observations, synthetic tests and progr
 - [CET-R methods and calibration](cetr/README.md) includes historical timing and EEG findings and a runnable synthetic example.
 - [Decoder Gate v3](../protocols/decoder-gate-pilot/README.md) and [Context and Persistence](../protocols/context-and-persistence/README.md) describe study designs and software qualification.
 
-## Human pilot reports and exploratory reanalysis
+## Human pilot methods
 
-| Material | Read or inspect | What is available |
-| --- | --- | --- |
-| Contact public self-run | [Original package README](contact-pilot/README.md) · [pilot interpretation](../ethics-and-claim-boundaries/originals/contact_gold_plated_not_gold_record.md) | Derived outputs for inspecting tables, visualizations and methods. Raw XDF and the copyrighted stimulus video are excluded. |
-| Arrival analysis | [Report v1.0](reports/Arrival_LatestMods/report/Arrival_Run1_LatestModules_Rerun_Report_v1_0.md) · [report v1.1 PDF](reports/Arrival_LatestMods/report/Arrival_Run1_LatestModules_Rerun_Report_v1_1.pdf) | Analyses of an existing recording; “LatestMods” is a historical folder label. |
-| Contact method-specific reruns | [CET-R](reports/Contact_CETR_v1_0/report/Contact_Run1_QC18_CETR_FullRerun_Report_v1_0.md) · [MRED/ITP v1.1](reports/Contact_MRED_ITP/report/Contact_Run1_MRED_ITP_Report_v1_1.md) · [NIP/CET/EET](reports/Contact_NIP_CET_EET/report/Contact_Run1_NIP_CET_EET_Report_v1_0.md) | Separate derived analyses with their own method and input identities. |
-| Field of Dreams full suite | [Report v1.1](reports/Field_FULL_v1_1/report/FieldOfDreams_Run1_FULL_MasterComp_Report_v1_1.md) | The retained full-suite report and supporting bundle. |
-| Cross-run NUPI companion | [Report](reports/NUPI_ACF/report/NUPI_Arrival_Contact_Field_Report_v1_0.md) · [reproduction script](../archive/collections/public-docs/Framework_NUPI_Update_v0_5/scripts/run_nupi_arrival_contact_field_reproduction.py) | Reanalysis of historical derived inputs. Original input paths require the matching tables/JSON and explicit local setup; this is not a self-contained raw-recording kit. |
-
-The [complete report catalog](reports/README.md) includes other versions, peak/resolution comparisons, tables, figures and packaged archives. Reanalyzing these exploratory records does not create a new participant sample or confirmatory replication.
+The [film pilot index](reports/README.md) links [Arrival](reports/Arrival_LatestMods/README.md), [Contact](contact-pilot/README.md) and [Field of Dreams](reports/Field_FULL_v1_1/README.md). It preserves methods, failed checks and evidence limits. See the [Contact study design](contact-pilot/README.md) and its [anchor clarification](contact-pilot/PROVENANCE_CORRECTION_2026_12_06.md). Detailed personal results remain in private storage. The [NUPI framework](../archive/collections/public-docs/Framework_NUPI_Update_v0_5/README_NUPI_Framework_Update_v0_5.md) explains the historical polarity calculation.
 
 ## Opto-PING: model, rungs and runnable programs
 
@@ -99,6 +91,6 @@ The [reproduction guide](../reproducibility/README.md) explains environment reco
 
 The [research roadmap](../roadmap.md) and [protocol specifications](../protocols/README.md) describe prospective human work. Keep those plans separate from completed reports.
 
-All study packages, scripts and reference outputs remain at their existing paths. The [original Opto-PING collection README](optoping-rung0/README.md), [NUPI framework package](../archive/collections/public-docs/Framework_NUPI_Update_v0_5/README_NUPI_Framework_Update_v0_5.md) and [research archive](../archive/README.md) preserve the wider source trail. Review the [public data boundary](../ethics-and-claim-boundaries/originals/public_data_boundary.md) before sharing new outputs.
+The [original Opto-PING collection README](optoping-rung0/README.md), [NUPI framework package](../archive/collections/public-docs/Framework_NUPI_Update_v0_5/README_NUPI_Framework_Update_v0_5.md) and [research archive](../archive/README.md) preserve the wider source trail. Review the [public data boundary](../ethics-and-claim-boundaries/originals/public_data_boundary.md) before sharing new outputs.
 
 [Research home](../README.md) · [Methods catalog](../methods.md) · [Sources and history](../../docs/README.md)

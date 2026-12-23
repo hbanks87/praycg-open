@@ -11,4 +11,4 @@ PRAYCG3 v3.0 is the three-branch protocol described in the preserved master docu
 | [Methods supplement v0.93–v0.95](../originals/docs/PRAYCG_v0_93_to_v0_95_Protocols_Theory_and_Analysis_Methods.md) | Versioned analysis and implementation context |
 | [Templates and quality checks](../resources/README.md) | Supporting preparation materials |
 
-The master document discusses fixed-order limitations and counterbalancing. Consult that discussion before interpreting condition differences. The [Contact pilot](../../studies/contact-pilot/README.md) supplies exploratory output examples; its presence does not establish a confirmatory result for this protocol.
+The master document discusses fixed-order limitations and counterbalancing. The [Contact pilot summary](../../studies/contact-pilot/README.md) documents why these constraints matter. Personal results are withheld.

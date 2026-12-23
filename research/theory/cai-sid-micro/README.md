@@ -14,7 +14,7 @@ These are the dated source reviews and specifications behind the account above. 
 
 - [MICRO_TIMING_REVIEW_20261128.txt](MICRO_TIMING_REVIEW_20261128.txt)
 - [MICRO_TIMING_FREEZE.txt](MICRO_TIMING_FREEZE.txt)
-- [CAI_SID_MICRO_THEORY_REVIEW_20261121.pdf](CAI_SID_MICRO_THEORY_REVIEW_20261121.pdf)
+- [CAI, SID and Micro Handoff review, methods edition](CAI_SID_MICRO_THEORY_REVIEW_20261121.pdf)
 
 ## December measurement review
 

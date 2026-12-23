@@ -15,7 +15,7 @@ The [theory topics](theory/README.md) connect PRAYCG's questions about recogniti
 | [Gamma Scalpel](studies/gamma-scalpel/README.md) | Methods paper, cross-dataset artifact benchmarks and reproducibility package |
 | [CET-R](studies/cetr/README.md) | Sensory prediction, timing investigations and public research snapshot |
 | [Opto-PING](optoping/README.md) | Synthetic reciprocal-loop tests, human translation and early-pack inventory |
-| [Studies](studies/README.md) | Pilot reports, result tables and supporting programs |
+| [Studies](studies/README.md) | Study methods, exploratory limitations and reproducible examples |
 | [Protocols](protocols/README.md) | Viewing designs, Decoder Gate and Context and Persistence materials |
 | [Reproducibility](reproducibility/README.md) | Entry points and verification requirements for supplied programs |
 | [Measures](measures/README.md) | Original equations, module notes and version history |

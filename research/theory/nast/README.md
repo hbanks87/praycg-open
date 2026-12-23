@@ -18,7 +18,7 @@ These are the dated source reviews and specifications behind the account above. 
 
 - [NIP and immersion definitions](../../concepts/immersion-entrainment.md)
 - [Versioned source inspection](../../algorithms/public-alpha-11-2-1.md)
-- [Pilot report catalog](../../studies/reports/README.md)
+- [Pilot methods and limitations](../../studies/reports/README.md)
 
 Reviewed 28 November 2026 against the latest completed work in the PRAYCG chat *Start NAST review* and its saved research records.
 

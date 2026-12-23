@@ -502,8 +502,8 @@ def run_analysis(output_dir: Path, xdf: Path, event_path: Path, feature_path: Pa
 def run_contact(output_dir: Path) -> Dict[str,Any]:
     return run_analysis(
         output_dir=output_dir,
-        xdf=Path('/mnt/data/sub-P001_ses-S001_task-Default_run-001_eeg(20260815-125946).xdf'),
-        event_path=Path('/mnt/data/contact_runfiles/runfiles/PRAYCG_v1_9_hoyt_S001_Contact_20260815_070408_events.json'),
+        xdf=Path('/mnt/data/EXAMPLE_recording.xdf'),
+        event_path=Path('/mnt/data/contact_runfiles/runfiles/EXAMPLE_events.json'),
         feature_path=Path('/mnt/data/PRAYCG_Contact_Run1_Requested_Anchor_MRED_Files_v1_0/Contact_Run1_feature_table_contact_time_resolved_feature_frame_v1_0.csv'),
         annotation_path=Path('/mnt/data/PRAYCG_Contact_Run1_Requested_Anchor_MRED_Files_v1_0/Contact_Run1_annotation_windows_v1_0.csv'),
         mred_path=Path('/mnt/data/PRAYCG_Contact_Run1_Requested_Anchor_MRED_Files_v1_0/Contact_Run1_candidate_local_kht_topo_mred_event_table_v1_0.csv'),

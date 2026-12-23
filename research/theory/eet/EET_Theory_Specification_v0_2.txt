@@ -1,4 +1,6 @@
 EET THEORY SPECIFICATION
+
+Privacy edition. Original observations and participant-level inputs are retained separately.
 Version 0.2 | 28 November 2026 (America/Chicago)
 Theory revision incorporating measurement recommendation 0.2
 Status: falsifiable research specification; no claim of independent empirical validation
@@ -88,7 +90,9 @@ Cleaning can remove both nuisance and overlapping neural components. Evaluate si
 
 The corrected Contact/Field historical comparisons remain descriptive evidence from one participant, two recordings and three retrospectively meaningful episodes. The recorded-row reconciliation and its remaining physical-latency qualifications are retained. The prior scene-comparison inference against the earlier PRAYCG work remains retracted. Nothing in this revision overturns or independently validates those XDF-based findings.
 
-In the guarded regional development calculation, E/S are -0.003/-0.026 for Contact approach, +0.012/+0.105 for Contact exchange, and -0.609/+0.470 for Field catch/look. These are version-specific calibrated quantities, not pooled physiological effect sizes. They show why relative alignment and absolute emergence must remain separate. Arrival remains a positive descriptive candidate with unresolved baseline/artifact attribution.
+In the guarded regional comparison, relative alignment could improve even
+when absolute emergence did not. The results are version-specific. Baseline
+choice and artifacts remain unresolved. Individual episode values are private.
 
 The earlier DeSMR frozen independent test did not validate its measurement. Subsequent development in DSMR101-103 improved some fixed-onset and artifact checks but not reliable automatic detection. In the preservation-preferred recipe, doubled native fixed-onset recovery was 30% -> 36%, original-strength thresholded recovery 14% -> 12%, and automatic item/onset recovery 16% -> 8%. Those are repeatedly used development observations, not independent validation.
 

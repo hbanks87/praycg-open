@@ -1,0 +1,46 @@
+{
+  "schema": "PRAYCG_manual_retrospective_confound_addendum_v1",
+  "run": "SYNTHETIC EXAMPLE ONLY",
+  "synthetic": true,
+  "boundary": "Entirely invented to illustrate the input format. Zero participants. Never use these values to fill in a missing report.",
+  "branch_reports": [
+    {
+      "phase_name": "TARGET_1_AFTER_WASHOUT_2",
+      "branch_label": "Target",
+      "is_override": false,
+      "claim_level": "manual_retrospective_caution",
+      "ratings": {
+        "AudioVideoSyncProblem": 1,
+        "AudioComprehensionDifficulty": 1,
+        "ExternalNoiseIntrusion": 1,
+        "ExternalNoiseDistraction": 1,
+        "CueLegibilityProblem": 1,
+        "CueBlurProblem": 1,
+        "EyeStrainOrSquintNeed": 1,
+        "SpeakerVolumeDifficulty": 1
+      },
+      "notes": {
+        "external_noise": "Fabricated quiet example."
+      }
+    },
+    {
+      "phase_name": "OVERRIDE_1_AFTER_WASHOUT_3",
+      "branch_label": "Contextual Override",
+      "is_override": true,
+      "claim_level": "manual_retrospective_caution",
+      "ratings": {
+        "AudioVideoSyncProblem": 1,
+        "AudioComprehensionDifficulty": 1,
+        "ExternalNoiseIntrusion": 4,
+        "ExternalNoiseDistraction": 1,
+        "CueLegibilityProblem": 1,
+        "CueBlurProblem": 1,
+        "EyeStrainOrSquintNeed": 1,
+        "SpeakerVolumeDifficulty": 1
+      },
+      "notes": {
+        "external_noise": "Fabricated example. A simulated test tone overlaps this branch."
+      }
+    }
+  ]
+}

@@ -1,4 +1,6 @@
 EET Theory Specification
+
+Privacy edition. Original observations and participant-level inputs are retained separately.
 Version 0.1 | 28 November 2026
 
 EET proposes that an experience can leave a measurable component of its associated physiological response active after external presentation ends, or that this component can return during subsequent stimulus-absent periods. Its strength, duration, episode specificity, and relationship to later interpretation are distinct predictions.
@@ -33,22 +35,12 @@ This choice follows the theoretical commitment to change from the person's prior
 
 3  Corrected empirical starting point
 
-The corrected records concern one participant, two recordings, and three retrospectively identified episodes. Contact R035 contains the encoded 83–115-second approach and father recognition, and the 287–299.1-second first-step exchange associated with the participant's billions-of-years interpretation. Field R050 contains the encoded 141.5–146.5-second first catch and downward look. These coordinates include each acquisition clip's lead-in. [1–3]
-
-Existing bridge logs recover the recorded-row correspondence. Field's first cumulative sample count was 500 samples earlier than the historical assumption, equivalent to 4.013938 seconds on the old affine fit. The recovered catch maps to old feature centers 146–150 and lies within the broader historical A6 EET template. Contact's recovered labels change by approximately 0.22–0.33 seconds. Absolute display, transport, and audio latency remain partly unmeasured. Contact uses the documented transfer of its Control visual timing calibration to the other viewing branches. [1,3]
-
-The following values are Target-template cosine minus matched Control-template cosine to the SAME post-Target rest vector. They use each recording's historical EET feature panel. They are descriptive cosine differences.
-
-                                      Contact approach    Contact exchange    Field catch/look
-  Corrected native comparison              +0.576              +0.696              +0.689
-  Exclude local phase-crossing support      +0.587              +0.683              +0.708
-  Remove only NIP coordinate                +0.577              +0.693              +0.679
-  Baseline outer rescaling                  +0.354              -0.036              -0.203
-
-The positive native ordering survives NIP removal and the local phase-support check. Final-vector baseline rescaling reverses two direct comparisons. That rescaling retains inherited upstream normalization and composite construction. These observations motivate an explicit geometry commitment and an independent calibration test for the proposed new readout. [1,4]
-
-The corrected Target-over-Control contrast increases from the Baseline1 evaluation contrast by +2.081, +0.207, and +0.960 in the same episode order. Its change from post-Control rest is -0.206, +1.285, and +1.964. These are differences between similarity contrasts. The approach-associated Target-relative signature is already stronger in post-Control rest. The exchange and catch show a post-Target increase under the native recipe. Fixed condition order and repeated exposure remain relevant explanations. [1,4]
-
+The corrected comparisons involved repeated measurements in one participant.
+Recorded-row correspondence and physical latency are distinct. A follow-up
+scene comparison lacked adequate matches. Its earlier negative inference has
+been retracted. Removing the NIP coordinate or restricting local phase support
+left the native ordering intact. Changing baseline scaling could change the
+answer. Episode scores and personal descriptions are withheld.
 Contact's historical NIP deliberately uses future theta, including across the Target-to-washout boundary. Requiring complete same-phase support leaves the late exchange unavailable. Dropping NIP has a small effect on its direct contrast, while dependencies among the remaining coordinates and inherited filtering continue. Artifact masking leaves too little data for some comparisons. Missing estimates carry an availability status. [1,4]
 
 The existing rest averages establish descriptive resemblance under stated settings. Persistence, intermittent recurrence, episode identity, and changes in understanding require the additional tests below. The projection proposed in section 2 has no fitted estimate in the corrected evidence table.
@@ -113,7 +105,8 @@ Support. For a consequence claim, a frozen EET readout improves held-out predict
 
 Challenge. Failure of the declared directional transformation, no added outcome prediction under adequate sensitivity, or equal prediction from generic state changes challenges the particular translation claim. A mapping chosen after inspecting each rest period supplies no prospective test. A consequence measure sharing EET's physiological inputs supplies no independent outcome.
 
-Current status. The participant descriptions establish personally meaningful examples. The current recordings supply no independently tested mapping from EET to a changed interpretation or behavior.
+Current status. The historical tests are descriptive. They do not establish
+a reproducible episode-specific after-state. Test specificity prospectively.
 
 6  Competing explanations and the next decisive comparison
 
@@ -129,7 +122,7 @@ EET's development contribution would be a reproducible account of which naturali
 
 Version 0.1 introduces the baseline-change preservation definition, a proposed projection readout, separate temporal claims, and claim-specific support and challenge criteria. The corrected historical cosine measurements retain their original feature definitions and evidence status. Proposed temporal thresholds, transformation parameters, and independent-outcome relationships require calibration and validation before an empirical version is declared.
 
-Local paths below are relative to C:\Users\hoytb\Desktop\5.6solPRAYCGSOURCE.
+Local paths below are relative to STUDY_ROOT.
 
 [1] EET_Review_2026_11_14/scene_mapping_resolution/REPORT.txt. Corrected timing, comparisons, sensitivity results, source-support limits, and mapping assumptions.
 

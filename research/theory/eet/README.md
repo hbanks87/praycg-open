@@ -23,7 +23,7 @@ The next test must first qualify the measurement and template on independent sup
 - [NIP/CET/EET original method](../../measures/originals/master-suite-v1-5-5/NIP_CET_EET_Method_v1_5_1.md)
 - [Echo and cue definitions](../../concepts/immersion-entrainment.md)
 - [CET-R sensory comparison](../../studies/cetr/README.md)
-- [Historical Contact EET reports](../../studies/reports/README.md)
+- [Pilot methods and limitations](../../studies/reports/README.md)
 
 Updated 9 December 2026 from completed project reviews; the linked earlier source documents retain their dates. Development chat: *Start EET review*.
 

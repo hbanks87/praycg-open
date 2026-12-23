@@ -8,6 +8,6 @@ The archive holds complete earlier document collections. Start with a topic's [t
 | [Original upload packs](collections/upload-packs/README.md) | Preserved document and software distributions |
 | [Theory originals](../theory/originals/) | Original master-theory documents |
 | [Measure originals](../measures/originals/) | Versioned equations and method notes |
-| [Study reports](../studies/reports/README.md) | Human pilot reports, figures, tables and reproduction scripts |
+| [Study reports](../studies/reports/README.md) | Historical scripts and study limitations. Individual records are withheld. |
 
 [Historical software](../../archive/software/) and [earlier Workbench guides](../../archive/workbench-guides/) are cataloged in the repository's software archive.

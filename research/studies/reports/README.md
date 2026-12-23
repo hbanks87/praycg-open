@@ -1,17 +1,22 @@
-# Versioned analysis reports
+# Film pilot methods and evidence limits
 
-These complete report bundles retain the original tables, figures, input snapshots, scripts, and archives wherever supplied. Read the report's own methods and limitations before interpreting its outputs.
+Earlier pilots informed the choice of quality checks, timing controls and comparison conditions. A reanalysis of one recording cannot supply another independent participant.
 
-[Study index](../README.md) · [Measures](../../measures/README.md)
-
-| Bundle | Report entry point |
+| Pilot work | What the original checks taught us |
 | --- | --- |
-| Arrival LatestMods | [Package README](Arrival_LatestMods/README.md) · [report v1.0](Arrival_LatestMods/report/Arrival_Run1_LatestModules_Rerun_Report_v1_0.md) · [report v1.1 PDF](Arrival_LatestMods/report/Arrival_Run1_LatestModules_Rerun_Report_v1_1.pdf) |
-| Contact CET-R | [QC18 full rerun v1.0](Contact_CETR_v1_0/report/Contact_Run1_QC18_CETR_FullRerun_Report_v1_0.md) |
-| Contact MRED/ITP | [Report v1.0](Contact_MRED_ITP/report/Contact_Run1_MRED_ITP_Report_v1_0.md) · [report v1.1](Contact_MRED_ITP/report/Contact_Run1_MRED_ITP_Report_v1_1.md) |
-| Contact NIP/CET/EET | [Report v1.0](Contact_NIP_CET_EET/report/Contact_Run1_NIP_CET_EET_Report_v1_0.md) |
-| Field of Dreams full suite | [Report v1.1](Field_FULL_v1_1/report/FieldOfDreams_Run1_FULL_MasterComp_Report_v1_1.md) |
-| MRED peak/resolution across Arrival, Contact, and Field | [Report v1.0](MRED_PeakRes_ACF/report/MRED_Peak_Resolution_Arrival_Contact_Field_Report_v1_0.md) |
-| NUPI across Arrival, Contact, and Field | [Report v1.0](NUPI_ACF/report/NUPI_Arrival_Contact_Field_Report_v1_0.md) |
+| [Arrival](Arrival_LatestMods/README.md) | A favorable composite can coexist with failed event tests. The absent second baseline limits interpretation of recovery. |
+| [Contact](../contact-pilot/README.md) | A rule requiring Target cannot establish a Target advantage. Later event selection is separate from the [original blinded anchors](../contact-pilot/PROVENANCE_CORRECTION_2026_12_06.md). |
+| [Field of Dreams](Field_FULL_v1_1/README.md) | Event decisions depended on the time origin. The later unmatched scene comparison cannot establish or refute the proposed response. |
+| Her | A selected local fluctuation did not establish a general condition advantage. |
+| Cross-film comparisons | Scores share features and support. Baseline availability, task and timing differ between recordings. |
 
-Versioned ZIP packages remain beside the expanded collections. Separate copies and renderings are preserved independently. The folder name “LatestMods” is a retained historical label, not a claim about the latest software or validated endpoint. See the [original-file locator](../../../docs/README.md) for all files and their former locations.
+## Inspect the historical calculations
+
+- [MRED and ITP](Contact_MRED_ITP/scripts/run_contact_mred_itp_analysis_v1_0.py)
+- [NIP, CET and EET functions](Contact_NIP_CET_EET/scripts/praycg_nip_cet_eet_modules_v1_5_1.py) and [application](Contact_NIP_CET_EET/scripts/run_contact_specific_nip_cet_eet_analysis_v1_0.py)
+- [Field analysis](Field_FULL_v1_1/scripts/run_field_full_suite_v1_1.py)
+- [Historical NUPI calculation](NUPI_ACF/scripts/run_nupi_arrival_contact_field_reproduction.py)
+
+These scripts are historical source for inspection. Some input names are placeholders. They require restricted inputs and use fixed paths. Some replace their output directories. Review them in isolation before adapting any code. The historical NUPI inputs also use different counting units, so cross-film comparisons need a common denominator.
+
+This edition withholds the recording-specific packages, plots, per-window measurements, event and rating tables, source copies and analysis reports. The [reproduction guide](../../reproducibility/README.md) lists the separate synthetic tests.

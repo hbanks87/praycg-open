@@ -21,12 +21,6 @@ NUPI = RDI - ALI
 
 NUPI does not measure literal thermodynamic heat, ATP, glucose, oxygen consumption, clinical restoration, consciousness, or moral value. It is a proxy-level profile classifier that sits below A-MRED in the endpoint hierarchy.
 
-## Included files
+## Methods edition
 
-- `docs/PRAYCG_Framework_NUPI_Integration_Register_v0_5.pdf/.docx`
-- `reports/NUPI_Arrival_Contact_Field_Report_v1_0.pdf/.docx/.md`
-- `tables/nupi_run_summary.csv`
-- `tables/nupi_anchor_polarity_table.csv`
-- `tables/nupi_visual_overlay.csv`
-- `tables/nupi_interpretation.json`
-- `scripts/run_nupi_arrival_contact_field_reproduction.py`
+The integration register is withheld with the study records. The [historical script](scripts/run_nupi_arrival_contact_field_reproduction.py) describes the method. Source paths are examples. The script requires private inputs. Its event and anchor counts must use comparable denominators before interpreting a cross-film difference. The original results, source tables and plots are withheld.

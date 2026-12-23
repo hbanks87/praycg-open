@@ -8,7 +8,7 @@ GPT-5.5 Pro selected and predeclared the original Contact anchor moments before 
 
 Describe these as **GPT-5.5 Pro-selected, predeclared, participant-blinded anchors**. Missing runner registration does not convert the original selection into a post hoc or non-blind procedure.
 
-This clarification supersedes contrary implications in historical packaging labels such as `conceptually_predeclared_future_freeze_candidate_not_runner_registered`, `media_structural_conceptually_predeclared_not_runner_registered` or `not_locked_for_confirmatory_use`. The archived files remain unchanged so their original contents remain inspectable.
+This clarification supersedes contrary implications in historical packaging labels such as `conceptually_predeclared_future_freeze_candidate_not_runner_registered`, `media_structural_conceptually_predeclared_not_runner_registered` or `not_locked_for_confirmatory_use`. The private archive retains its original files. The methods edition omits participant records.
 
 ## Later numerical analyses
 
@@ -24,4 +24,4 @@ Before claiming agreement or disagreement, compare the actual analyses of the sa
 
 The source is the participant and protocol owner's first-person procedural clarification in the MRED review chat, recorded in the project context on 6 December. This is a provenance correction, not a new experiment, numerical rerun or retrospective change to study data. It is also incorporated in the [CET-R v0.2 paper](https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.2-20261206).
 
-[Unchanged pilot package](README.md) · [MRED](../../theory/mred/README.md) · [TSP and gamma](../../theory/tsp-gamma/README.md) · [CET-R](../cetr/README.md)
+[Pilot methods and scope](README.md) · [MRED](../../theory/mred/README.md) · [TSP and gamma](../../theory/tsp-gamma/README.md) · [CET-R](../cetr/README.md)

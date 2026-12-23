@@ -1,4 +1,6 @@
 PRAYCG research context update
+
+Privacy edition. Original observations and participant-level inputs are retained separately.
 18 November 2026 | Source chat: Start a TSP review
 
 Correction that governs reuse
@@ -21,34 +23,15 @@ Neither Contact episode had an adequate match. Keep these as descriptions of
 particular archived comparisons. They do not establish a negative finding
 about meaning or settle which analysis of the event is right.
 
-The clip timings are encoded-video coordinates based on acquisition-file
-matches. They do not prove the location on the XDF clock. The older 161–166 s
-Contact exploratory peak/label and the draft 92 s Field catch estimate were
-examples, not a comprehensive account of how earlier studies timed or tested
-the moments. Before claiming agreement or disagreement, compare the exact
-historical analyses for the same run and stimulus edition, clock/time origin,
-event definition, score version and extraction, comparator, and controls.
+Encoded clip time and recorded time require independent alignment. Compare
+the recording, stimulus edition, timing origin, event definition, score version,
+support, comparator and controls before drawing a conclusion.
 
-Participant context to retain
-
-The user described washout ratings as rough judgments they tended to repeat
-because the values seemed right, without trying to keep them the same. Do not
-read that limited spread as evidence that the experiences felt equal. They
-named three moments among the most meaningful across their recorded runs:
-
-1. Contact: the flashing light approaching on the beach and becoming Ellie's
-   dad. Preserve the approach and recognition as a sequence (encoded clip
-   approx. 1:23–1:55).
-2. Contact: the realization that contact has been made with individuals to
-   get the message across over billions of years (their interpretation of
-   the exchange, encoded clip approx. 4:47–4:59).
-3. Field of Dreams: Ray catches the first throw from his dad and looks down
-   at the ball with a look of silly acknowledgement (encoded clip approx.
-   2:22–2:26).
-
-These are retrospective qualitative examples with no supplied ordering among
-the three, intensity scale, or exact subjective onset. Other windows have
-unknown subjective meaning. No moment-level effort ratings were supplied.
+GPT-5.5 Pro predeclared the Contact anchors in the analysis chat before the
+viewing. The participant was blind to that selection. Runner registration was
+unavailable or nonfunctional. Later physiology-selected peaks and retrospective
+comments have different provenance. Repeated coarse ratings do not establish
+equal experience. Individual accounts, responses and times are withheld.
 
 What remains from the earlier review
 
@@ -58,18 +41,13 @@ What remains from the earlier review
   formulas differ. A saved-score identity is distinct from a new raw replay.
 - Stage 2: inventoried 14 recordings, estimated historical phase contrasts
   for seven and used independent media adjustment for six. The expected
-  Target–Override directions appeared in Arrival, Field of Dreams and About
-  Time Run 2 under the measured artifact adjustments; other results were
-  mixed and close artifact matching was sparse. All independently described
-  Target–scrambled Control adjustments required extrapolation. Stage 2 had
-  separate cached-waveform replays for R050 Field of Dreams and R063 Her;
-  those were not part of the scene follow-up and do not settle these events.
-- Stage 3: in five films, both meaning scores had rank correlation +0.82
-  with the reported Target–Override meaning contrast. The held-out prediction
-  advantage over condition alone disappeared excluding Eternal Sunshine,
-  which had reported audio access trouble. This is limited within-person
-  evidence. Original AnalyticEffort was 2 in Target and 8 in Override wherever
-  available, so graded tracking by TaskGamma was not identifiable.
+Target and Override contrasts varied across recordings. Close artifact
+  matches were sparse. All Target versus scrambled-control adjustments
+  required extrapolation. Cached waveform work was a separate analysis.
+- Stage 3: a five-film descriptive association failed to retain a held-out
+  advantage over condition alone when one recording with an audio problem
+  was excluded. Effort ratings did not provide independent graded variation.
+  These are within-person results only.
 
 Keep these earlier results scoped to what they measured. The scene-test
 retraction neither dismisses that work nor changes any historical data or

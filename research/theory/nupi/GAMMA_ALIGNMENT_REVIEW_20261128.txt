@@ -1,5 +1,7 @@
 WHY RELATIVE GAMMA ALIGNMENT IMPROVES WHILE ABSOLUTE EMERGENCE IS NEGATIVE
-Late Contact and Field of Dreams | 28 November 2026
+
+Privacy edition. Original observations and participant-level inputs are retained separately.
+Reference dependence in two historical examples | 28 November 2026
 NUPI v0.2 revision 2 | Saved-result arithmetic and trajectory inspection
 
 FINDING
@@ -24,88 +26,30 @@ For gamma coordinate g:
 
 E_g is change from the separate late pre-exposure check. S_g is change in the relative T-versus-C projection from post-Control to post-Target rest. Neither is the raw gamma level. Positive S_g also need not mean that the direct relative projection level is positive.
 
-Late Contact demonstrates that last distinction: its direct gamma relative projection is -0.006 after Target versus -0.076 after Control, an improvement of +0.070 despite a still-negative direct level. Field changes from -0.571 to +0.250, giving +0.821. Contact's Target gamma projection level itself is +0.011 after Target; its negative E_g means it is lower than the pre-exposure projected level +0.102. Field's Target gamma level is -0.124 after Target versus +0.081 before. These are separate levels and changes, not contradictory versions of one number. [S2]
+A relative improvement can coexist with a negative change against a fixed
+baseline. Report both quantities and their references.
 
 2. BASELINE CHOICE
 
-The frozen baseline blocks are A=[5,30) for scales, B=[35,60) for the template reference, C=[65,90) for the evaluation origin, and D=[95,115) for the pre-exposure check. The following are exported means in each coordinate's original stored units:
+Keep template estimation, scale estimation and baseline evaluation distinct.
+Holding templates fixed, a common shift of the evaluation origin cancels in
+the displayed differences. Refitting a template can rotate the projection.
 
-Case                   A mean   B mean   C mean   D mean   Target episode
-Contact late exchange   3.044    1.536    1.213    0.897            1.092
-Field catch/look        0.992    0.715    0.491    0.409            0.551
+3. SENSITIVITY
 
-The baseline means decline substantially across these blocks. That demonstrates nonstationarity, without identifying its physiological/artifact cause or selecting the late block as the correct reference. The fixed Target template is below B in both cases, making its gamma coefficient negative. Contact remains below C; Field is above C.
-
-Separating the two baseline roles is decisive:
-- Evaluation-origin change only: translating all rest states from origin C to B changes projection levels but cancels in post-minus-pre and post-T-minus-post-C differences. It cannot explain away the E_g/S_g sign combination by itself.
-- Template-reference change: B to C changes the episode vector and its whole-panel norm. Contact's gamma direction remains negative. Field's becomes positive, so the same positive post-minus-pre gamma difference now gives positive emergence.
-
-Holding W, episode/rest means and the D pre check fixed, the isolated template-reference diagnostic gives:
-
-Case / template reference      E_g      S_g
-Contact / B                 -0.091   +0.070
-Contact / C                 -0.030   +0.104
-Field / B                   -0.206   +0.821
-Field / C                   +0.129   +1.631
-
-The two evaluation origins give the same E_g/S_g within each template choice, to numerical precision. Same-block template/evaluation cases are mathematical counterfactuals with shared-reference dependence; none is adopted as a newly valid measurement. The source observations do not change. A later/quieter reference cannot be chosen merely because it produces favorable emergence. [S3,S4]
-
-3. NORMALIZATION
-
-In the primary setting, the gamma coefficients are:
-
-Case                   u_Target  u_Control  u_Target-u_Control
-Contact late exchange     -0.454     -0.726               +0.272
-Field catch/look          -0.230     -0.692               +0.462
-
-The scaled early rest differences are positive:
-
-Case                    Post-T minus pre    Post-T minus post-C
-Contact late exchange              +0.201                 +0.258
-Field catch/look                   +0.893                 +1.778
-
-A negative u_Target times a positive post-minus-pre difference gives negative E_g. A positive difference between the two unit-direction coefficients times a positive post-T-minus-post-C difference gives positive S_g. That explains the signs directly.
-
-The coefficients depend on the full vector norms: Target/Control norms are 0.693/0.771 in late Contact and 3.065/3.452 in Field. Other coordinates therefore affect the gamma allocation even when gamma's stored values do not change. In a separate one-dimensional gamma-only unit normalization, both primary Target and Control directions would be -1, making their direction difference zero. That would be a different endpoint, not a replacement result. A gamma contribution inside the five-dimensional readout must not be called independent gamma-only evidence.
-
-All previously saved regional settings remain visible:
-
-Setting                       Contact E_g  Contact S_g   Field E_g  Field S_g
-Primary MAD/family weights         -0.091       +0.070      -0.206      +0.821
-SD scaling                        -0.084       +0.050      -0.138      +0.600
-Equal coordinate weights          -0.187       +0.102      -0.414      +1.453
-Raw identity weights              -0.055       +0.078      -0.042      +0.185
-Swap template/evaluation blocks   -0.030       +0.104      +0.129      +1.631
-
-The four settings retaining template B preserve negative E_g/positive S_g. The swap changes the template reference as well as the evaluation origin; Field's sign flip is attributable to the changed template direction. The numbers use different coordinate scales/weights and cannot rank stronger physiology across settings. Raw identity is deliberately raw-unit-dependent. No setting is selected as a winner.
-
-Inverse transformation of the saved displacements recovers the same stored gamma means across these settings. Thus normalization changes the projection geometry, not the underlying feature trajectory. Existing raw-versus-z checks likewise show that a consistent affine representation change is not the main driver; composite corrections and nonlinear construction are distinct issues. [S2-S4]
+Check robust scaling, standard deviation, equal weights, identity weights and
+a swap of the template and evaluation periods separately. The historical
+sensitivity analysis showed material dependence on template choice. This
+limits interpretation of a favorable sign.
 
 4. LATER TRAJECTORY
 
-Post-Target gamma window means, in each coordinate's original stored units:
-
-Case                     2-32 s   32-62 s   62-122 s*   Late pre check D
-Contact late exchange      1.180     1.025      0.876              0.897
-Field catch/look           0.617     0.566      0.408              0.409
-
-Gamma declines toward the late pre-exposure value in these descriptive means. The late bin is partial (57 saved centers for Contact, 53 for Field), and closeness is not a tested equivalence or a measured moment of return.
-
-The gamma contributions follow that trajectory:
-
-Case / readout                2-32 s   32-62 s   62-122 s*
-Contact E_g                  -0.0911   -0.0411     +0.0070
-Contact S_g                  +0.0701   +0.0383     +0.0238
-Field E_g                    -0.2056   -0.1561     +0.0005
-Field S_g                    +0.8209   +0.8792     +0.5985
-
-As gamma falls, it moves back toward the negative episode direction, so absolute emergence becomes less negative. Relative S_g remains positive because post-Control gamma is lower in every matched bin: Contact 0.816/0.826/0.752; Field 0.203/0.123/0.106.
-
-The full-panel Target beta rises over the same bins: Contact 0.323/0.509/0.666 and Field 0.061/0.289/0.292. That does not mean gamma activation rises. A multivariate projection can rise while one of its raw features falls, particularly when the episode direction contains decreases. Gamma and whole-state beta describe different quantities.
-
-Post-Override gamma also declines: Contact 1.169/0.952/0.831; Field 0.433/0.343/0.313. The common downward shape is compatible with generic rest/history dynamics as well as condition-related differences in starting state. Target levels remain higher than post-Control, while Field's post-Override levels are intermediate. Fixed order, task/sensory/context and artifact are not separated by this shape alone.
-
-Final B2 is a separate cumulative phase, not a continuation of the washout trace. Its gamma means are Contact 1.866/1.605/1.273 and Field 0.725/0.588/0.532. They also decline within B2 but remain above D in these bins. Intervening viewing, task, reports and instructions prevent stitching W2 and B2 into one continuous decay or attributing B2 to the selected episode alone. All four phase profiles and their support are retained in gamma_trajectory.csv. [S2,S5]
+The archived measurements showed attenuation after viewing. Activity in a
+comparator could decline as well. A directional projection alone cannot tell
+whether residual activity reflects memory, general recovery or artifact.
+A final baseline also includes the intervening conditions. Episode identities,
+individual trajectories and exact clock coordinates remain in the private
+record.
 
 5. CONSEQUENCES FOR THE COST / ECHO QUESTION
 
@@ -121,7 +65,7 @@ No new pilot, participant question, XDF pass, waveform/parsed-cache read, featur
 
 SOURCE MAP AND OUTPUTS
 
-Paths relative to C:\Users\hoytb\Desktop\5.6solPRAYCGSOURCE. gamma_alignment_trajectories.png/.svg shows saved window means and gamma contributions; no error bars are implied. sign_decomposition.csv, baseline_components.csv, normalization_components.csv and gamma_trajectory.csv retain exact scalar results. ANALYSIS_CHECKS.json verifies identities against the prior contribution exports and checks invariant source means. SOURCE_MANIFEST.json binds the source versions.
+Paths relative to STUDY_ROOT. gamma_alignment_trajectories.png/.svg shows saved window means and gamma contributions; no error bars are implied. sign_decomposition.csv, baseline_components.csv, normalization_components.csv and gamma_trajectory.csv retain exact scalar results. ANALYSIS_CHECKS.json verifies identities against the prior contribution exports and checks invariant source means. SOURCE_MANIFEST.json binds the source versions.
 
 [S0] NUPI_Review_2026_11_14/PROJECT_CONTEXT_UPDATE.txt; conceptual_spec_v0_2_revision2_2026_11_28/NUPI_v0_2_SCOPE_CORRECTED_SPECIFICATION.txt; cost_link_standard_2026_11_28/COST_AND_AFTERSTATE_LINK_STANDARD_v0_1.txt
 [S1] TSP_Gamma_Review_2026_11_14/PROJECT_CONTEXT_UPDATE.txt; handoff_lineage/HANDOFF_TRACE.txt

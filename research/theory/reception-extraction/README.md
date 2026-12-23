@@ -16,7 +16,7 @@ Condition contrasts and within-condition temporal competition answer different q
 
 - [Original reception/extraction note](../../measures/originals/master-suite-v1-5-5/TTI_v0_1_Reception_Extraction_Tradeoff.md)
 - [Update and availability concepts](../../concepts/update-availability.md)
-- [Historical human reports](../../studies/reports/README.md)
+- [Pilot methods and limitations](../../studies/reports/README.md)
 
 Reviewed 28 November 2026 against the latest completed work in the PRAYCG chat *Thermodynamic Theft Index review* and its saved research records.
 

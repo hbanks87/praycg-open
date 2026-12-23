@@ -25,17 +25,17 @@ if PREV.exists():
             if f.is_file(): shutil.copy2(f, (OUT/sub)/f.name)
 # inputs
 input_files = [
- 'PRAYCG_v2_0_hoyt_banks_s0007_field_of_dreams2_20260818_060321_events(1).json',
- 'PRAYCG_v2_0_hoyt_banks_s0007_field_of_dreams2_20260818_060321_events(1).csv',
- 'PRAYCG_v2_0_hoyt_banks_s0007_field_of_dreams2_20260818_060321_events_channel_map(1).csv',
- 'PRAYCG_v2_0_hoyt_banks_s0007_field_of_dreams2_20260818_060321_events_run_config_media_selection(1).json',
- 'PRAYCG_v2_0_hoyt_banks_s0007_field_of_dreams2_20260818_060321_events_predeclared_anchors(1).csv',
- 'PRAYCG_v2_0_hoyt_banks_s0007_field_of_dreams2_20260818_060321_events_prerun_display_audio_calibration(1).json',
- 'PRAYCG_v2_0_hoyt_banks_s0007_field_of_dreams2_20260818_060321_events_CONTROL_1_AFTER_WASHOUT_1_core_report(1).json',
- 'PRAYCG_v2_0_hoyt_banks_s0007_field_of_dreams2_20260818_060321_events_TARGET_1_AFTER_WASHOUT_2_core_report(1).json',
- 'PRAYCG_v2_0_hoyt_banks_s0007_field_of_dreams2_20260818_060321_events_OVERRIDE_1_AFTER_WASHOUT_3_core_report(1).json',
- 'PRAYCG_v2_0_hoyt_banks_s0007_field_of_dreams2_20260818_060321_events_OVERRIDE_1_AFTER_WASHOUT_3_override_task_report(1).json',
- 'PRAYCG_v2_0_hoyt_banks_s0007_field_of_dreams2_20260818_060321_events_final_master_report(1).json',
+ 'EXAMPLE_FIELD_events(1).json',
+ 'EXAMPLE_FIELD_events(1).csv',
+ 'EXAMPLE_FIELD_events_channel_map(1).csv',
+ 'EXAMPLE_FIELD_events_run_config_media_selection(1).json',
+ 'EXAMPLE_FIELD_events_predeclared_anchors(1).csv',
+ 'EXAMPLE_FIELD_events_prerun_display_audio_calibration(1).json',
+ 'EXAMPLE_FIELD_events_CONTROL_1_AFTER_WASHOUT_1_core_report(1).json',
+ 'EXAMPLE_FIELD_events_TARGET_1_AFTER_WASHOUT_2_core_report(1).json',
+ 'EXAMPLE_FIELD_events_OVERRIDE_1_AFTER_WASHOUT_3_core_report(1).json',
+ 'EXAMPLE_FIELD_events_OVERRIDE_1_AFTER_WASHOUT_3_override_task_report(1).json',
+ 'EXAMPLE_FIELD_events_final_master_report(1).json',
  'qczip(1).zip',
 ]
 for name in input_files:
@@ -69,8 +69,8 @@ lzc = safe_read_csv(TABLES/'field_lz_complexity_timeseries.csv')
 itp = safe_read_csv(TABLES/'field_mred_itp_anchor_summary.csv')
 phase_coverage = safe_read_csv(TABLES/'phase_coverage.csv')
 stream_inv = safe_read_csv(TABLES/'stream_inventory_corrected.csv')
-run_config_path = ROOT/'PRAYCG_v2_0_hoyt_banks_s0007_field_of_dreams2_20260818_060321_events_run_config_media_selection(1).json'
-events_path = ROOT/'PRAYCG_v2_0_hoyt_banks_s0007_field_of_dreams2_20260818_060321_events(1).json'
+run_config_path = ROOT/'EXAMPLE_FIELD_events_run_config_media_selection(1).json'
+events_path = ROOT/'EXAMPLE_FIELD_events(1).json'
 run_config = jload(run_config_path)
 events = jload(events_path)
 
@@ -219,7 +219,7 @@ try:
         eeg_t=intercept+slope*(start_global+np.arange(len(eeg)))
     else:
         fs=125.0; eeg_t=S[sid_by['obci_eeg1']]['ts']
-    chmap = pd.read_csv(ROOT/'PRAYCG_v2_0_hoyt_banks_s0007_field_of_dreams2_20260818_060321_events_channel_map(1).csv')
+    chmap = pd.read_csv(ROOT/'EXAMPLE_FIELD_events_channel_map(1).csv')
     rois={row.electrode_location:int(row.openbci_channel)-1 for _,row in chmap.iterrows()}
     groups={'meaning_posterior_temporal_parietal':[rois[k] for k in ['T5','T6','Pz','P3','P4']], 'task_frontal':[rois[k] for k in ['Fz','F3','F4']], 'visual_occipital':[rois[k] for k in ['O1','O2']], 'artifact_jaw_temporal':[rois[k] for k in ['T3','T4']], 'fp1_ocular':[rois['Fp1']]}
     bands=[(25,30),(30,35),(35,40),(40,45),(45,50),(50,55)]
@@ -286,11 +286,11 @@ amred_pass_anchor = amred_runner.loc[amred_runner.A_MRED_pass==True,'anchor_id']
 try: tti_val=float(tti_global['TTI_global'].iloc[0])
 except Exception: tti_val=np.nan
 try:
-    target_report = jload(ROOT/'PRAYCG_v2_0_hoyt_banks_s0007_field_of_dreams2_20260818_060321_events_TARGET_1_AFTER_WASHOUT_2_core_report(1).json')
-    control_report = jload(ROOT/'PRAYCG_v2_0_hoyt_banks_s0007_field_of_dreams2_20260818_060321_events_CONTROL_1_AFTER_WASHOUT_1_core_report(1).json')
-    override_report = jload(ROOT/'PRAYCG_v2_0_hoyt_banks_s0007_field_of_dreams2_20260818_060321_events_OVERRIDE_1_AFTER_WASHOUT_3_core_report(1).json')
-    final_report = jload(ROOT/'PRAYCG_v2_0_hoyt_banks_s0007_field_of_dreams2_20260818_060321_events_final_master_report(1).json')
-    override_task = jload(ROOT/'PRAYCG_v2_0_hoyt_banks_s0007_field_of_dreams2_20260818_060321_events_OVERRIDE_1_AFTER_WASHOUT_3_override_task_report(1).json')
+    target_report = jload(ROOT/'EXAMPLE_FIELD_events_TARGET_1_AFTER_WASHOUT_2_core_report(1).json')
+    control_report = jload(ROOT/'EXAMPLE_FIELD_events_CONTROL_1_AFTER_WASHOUT_1_core_report(1).json')
+    override_report = jload(ROOT/'EXAMPLE_FIELD_events_OVERRIDE_1_AFTER_WASHOUT_3_core_report(1).json')
+    final_report = jload(ROOT/'EXAMPLE_FIELD_events_final_master_report(1).json')
+    override_task = jload(ROOT/'EXAMPLE_FIELD_events_OVERRIDE_1_AFTER_WASHOUT_3_override_task_report(1).json')
 except Exception:
     target_report=control_report=override_report=final_report=override_task={}
 
@@ -496,7 +496,7 @@ docx_path=REPORT/'FieldOfDreams_Run1_FULL_MasterComprehensive_Report_v1_1.docx'
 doc.save(docx_path)
 # Convert to PDF
 try:
-    subprocess.run(['python','/home/oai/skills/pdfs/scripts/lo_convert_to_pdf.py',str(docx_path),'--out_dir',str(REPORT)], check=True, timeout=120)
+    subprocess.run(['python','lo_convert_to_pdf.py',str(docx_path),'--out_dir',str(REPORT)], check=True, timeout=120)
 except Exception as e:
     print('PDF conversion failed', e)
 # rename if needed

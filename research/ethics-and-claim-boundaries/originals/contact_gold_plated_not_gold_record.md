@@ -1,12 +1,7 @@
-# Contact pilot: gold-plated but not gold-record
+# How to interpret the Contact pilot
 
-The Contact pilot is included as a public-safe derived-output example because it is currently the clearest demonstration of the analysis folder structure and a strong exploratory Target-favoring result.
+The pilot is an example of a methods question. Which apparent differences survive timing uncertainty, artifact checks and changes in scoring rules?
 
-It is **not** a gold record. Do not treat it as confirmatory evidence.
+The [anchor correction](../../studies/contact-pilot/PROVENANCE_CORRECTION_2026_12_06.md) records the original predeclaration and participant blinding. It also distinguishes later choices made using the measurements.
 
-Reason for caution:
-
-- It was conceptually predeclared but not runner-registered with a locked anchor JSON.
-- It is a single-participant self-run.
-- It does not include the copyrighted stimulus video.
-- It is useful for demonstrating the analysis suite and file layout, not for making a final scientific claim.
+The fixed sequence, lack of independent muscle and eye references, timing uncertainty and unresolved quality check limit the conclusions. See the [methods summary](../../studies/contact-pilot/README.md). The underlying participant records are private.

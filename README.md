@@ -35,7 +35,7 @@ The [December 15 manuscripts](https://github.com/hbanks87/praycg-open/releases/t
 
 Read the guides for [Gamma Scalpel screening v2.0 and correction v0.2](research/studies/gamma-scalpel/README.md), [CET-R v0.4](research/studies/cetr/README.md) and [API-A v0.3](research/studies/api-a/README.md). [December 15 papers, figure tables, code and checks](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/Five_Studies_Companion_20261215.zip). [Earlier aggregate tables and checks](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/Research_Evidence_20261215.zip) accompany the follow-up analyses.
 
-Read the [Contact anchor provenance correction](research/studies/contact-pilot/PROVENANCE_CORRECTION_2026_12_06.md) alongside historical Contact records. Original documents and active pilot materials retain their versions.
+[Film pilot summaries](research/studies/reports/README.md) explain the exploratory results, failed checks and limits of the three film comparisons. Read the [Contact anchor provenance correction](research/studies/contact-pilot/PROVENANCE_CORRECTION_2026_12_06.md) when interpreting the historical work. See [research data and privacy](PRIVACY.md) for the scope of the public material.
 
 Hoyt Banks develops PRAYCG. Method, software and material credits are recorded in the [bibliography](research/bibliography/README.md), [master attribution](CITATIONS_AND_ATTRIBUTION.md) and [software citation](CITATION.cff).
 

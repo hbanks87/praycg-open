@@ -28,7 +28,7 @@ The scene-test retraction neither rejects nor independently confirms the establi
 - [Origin and meaningful-moment account](../extensions/recognition-integration.md)
 - [Recognition definitions](../../concepts/recognition-integration.md)
 - [Worker inputs and timing](../../algorithms/public-alpha-11-13.md)
-- [Contact report collection](../../studies/reports/README.md)
+- [Pilot methods and limitations](../../studies/reports/README.md)
 
 Updated 9 December 2026 from completed project reviews; the linked earlier source documents retain their dates. Development chat: *Start a TSP review*.
 

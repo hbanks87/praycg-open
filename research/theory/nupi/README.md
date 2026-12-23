@@ -25,7 +25,7 @@ Test the named demand component and after-state on matched support, with elapsed
 
 - [Original NUPI method](../../measures/originals/master-suite-v1-5-5/NUPI_Narrative_Update_Polarity_Method_v1_5_4.md)
 - [Framework and reproduction script](../../archive/collections/public-docs/Framework_NUPI_Update_v0_5/README_NUPI_Framework_Update_v0_5.md)
-- [Original report PDF](../../studies/reports/NUPI_ACF/report/NUPI_Arrival_Contact_Field_Report_v1_0.pdf)
+- [Pilot methods and limitations](../../studies/reports/README.md)
 - [Update polarity definitions](../../concepts/update-availability.md)
 
 Updated 9 December 2026 from completed project reviews; the linked earlier source documents retain their dates. Development chat: *Start a NUPI review*.
