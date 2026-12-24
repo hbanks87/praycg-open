@@ -1,5 +1,22 @@
 # PRAYCG Workbench changelog
 
+## Public Alpha 11.18.2 | 24 December 2026
+
+### What changed since 11.17.0
+
+- **Simpler installation.** Open **INSTALL** to set up the Workbench, Live Monitor, hardware connectors and LabRecorder 1.19.0. Optional film packs, Zuna, additional signal tools and event validation stay off until selected. Launch the application with **START_PRAYCG**.
+- **Cerelog and Cyton+Daisy.** The joint off-body procedure checks the recorder identity and all eight stream names before starting cues. A new plan records the executable, native library and expected streams. The saved XDF is checked against decoded Cerelog frames and the Cyton auxiliary channel.
+- **Study review.** Research Exchange can inspect and verify local PRAYCG DATA packages. Study tools separate reports, exported calculations and synthetic recordings, highlight unavailable results and support review of external Gamma Scalpel and NUPI comparisons.
+- **Analysis and visual review.** Reopen saved results, compare views on the same time interval, inspect gaps and mark exclusions while retaining original evidence. The study station adds supervised workflows for Identical Ending and Correct and Competing Relationship Recognition. Those studies require separate materials and review.
+- **AI connection.** The editable OpenAI API list includes Astra 6.3 (`gpt-6.3-astra`). Availability depends on the connected account. Model selection was tested offline with simulated responses.
+- **Privacy.** The public archive uses the project link in place of a personal address in two older documents. Two earlier validation scripts also drop the personal address exception. The replay test creates its own artificial input.
+
+### What the bench test establishes
+
+The real Windows LabRecorder recorded eight simulated streams. A six-minute rehearsal matched all 22 optical codes. The 11 held-out codes supplied 44 test edges. The 95th-percentile absolute midpoint difference was 3.59 ms. The largest bracket-inclusive difference across nine threshold pairs was 8.09 ms. These are software test results. Physical clock agreement, display latency, electrical safety and physiological quality need separate evidence. The on-body functional pilot retains its earlier recorder requirements.
+
+[Release](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.18.2) · [Installation](docs/installation.md) · [Joint bench](docs/cerelog-bench.md) · [Software validation](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.18.2/BUILD_REPORT.md) · [Credits](../docs/attribution/alpha-11.18.2/README.md)
+
 ## Public Alpha 11.17.0 | 20 December 2026
 
 ### Reopening a study

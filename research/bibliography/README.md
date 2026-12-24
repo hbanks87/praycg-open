@@ -90,9 +90,9 @@ API-A's other source comparisons retain the [Sugino gameplay dataset](https://ze
 The [theory topics](../theory/README.md) record the later reviews by construct. The [11.16.0 attribution guide](../../docs/attribution/README.md) remains the versioned reference for the shipped Workbench's NeuroKit2, EEGLAB, optical and Decoder Gate credits.
 
 
-**Current public release: [Public Alpha 11.17.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.17.0).**
+**Current public release: [Public Alpha 11.18.2](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.18.2).**
 
-Banks, H. (2026). *PRAYCG Workbench, Public edition*, Alpha 11.17.0. [Software and methods](../../docs/attribution/alpha-11.17.0/README.md) · [Citation](../../CITATION.cff).
+Banks, H. (2026). *PRAYCG Workbench, Public edition*, Alpha 11.18.2. [Software and methods](../../docs/attribution/alpha-11.18.2/README.md) · [Citation](../../CITATION.cff).
 
 The versioned entries below identify which release and operation each review covers.
 

@@ -1,6 +1,6 @@
 # Documentation
 
-[Public Workbench 11.17.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.17.0) · [Features](../workbench/docs/features.md) · [Installation](../workbench/docs/installation.md) · [Workflow](../workbench/docs/workflow.md) · [Study record](../workbench/docs/study-record.md)
+[Public Workbench 11.18.2](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.18.2) · [Features](../workbench/docs/features.md) · [Installation](../workbench/docs/installation.md) · [Workflow](../workbench/docs/workflow.md) · [Study record](../workbench/docs/study-record.md)
 
 | Read | Contents |
 | --- | --- |

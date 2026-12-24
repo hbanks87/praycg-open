@@ -1,6 +1,10 @@
 # Hardware and recording support
 
-Use the [current Workbench hardware workflow](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.17.0/CERELOG_DGA_WORKFLOW.md) for compact capture and the [hardware index](../../hardware/README.md) for firmware, notices and device-specific records. The [11.9 integration guide](releases/alpha-11.9.2/package/INTEGRATION_11_9.md) documents the earlier review routes.
+Use the [current Workbench hardware workflow](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.18.2/CERELOG_DGA_WORKFLOW.md) for compact capture and the [hardware index](../../hardware/README.md) for firmware, notices and device-specific records. The [11.9 integration guide](releases/alpha-11.9.2/package/INTEGRATION_11_9.md) documents the earlier review routes.
+
+## LabRecorder 1.19.0
+
+The [off-body check](cerelog-bench.md) starts the verified command-line recorder for the compact Cerelog and Cyton+Daisy. Ordinary recording uses the selected GUI path. Check **Settings → Find LabRecorder** after updating. See [validation](validation.md) for the simulated recording results. The combined on-body functional pilot retains the separately pinned earlier recorder.
 
 ## Before recording
 

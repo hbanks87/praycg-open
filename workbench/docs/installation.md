@@ -1,40 +1,44 @@
 # Installation and first launch
 
-## Public Alpha 11.17.0
+## Public Alpha 11.18.2
 
 Use native Windows Python 3.11 with Tcl/Tk. Keep your studies, settings and any shared Zuna folder outside the application directory. Finish recordings and analysis jobs before changing versions. Keep the previous installation until you have checked the new one.
 
 ### New installation
 
-1. Download [`PRAYCG_Workbench_Public_Alpha_11_17_0.zip`](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.17.0/PRAYCG_Workbench_Public_Alpha_11_17_0.zip) and the [SHA-256 checksum](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.17.0/PRAYCG_Workbench_Public_Alpha_11_17_0.zip.sha256). Choose the named application ZIP under release assets. GitHub’s automatic source archives contain the repository snapshot.
+1. Download [`PRAYCG_Workbench_Public_Alpha_11_18_2.zip`](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.18.2/PRAYCG_Workbench_Public_Alpha_11_18_2.zip) and the [SHA-256 checksum](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.18.2/PRAYCG_Workbench_Public_Alpha_11_18_2.zip.sha256). Choose the named application ZIP under release assets. GitHub’s automatic source archives contain the repository snapshot.
 2. In PowerShell, open the download folder and check the ZIP.
 
    ```powershell
-   Get-FileHash -Algorithm SHA256 .\PRAYCG_Workbench_Public_Alpha_11_17_0.zip
+   Get-FileHash -Algorithm SHA256 .\PRAYCG_Workbench_Public_Alpha_11_18_2.zip
    ```
 
-   Expected size is **48,722,125 bytes**. The SHA-256 value should match `f7dcbd1c35cd345244cb423fb5c88b89000db11e2aae33fbb4a730ee1f047702`. Letter case is immaterial. If the value differs, stop and download again.
-3. Extract the complete archive to a new writable local folder. Open the extracted `PRAYCG_Workbench_Public_Alpha_11_17_0` folder. Leave earlier versions separate.
-4. Run the outer `INSTALL.bat`. Allow time and network access for dependency installation. Check the installer output for failures in the main application, monitor or connectors before continuing.
-5. Run `START.bat`. Confirm the version, selected workspace, recording destination and external application paths before opening a study.
+   Expected size is **49,421,212 bytes**. The SHA-256 value should match `28871bc29784ba876753d2f23156c7ebce0d4522eda2c5de601bd34ff1f6c410`. Letter case is immaterial. If the value differs, stop and download again.
+3. Extract the complete archive to a new writable local folder. Open the extracted `PRAYCG_Workbench_Public_Alpha_11_18_2` folder. Leave earlier versions separate.
+4. Open **INSTALL.bat**. Leave **Workbench** selected and click **Install selected**. This includes LabRecorder 1.19.0. Allow time and network access for dependency installation. Check the installer output for failures in the main application, monitor or connectors before continuing.
+5. Close setup and open **START_PRAYCG.bat**. Confirm the version, selected workspace, recording destination and external application paths before opening a study.
+
+The recorder setup accepts an existing verified 1.19.0 installation. If a recorder download is unavailable, place the original [upstream Windows ZIP](https://github.com/labstreaminglayer/App-LabRecorder/releases/download/v1.19.0/LabRecorder-1.19.0-Win_x86_64.zip) beside **INSTALL** and retry. Keep any unverified copy for review. Other dependencies can require network access. Follow the [off-body bench guide](cerelog-bench.md) before using the joint recorder.
 
 ### Update an existing Public installation
 
 Open **Settings → Updates → Check for updates**. Review the offered Public version, choose **Download & prepare update**, then **Update and restart** when no jobs are active. Verify the workspace and paths after restart. The updater also offers **Restore previous version**.
 
-For a local update, save the [signed update file](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.17.0/PRAYCG_Workbench_Public_Alpha_11_17_0.zip.update.json) beside the matching ZIP with both filenames unchanged. Choose **Import signed update ZIP** and select the ZIP. The checksum alone cannot authorize an update. If verification fails, keep the existing installation and consult [troubleshooting](troubleshooting.md).
+For a local update, save the [signed update file](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.18.2/PRAYCG_Workbench_Public_Alpha_11_18_2.zip.update.json) beside the matching ZIP with both filenames unchanged. Choose **Import signed update ZIP** and select the ZIP. The checksum alone cannot authorize an update. If verification fails, keep the existing installation and consult [troubleshooting](troubleshooting.md).
 
 ### First check without equipment
 
-Run `CREATE_SYNTHETIC_EXAMPLE.bat` and choose a writable parent folder. Read `START_HERE.txt`, then inspect both generated runs in Analysis Forge. Look for the known 10 Hz component and the explicit unavailable estimate on the shorter run. For a display test, open **Live Monitor & Offline Replay → EMG Monitor → Synthetic demo** and zoom into the 20 ms burst.
+After installing the Workbench, reopen **INSTALL**, select **Create synthetic example** and choose a writable parent folder. Read `START_HERE.txt`, then inspect both generated runs in Analysis Forge. Look for the known 10 Hz component and the explicit unavailable estimate on the shorter run. For a display test, open **Live Monitor & Offline Replay → EMG Monitor → Synthetic demo** and zoom into the 20 ms burst.
 
 ### Optional components
 
-Run `INSTALL_STIMULUS_PACKAGE.bat` only if you want the [seven-film collection or original Lantern Bridge](../../examples/stimulus-masters/README.md). The installer uses pinned sources. The release includes matching downloads. Review each film’s terms and complete stimulus preparation before use. Zuna, additional signal tools and event descriptions have separate installers. Retain an existing shared Zuna installation and confirm its path before considering a new install.
+Reopen **INSTALL** to select the [seven-film collection or original Lantern Bridge](../../examples/stimulus-masters/README.md). The installer uses pinned sources. The release includes matching downloads. Review each film’s terms and complete stimulus preparation before use. Zuna, additional signal tools and event validation are separate choices in setup. Retain an existing shared Zuna installation and confirm its path before considering a new install.
 
 [Features](features.md) · [Study workflow](workflow.md) · [Hardware and recording](hardware-support.md) · [Troubleshooting](troubleshooting.md) · [Release history](../../docs/release-history/README.md)
 
 ## Earlier installation guides
+
+- <a id="public-alpha-11170"></a>[Public Alpha 11.17.0](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.17.0/INSTALLATION.md)
 
 - <a id="public-alpha-11160"></a>[Public Alpha 11.16.0](https://github.com/hbanks87/praycg-open/blob/3bee2bea397239f58e32c0876128382474ae1a15/workbench/docs/installation.md)
 

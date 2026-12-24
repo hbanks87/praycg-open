@@ -6,14 +6,16 @@ Keep the recording, original receipt and error details while investigating. Chec
 
 | Symptom | Check or next action |
 | --- | --- |
-| Download has no application launchers | Download the named [`PRAYCG_Workbench_Public_Alpha_11_17_0.zip`](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.17.0/PRAYCG_Workbench_Public_Alpha_11_17_0.zip) release asset. GitHub source archives are repository snapshots. |
-| Installation or first launch fails | Confirm native Windows Python 3.11 with Tcl/Tk, extract into a new writable folder and run the outer `INSTALL.bat`, then `START.bat`. Retain the failing component's installer output. Core, Live Monitor and Hardware Connectors have separate environments; follow the [installation guide](installation.md). |
+| Download has no application launchers | Download the named [`PRAYCG_Workbench_Public_Alpha_11_18_2.zip`](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.18.2/PRAYCG_Workbench_Public_Alpha_11_18_2.zip) release asset. GitHub source archives are repository snapshots. |
+| Installation or first launch fails | Confirm native Windows Python 3.11 with Tcl/Tk, extract into a new writable folder and run `INSTALL.bat`, then `START_PRAYCG.bat`. Retain the failing component's installer output. Core, Live Monitor and Hardware Connectors have separate environments; follow the [installation guide](installation.md). |
 | Signed ZIP import is rejected | Use the matching Public ZIP and its exact `.zip.update.json` companion from the release. Edition, signature, archive and state checks must pass. Do not change hashes or bypass signature checks. |
 | Update preparation fails or appears incomplete | In **Settings → Updates**, choose **Open update folder / logs**. Prepared updates live under the edition's folder in `%LOCALAPPDATA%\PRAYCG\updates`. Dependencies can require internet access or cached packages even with a local ZIP. Preserve the existing installation and inspect the recorded failure. |
 | Update/restart is blocked | Finish acquisition, analyses, provider requests and exports; stop/save LabRecorder and close running viewers/tools. Active ownership and jobs block restart. **Cancel preparation safely** waits for a safe boundary. |
 | Zuna paths no longer resolve after an update | Keep any older/shared runtime and model folders still referenced. Verify the new release's connection against the pinned contract. Do not reinstall or download models merely because the application changed; extraction alone does not verify the binding. |
 
-For tests performed on your version, read its build report. The [11.9.2 build report](releases/alpha-11.9.2/package/BUILD_REPORT.md) records the installer checks specific to that release.
+If the joint recorder is unavailable, rerun **INSTALL** with **Workbench** selected to verify the managed recorder. Review any checksum failure before proceeding. If a hardware lock or plan predates this build, retain its evidence and create a new lock and plan using the [bench guide](cerelog-bench.md).
+
+Read the [current build report](validation.md) for the scope of the tests. The [11.9.2 build report](releases/alpha-11.9.2/package/BUILD_REPORT.md) records the installer checks specific to that release.
 
 ## Recording and analysis
 
@@ -44,7 +46,7 @@ See [analysis and interpretation](analysis.md) for the exact analysis, report, f
 
 ## Materials and browser export
 
-For missing optional films, use the verified stimulus installer and its [installation instructions](releases/alpha-11.2.2/STIMULUS_INSTALLATION.md). Seven films and the original Lantern are separately verified packages; the full eleven-film companion is not included in the public release. Installation or preparation does not replace operator review of the material and protocol.
+For missing optional films, use the film options in **INSTALL** and the [installation guide](installation.md). Seven films and the original Lantern are separately verified packages; the full eleven-film companion is not included in the public release. Installation or preparation does not replace operator review of the material and protocol.
 
 If browser export cannot write its destination, choose an unused HTML filename in an existing writable folder. On Windows, the 11.13 exporter can use an exclusive rename if the filesystem refuses a hard link. If another process creates the destination first, choose a fresh name. The exported page lists members omitted from its bounded previews. [Browser viewer design and coverage](releases/alpha-11.9.2/package/GUIDED_WORKSPACE_11_8.md#7-export-a-local-browser-inspection-copy)
 

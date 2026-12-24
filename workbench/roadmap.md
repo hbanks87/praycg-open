@@ -2,11 +2,11 @@
 
 These proposals identify useful next tests for the software. For shipped changes, read the [Workbench changelog](CHANGELOG.md). For research hypotheses and study design, see the [research program](../research/README.md).
 
-## After 11.17.0
+## After 11.18.2
 
 - Repeat installation and moved-recording recovery on a second Windows system. Compare the file checks and unavailable results across machines.
 - Measure pauses during long analysis and review operations, including cancellation and switching recordings.
-- Test the two optical inputs on fresh off-body recordings. Preserve unmatched events and compare each sensor with independent timing evidence.
+- Test both optical inputs with LabRecorder 1.19.0 on fresh off-body recordings. Preserve unmatched events and compare each sensor with independent timing evidence.
 - Check gamma selection effects on additional eligible recordings and validate the return-visit procedure with separately reviewed materials.
 
 ## Release acceptance

@@ -2,15 +2,17 @@
 
 PRAYCG has two parts. The **[Workbench](workbench/README.md)** is a local Windows application for designing studies, checking signals, recording sessions and analyzing what was captured. The **[neuroscience research program](research/README.md)** asks how context, personal significance and competing tasks change the experience of a story and what lasts after it ends.
 
-## Public Workbench 11.17.0
+## Public Workbench 11.18.2
 
-**[Download the Windows application and source ZIP](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.17.0/PRAYCG_Workbench_Public_Alpha_11_17_0.zip)** · [Release and checksums](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.17.0) · [Install or update](workbench/docs/installation.md)
+**[Download the Windows application and source ZIP](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.18.2/PRAYCG_Workbench_Public_Alpha_11_18_2.zip)** · [Release and checksums](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.18.2) · [Install or update](workbench/docs/installation.md)
 
 [Feature list](workbench/docs/features.md) · [Study workflow](workbench/docs/workflow.md) · [Hardware support](workbench/docs/hardware-support.md) · [Optional films](examples/stimulus-masters/README.md) · [Changelog](workbench/CHANGELOG.md)
 
-**First time here?** Install with Windows Python 3.11, run `CREATE_SYNTHETIC_EXAMPLE.bat` and open `START_HERE.txt`. Compare a programmed 10 Hz signal with a recording too short for one of the estimates. You can do this without sensors, movies or an AI account.
+**First time here?** Extract the Windows ZIP to a new folder. With Python 3.11 and Tcl/Tk installed, open **INSTALL**, leave **Workbench** checked and choose **Install selected**. Open **START_PRAYCG** to launch it. To try the analysis without equipment, reopen **INSTALL** and choose **Create synthetic example**.
 
-**Already have a recording?** Open **Analysis Forge → [Study record](workbench/docs/study-record.md)** to choose the right XDF, reconnect a moved recording, check saved outputs and see why a result is missing. The new review tools can compare two optical tracks, test whether a gamma screen discards a known signal and check the order of next-day responses.
+**Already have a recording?** In **Analysis Forge → [Study record](workbench/docs/study-record.md)**, select the XDF and inspect its streams, timing and saved results. To inspect a study package, open **Research Exchange → Browse PRAYCG DATA**. The catalog distinguishes synthetic examples, aggregate results and report packages.
+
+**Recording with two boards?** The [off-body bench guide](workbench/docs/cerelog-bench.md) covers LabRecorder 1.19.0, compact Cerelog and Cyton+Daisy. Prepare a fresh hardware lock and plan. The [software test](workbench/docs/validation.md) used simulated inputs. Hardware verification is a separate step.
 
 ## Research papers and reproducibility
 

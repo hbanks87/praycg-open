@@ -4,9 +4,15 @@ After [installing the Workbench](installation.md), choose an example, a saved re
 
 ## Start with a synthetic example
 
-For a first run, open `CREATE_SYNTHETIC_EXAMPLE.bat` from the extracted Workbench folder and choose a writable parent directory. The command creates two synthetic XDF examples and runs the numerical workers. The clean recording contains a programmed 10 Hz component. The shorter recording demonstrates an unavailable endpoint. Read `START_HERE.txt` in the generated folder. In the graphical Workbench, **Try an example** opens a separate simulated recording for interactive inspection.
+For a first run, reopen **INSTALL**, select **Create synthetic example** and choose a writable parent directory. The command creates two synthetic XDF examples and runs the numerical workers. The clean recording contains a programmed 10 Hz component. The shorter recording demonstrates an unavailable endpoint. Read `START_HERE.txt` in the generated folder. In the graphical Workbench, **Try an example** opens a separate simulated recording for interactive inspection.
 
 Check the context header for the selected source, stream, channel labels, units, interval and available participant metadata. **Choose your question → What is in this recording?** leads to source inspection. Continue with [analysis and interpretation](analysis.md) to examine support, run analyses or compare processing.
+
+## Open an existing study package
+
+Use **Research Exchange → Browse PRAYCG DATA** to verify a local package. Check what it contains and which operations the evidence supports. A report bundle can preserve published results without providing a raw recording. Follow the [study tools guide](study-tools.md) to examine comparisons or supervised visits.
+
+For a new compact Cerelog and Cyton+Daisy setup, use the [off-body bench procedure](cerelog-bench.md) before the study. That procedure starts its own recorder. Standard protocol sessions use the normal recording workflow below.
 
 ## Inspect an existing recording
 
@@ -21,7 +27,7 @@ To inspect muscle and eye signals open **Live Monitor & Offline Replay → EMG M
 ## Prepare and record a study
 
 1. Choose **Run a study**. Review the study workspace and the Equipment Session separately, and select the actual equipment before choosing a compatible task.
-2. Review the task's required materials. Install optional movies only when needed. The [stimulus installation guide](releases/alpha-11.2.2/STIMULUS_INSTALLATION.md) explains the installer and preparation review. Generated or installed material still needs operator review.
+2. Review the task's required materials. Install optional movies only when needed. The [installation guide](installation.md) explains the installer and preparation review. Generated or installed material still needs operator review.
 3. Compile, review and lock the protocol where the workflow requires it. AI proposals remain declarative and subject to review. A proposal is not an executable asset or approval to run a participant protocol. See the [protocol evidence workflow](releases/alpha-11.9.2/package/PROTOCOL_EVIDENCE_11_7.md#run-a-new-task).
 4. Check stream identities, channels, units, clocks, recording ownership, output destinations and device-specific cautions in [hardware and recording support](hardware-support.md).
 5. Start LabRecorder before the protocol. Select every actual outlet required by the study, including separately published optical, auxiliary, marker or RR streams. A selected profile alone does not record them.
