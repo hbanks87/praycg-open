@@ -1,5 +1,35 @@
 # PRAYCG Workbench changelog
 
+## Public Alpha 12.0.0 | 29 December 2026
+
+[Download for Windows](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/PRAYCG_Workbench_Public_Alpha_12_0_0.zip) · [Installation](docs/installation.md) · [Workflow](docs/workflow.md) · [All features](docs/features.md) · [Verification](docs/validation.md)
+
+### Changes since Public 11.18.2
+
+**Try a study without recording.** Open **Choose Protocol → Neuroscience benchmarks → Visual P3b → Demo**, then **View report**. The same library opens from **Analysis Forge → Benchmarks**. Its 47 studies use separate run folders. Existing Protocol Atlas sessions and locked plans keep their original identities.
+
+| Development version | What changed |
+| --- | --- |
+| 11.19.0 | Analysis Forge shows the active analysis beside a compact status list. Controls stack in narrower windows. Added a comparison of Gamma Scalpel 1.0 scores, 2.0 screening and the regional method, with historical access and a synthetic demonstration. |
+| 11.20.0 | Gamma Scalpel 3.2.0 adds comparisons at matched movie positions, separate estimates of selection and adjustment effects, regional variance and eye and muscle maps. A prior-work check helps identify repeated analyses. Fixed a resize loop in the Forge recommendations panel that could leave a completed check waiting. |
+| 11.21.0 and 11.21.1 | Compact Cerelog live acquisition requires US2. Added microsecond device times, frame and counter checks, shutdown evidence, Cyton sample logs, per-channel coverage and gap displays. The combined functional pilot also uses the verified LabRecorder 1.19.0 command-line recorder. |
+| 11.22.0 | Introduced eight ERP and memory tasks with separate rehearsal, recording and scoring steps. |
+| 11.23.0 | Added five offline decoding studies for letter and object selection, flicker, imagined movement and executed movement. |
+| 11.24.0 | Added 27 cognition and affect studies, including attention, decisions, memory, response errors and affective scenes. |
+| 11.25.0 | Added six pilots for speech attention, gestures, combined EEG and EMG, covert attention, observed errors and arithmetic load. |
+| 12.0.0 | Added the posterior alpha comparison, epoched EEG review, N400 derivative reproduction, documented extensions, cross-session tests, verified report comparisons and an optional EEGNet trial. |
+
+### Recording and compatibility
+
+- **Compact Cerelog users** need a new reviewed profile for `CERELOG_V1_EMG3_EOG2_ALS1_1K_US2`. Setup leaves board firmware untouched. Keep earlier applications, locks and recordings together. Review [the two-board procedure](docs/cerelog-bench.md) before recording.
+- The compact review now accepts a correctly declared irregular transport-event stream with zero rows. Missing streams, conflicting counts and failures in continuous data still require review.
+- Hardware review displays both light sources. The new default assigns primary timing to Cerelog and supplemental timing to Cyton+Daisy. A valid explicit reverse choice is preserved. Conflicting drafts require a new review.
+- LabRecorder 1.19.0, the seven-film package and the original Lantern Bridge remain available. Film downloads remain optional. The public distribution keeps the project contact link in two archived templates and removes the personal email exception in two historical validators.
+
+### Evidence and limits
+
+All 47 synthetic benchmark workflows completed. Four Windows checks were skipped alongside 1,240 passing checks. Saved bench evidence met one relative clock target while recording integrity still required review. See [verification](docs/validation.md) for the scope of these checks. This is research software. Pilot effects, participant performance and physical onset accuracy need independent evidence.
+
 ## Public Alpha 11.18.2 | 24 December 2026
 
 ### What changed since 11.17.0

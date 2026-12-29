@@ -1,35 +1,44 @@
-# PRAYCG Workbench - Public - Alpha 11.18.2
+# Public Alpha 12.0.0 verification
 
-## Release file
+[Windows application and source](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/PRAYCG_Workbench_Public_Alpha_12_0_0.zip) · [SHA-256](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/PRAYCG_Workbench_Public_Alpha_12_0_0.zip.sha256) · [Machine-readable checks](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/RELEASE_VALIDATION.json) · [Changelog](../CHANGELOG.md)
 
-The published archive is [`PRAYCG_Workbench_Public_Alpha_11_18_2.zip`](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.18.2/PRAYCG_Workbench_Public_Alpha_11_18_2.zip). Its SHA-256 is `28871bc29784ba876753d2f23156c7ebce0d4522eda2c5de601bd34ff1f6c410`. During publication review, two older documents received a project link in place of a personal contact address and two packaging validators lost the corresponding email exception. The test logic for recording, timing, models and analysis is unchanged. The release copy passed renewed archive, signature, installer and launcher checks.
+The published ZIP contains 51,444,739 bytes and 2,696 files. Its SHA-256 is `41d37eb5947abe4b358d6d5903ded3073e74548a1c49dd0c03fe55d52a1ae537`.
 
-## What was tested
+## What ran
 
-Both editions use the same compact joint recorder and qualification code. LabRecorderCLI 1.19.0 was the actual Windows program. Local synthetic publishers supplied simulated board data and cue times. No cap, participant, boards, serial links or physical light sensors were used. The display and operator confirmations were simulated for this software test.
+| Check | Observed result | What remains open |
+| --- | --- | --- |
+| Simulated studies | All 47 tasks completed with 4,700 scheduled entries. The release check repeated all 47 on the publication copy and matched their expected item counts and result types. | Simulated signals, accelerated callbacks and generated answers cannot estimate human performance. |
+| Report integrity | Saved reports reopened. Modified reports, unlisted ZIP members, a mismatched run identifier, an invalid time sequence and a cancelled run were rejected on their respective paths. | Authenticity, consent and dataset quality require independent review. |
+| Imports and comparison | Eight synthetic FIF presets, an EEGLAB P3b fixture and marker joins on simulated XDFs. Session transfer and extension checks included rejection of a repeated session ID. | External data need independent checks of identity, units, filtering, reference and alignment. |
+| N400 reference calculation | Recomputed the final CPz estimator from 282 saved pairs across five people. One timing requirement remains open. | Reprocessing raw recordings and recording a new sample are separate tests. |
+| Decoders | Synthetic data included easy positive examples and noise controls. The optional CPU PyTorch route was tested separately. The basic reports remained available without it. | Hardware timing, participant generalization and real-time control remain unqualified. |
+| Application and setup | The main application opened under disposable settings. Both benchmark entry points worked. Tests checked 63 setup choices and the guard for missing environments. | A fresh dependency installation on a second PC was outside this check. |
+| Publication | The public file allowlist passed. The previous 11.18.2 update client accepted the signed package with the intended URL and rejected a mismatched link. | These checks concern distribution integrity. |
 
-The Public build checked the 45-second recording made with the development build. The development build checked the six-minute recording made with the Public build. Each saved XDF was reopened without clock synchronization or timestamp smoothing for the source comparison. Seven continuous streams were also checked against their simulated sample grids to a tolerance of one microsecond. The eighth stream carried irregular events. The optical comparison used synchronized clocks with timestamp smoothing disabled.
+## Additional software checks
 
-| Evidence | 45-second check | 360-second plan |
+The Public build recorded **1,240 passes and 4 skips across 14 groups**. Skipped checks are excluded from the pass count. Publication removed a personal address from two historical templates and two validator exceptions and refreshed three integrity files. All analysis, acquisition and presentation code is byte-identical to the tested 12.0.0 build.
+
+| Test group | Passed | Skipped |
 | --- | ---: | ---: |
-| Expected streams recorded | 8 of 8 | 8 of 8 |
-| Common interval after edge trimming | 45.056 s | 360.096 s |
-| Cerelog frames checked against decoded channels | 45,057 | 360,097 |
-| Cyton rows checked | 5,632 | 45,012 |
-| Cyton light equals saved D12/A6 | Yes | Yes |
+| Compact | 24 | 0 |
+| Deploy | 65 | 0 |
+| Display | 54 | 0 |
+| Evidence | 62 | 0 |
+| Exchange | 77 | 1 |
+| Gamma | 223 | 0 |
+| Hardware | 87 | 0 |
+| Integration | 3 | 0 |
+| Paired | 123 | 0 |
+| Protocol | 72 | 0 |
+| Reports | 49 | 0 |
+| Response | 123 | 1 |
+| Sensors | 88 | 1 |
+| Workflow | 190 | 1 |
 
-The software paired 22 of 22 simulated codes, using 11 to fit the clock mapping and 11 to test it. Across 44 held-out edges, the 95th-percentile absolute midpoint difference was 3.592 ms. The largest difference with sample brackets was 8.094 ms across all nine threshold combinations. These values reflect simulated signals. They do not estimate physical synchronization, absolute screen latency or the performance of a longer run. The second software check matched the timing report. Both builds share the analysis code.
+## What the saved equipment checks showed
 
-The first long rehearsal was rejected after a test label changed the frozen plan. The harness now marks the run separately. A fresh run passed the unchanged identity check. No failed acquisition was promoted. The software result is `SYNTHETIC_WORKFLOW_PASSED`. A new physical off-body check is required for equipment evidence.
+The 45-second off-body replay had all eight expected streams and 44 common windows out of 44. An EEG sample-spacing warning remained. In the six-minute replay, 351 of 359 windows had common support. The 95th percentile of the held-out midpoint difference was 4.49 ms. The worst bracket-inclusive result was 19.90 ms. The relative timing targets were met, while the recording-integrity decision remained **review required**.
 
-## Other checks
-
-- The recorder baseline supplied with setup covers 12 synthetic GUI and command-line trials, including a two-millisecond interval, duplicates, gaps, irregular markers, mixed rates and both shutdown orders. The retained records report zero sample or timestamp mismatches.
-- Setup was tested with an empty destination, a verified upstream archive, reuse of an existing installation and refusal to overwrite a damaged copy. Setup requires the official recorder ZIP or a working download when a verified installation is absent.
-- The targeted suites recorded 370 passes and one skip for a Windows symbolic-link test. The broader suites recorded 885 passes and three skips after retries. The suites overlap. Counts describe test executions. One interface timer test missed its target under simultaneous load. The unchanged evidence suite passed 62 of 62 on its own. Performance under heavy load remains a limitation.
-- Both native panels changed from the 45-second action to a new six-minute plan, with recording confirmations left clear. The test supplied an empty port list and never requested physical acquisition.
-- Publication checks repeated the 370 focused passes and one Windows skip. An additional historical title assertion imported the 11.10.0 launcher and compared it with the current release identity. It failed that cross-version comparison. An external copy targeting the actual 11.18.2 launcher passed all 88 public-edition and update checks. The original historical fixture remains version-specific.
-- Astra 6.3 selection, saving, exact request identity and unavailable-model handling were checked with simulated responses. No provider request or billing occurred.
-- The functional pilot and the standalone local writer have separate recorder requirements. No on-body timing or physiological test was performed.
-
-[Machine-readable checks](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.18.2/RELEASE_VALIDATION.json) · [Bench procedure](cerelog-bench.md#run-a-fresh-off-body-check)
+These are replays of saved evidence. They cannot establish absolute display or sound delay, electrical safety, response quality or timing on another system. Follow the [off-body procedure](cerelog-bench.md) with your actual setup before relying on synchronization. No participant session was conducted for this release check.

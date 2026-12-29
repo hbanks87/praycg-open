@@ -1,6 +1,10 @@
 # Release history
 
-**[Current public release, Public Alpha 11.18.2](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.18.2)**. Use the named Workbench ZIP and matching checksum. The [installation guide](../../workbench/docs/installation.md) covers manual installation and the signed companion required by Settings → Updates.
+**[Current public release, Public Alpha 12.0.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A12.0.0)**. Use the named Workbench ZIP and matching checksum. The [installation guide](../../workbench/docs/installation.md) covers manual installation and the signed companion required by Settings → Updates.
+
+## Public Workbench · 29 December 2026
+
+[Public Alpha 12.0.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A12.0.0) adds 47 benchmark workflows, Gamma Scalpel 3.2 and compact Cerelog US2 support. Review the [setup changes](../../workbench/docs/installation.md) and [full changelog](../../workbench/CHANGELOG.md).
 
 ## Public Workbench · 24 December 2026
 
@@ -34,6 +38,7 @@ These are public research drafts. The December 19 revisions supersede the corres
 
 | Release | Main change | Preserved documents |
 | --- | --- | --- |
+| [Public 12.0.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A12.0.0) | Benchmarks, gamma comparisons and compact US2 | [Workflow](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/WORKFLOW.md) · [Verification](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/BUILD_REPORT.md) · [Credits](../attribution/alpha-12.0.0/README.md) |
 | [Public 11.18.2](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.18.2) | Workbench setup, local package review and LabRecorder 1.19.0 | [Workflow](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.18.2/INSTALL_WORKFLOW.md) · [Validation](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.18.2/BUILD_REPORT.md) · [Credits](../attribution/alpha-11.18.2/README.md) |
 | [Public 11.17.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.17.0) | Reconnect recordings, check saved results and audit event and visit support | [Workflow](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.17.0/INSTALL_WORKFLOW.md) · [Validation](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.17.0/BUILD_REPORT.md) · [Credits](../attribution/alpha-11.17.0/README.md) |
 | [Public 11.16.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.16.0) | Separate live and replay EMG viewer, peak-preserving previews and six research revisions | [Workflow](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/INSTALL_WORKFLOW.md) · [Validation](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/BUILD_REPORT.md) · [Credits](https://github.com/hbanks87/praycg-open/blob/main/docs/attribution/alpha-11.16.0/README.md) |
@@ -94,6 +99,6 @@ The [9 December documentation changelog](../../workbench/CHANGELOG.md#repository
 - [Detailed v0.62–v0.95 release notes](original-docs/PRAYCG_ControlCenter_v0_62_to_v0_95_Detailed_Release_Notes.md).
 - [Previous root navigation](../project-history/original-root/).
 
-Every snapshot keeps its own version, claims and evidence limits. Consult the [research archive](../../research/archive/README.md) for former paths. 
+Every snapshot keeps its own version, claims and evidence limits. Consult the [research archive](../../research/archive/README.md) for former paths.
 
 [Sources and history](../README.md) · [Workbench user guide](../../workbench/README.md)

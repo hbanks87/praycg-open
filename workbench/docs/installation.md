@@ -1,20 +1,22 @@
 # Installation and first launch
 
-## Public Alpha 11.18.2
+## Public Alpha 12.0.0
 
 Use native Windows Python 3.11 with Tcl/Tk. Keep your studies, settings and any shared Zuna folder outside the application directory. Finish recordings and analysis jobs before changing versions. Keep the previous installation until you have checked the new one.
 
+**Choose your route.** Use the named ZIP below for a new PC. If you already use a Public build with the signed updater, go to [Update an existing Public installation](#update-an-existing-public-installation). You can try the new examples without a headset, film collection, API key or reconstruction environment.
+
 ### New installation
 
-1. Download [`PRAYCG_Workbench_Public_Alpha_11_18_2.zip`](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.18.2/PRAYCG_Workbench_Public_Alpha_11_18_2.zip) and the [SHA-256 checksum](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.18.2/PRAYCG_Workbench_Public_Alpha_11_18_2.zip.sha256). Choose the named application ZIP under release assets. GitHub’s automatic source archives contain the repository snapshot.
+1. Download [`PRAYCG_Workbench_Public_Alpha_12_0_0.zip`](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/PRAYCG_Workbench_Public_Alpha_12_0_0.zip) and the [SHA-256 checksum](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/PRAYCG_Workbench_Public_Alpha_12_0_0.zip.sha256). Choose the named application ZIP under release assets. GitHub’s automatic source archives contain the repository snapshot.
 2. In PowerShell, open the download folder and check the ZIP.
 
    ```powershell
-   Get-FileHash -Algorithm SHA256 .\PRAYCG_Workbench_Public_Alpha_11_18_2.zip
+   Get-FileHash -Algorithm SHA256 .\PRAYCG_Workbench_Public_Alpha_12_0_0.zip
    ```
 
-   Expected size is **49,421,212 bytes**. The SHA-256 value should match `28871bc29784ba876753d2f23156c7ebce0d4522eda2c5de601bd34ff1f6c410`. Letter case is immaterial. If the value differs, stop and download again.
-3. Extract the complete archive to a new writable local folder. Open the extracted `PRAYCG_Workbench_Public_Alpha_11_18_2` folder. Leave earlier versions separate.
+   Expected size is **51,444,739 bytes**. The SHA-256 value should match `41d37eb5947abe4b358d6d5903ded3073e74548a1c49dd0c03fe55d52a1ae537`. Letter case is immaterial. If the value differs, stop and download again.
+3. Extract the complete archive to a new writable local folder. Open the extracted `PRAYCG_Workbench_Public_Alpha_12_0_0` folder. Leave earlier versions separate.
 4. Open **INSTALL.bat**. Leave **Workbench** selected and click **Install selected**. This includes LabRecorder 1.19.0. Allow time and network access for dependency installation. Check the installer output for failures in the main application, monitor or connectors before continuing.
 5. Close setup and open **START_PRAYCG.bat**. Confirm the version, selected workspace, recording destination and external application paths before opening a study.
 
@@ -24,9 +26,13 @@ The recorder setup accepts an existing verified 1.19.0 installation. If a record
 
 Open **Settings → Updates → Check for updates**. Review the offered Public version, choose **Download & prepare update**, then **Update and restart** when no jobs are active. Verify the workspace and paths after restart. The updater also offers **Restore previous version**.
 
-For a local update, save the [signed update file](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.18.2/PRAYCG_Workbench_Public_Alpha_11_18_2.zip.update.json) beside the matching ZIP with both filenames unchanged. Choose **Import signed update ZIP** and select the ZIP. The checksum alone cannot authorize an update. If verification fails, keep the existing installation and consult [troubleshooting](troubleshooting.md).
+For a local update, save the [signed update file](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/PRAYCG_Workbench_Public_Alpha_12_0_0.zip.update.json) beside the matching ZIP with both filenames unchanged. Choose **Import signed update ZIP** and select the ZIP. The checksum alone cannot authorize an update. If verification fails, keep the existing installation and consult [troubleshooting](troubleshooting.md).
+
+**Compact Cerelog users** should keep the prior installation with its plans and review a fresh profile before recording. The compact live connector expects `CERELOG_V1_EMG3_EOG2_ALS1_1K_US2`. The installer leaves firmware alone. See [two-board checks](cerelog-bench.md).
 
 ### First check without equipment
+
+For a quick check, open **Choose Protocol → Neuroscience benchmarks**, select **Visual P3b · delayed response** and choose **Demo → View report**. Confirm the result says it came from a simulation. [Continue with the benchmark guide](benchmarks.md).
 
 After installing the Workbench, reopen **INSTALL**, select **Create synthetic example** and choose a writable parent folder. Read `START_HERE.txt`, then inspect both generated runs in Analysis Forge. Look for the known 10 Hz component and the explicit unavailable estimate on the shorter run. For a display test, open **Live Monitor & Offline Replay → EMG Monitor → Synthetic demo** and zoom into the 20 ms burst.
 
@@ -36,7 +42,20 @@ Reopen **INSTALL** to select the [seven-film collection or original Lantern Brid
 
 [Features](features.md) · [Study workflow](workflow.md) · [Hardware and recording](hardware-support.md) · [Troubleshooting](troubleshooting.md) · [Release history](../../docs/release-history/README.md)
 
+### Check the installation
+
+From the extracted application folder, these checks report the installed components without downloading new ones.
+
+```powershell
+.\INSTALL.bat --check-only
+.\START_PRAYCG.bat --check-only
+```
+
+If a component is missing, reopen **INSTALL**, review **Details** and repair that component. Some runners also require PsychoPy, device drivers or a vendor application. Verify their paths in Settings. Keep existing study output outside the new application folder.
+
 ## Earlier installation guides
+
+- <a id="public-alpha-11182"></a>[Public Alpha 11.18.2](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.18.2/INSTALLATION.md)
 
 - <a id="public-alpha-11170"></a>[Public Alpha 11.17.0](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.17.0/INSTALLATION.md)
 

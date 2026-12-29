@@ -1,10 +1,12 @@
 # PRAYCG — Master Citations and Attribution
 
-**Current public PRAYCG Workbench release: [Public Alpha 11.18.2](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.18.2)**
+**Current public PRAYCG Workbench release: [Public Alpha 12.0.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A12.0.0)**
 
-**Latest optical-credit correction: Public Alpha 11.4.1, retained in 11.18.2. Earlier source reviews retain their stated version and date.**
+**Latest optical-credit correction: Public Alpha 11.4.1, retained in 12.0.0. Earlier source reviews retain their stated version and date.**
 
-**Document revision 2.22** · 24 December 2026
+**Document revision 2.23** · 29 December 2026
+
+[Public 12.0.0 attribution](docs/attribution/alpha-12.0.0/README.md) connects the new benchmark library, Gamma Scalpel 3.2 and US2 to their methods, notices and versioned evidence.
 
 [Public 11.18.2 attribution and methods](docs/attribution/alpha-11.18.2/README.md) covers the managed LabRecorder release, the off-body recording test and the distinction between an available model and provider use. Record the exact software, inputs and methods used for each study.
 

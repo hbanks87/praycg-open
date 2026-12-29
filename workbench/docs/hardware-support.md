@@ -1,10 +1,12 @@
 # Hardware and recording support
 
-Use the [current Workbench hardware workflow](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.18.2/CERELOG_DGA_WORKFLOW.md) for compact capture and the [hardware index](../../hardware/README.md) for firmware, notices and device-specific records. The [11.9 integration guide](releases/alpha-11.9.2/package/INTEGRATION_11_9.md) documents the earlier review routes.
+Use the [current Workbench hardware workflow](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/CERELOG_DGA_WORKFLOW.md) for compact capture and the [hardware index](../../hardware/README.md) for firmware, notices and device-specific records. The [11.9 integration guide](releases/alpha-11.9.2/package/INTEGRATION_11_9.md) documents the earlier review routes.
 
 ## LabRecorder 1.19.0
 
-The [off-body check](cerelog-bench.md) starts the verified command-line recorder for the compact Cerelog and Cyton+Daisy. Ordinary recording uses the selected GUI path. Check **Settings → Find LabRecorder** after updating. See [validation](validation.md) for the simulated recording results. The combined on-body functional pilot retains the separately pinned earlier recorder.
+The [off-body check](cerelog-bench.md) starts the verified command-line recorder for the compact Cerelog and Cyton+Daisy. Ordinary recording uses the selected GUI path. Check **Settings → Find LabRecorder** after updating. See [validation](validation.md) for the software checks and saved bench evidence. The combined functional pilot also uses verified LabRecorder 1.19.0 and a new plan. Review every connection independently before participant use.
+
+The compact live connector requires US2. Earlier firmware downloads in the hardware archive are version-specific. The installer does not update boards. Verify the connector identity and create a fresh profile. Check both ALS roles and any per-channel exclusions before interpreting a timing comparison.
 
 ## Before recording
 
@@ -38,7 +40,7 @@ Athena's separate raw Optical stream must be selected in LabRecorder for later o
 | OpenMuse, Pupil Core/Neon and OpenViBE publishers | Manage the publisher separately, inspect the actual outlet and retain its version and metadata. Keep EEG and auxiliary stream identities distinct. |
 | OpenBCI, Polar RR, Vernier and generic LSL | Apply the selected profile's readiness, identity, units and timing requirements. |
 | Cerelog five-EMG/two-EOG/ALS | The off-body bench route and bounded experimental participant-pilot route are separate. The pilot requires its own fresh confirmations and recording controls; it is not a safety qualification. Follow the [11.6 pilot workflow](releases/alpha-11.9.2/package/WORKFLOW_COMPLETION_11_6.md#cerelog-experimental-pilot). |
-| Compact Cerelog three-EMG/two-EOG/ALS | Select the compact 1,000 Hz route, confirm the `CERELOG_V1_EMG3_EOG2_ALS1_1K_V1` identity and register readback, then open the connector in **Connect & Launch**. Use LabRecorder for the multimodal study XDF. [Compact profile and evidence](../../hardware/cerelog-emg-als/3%20EMG%20%2B%202%20EOG%20%2B%20ALS-PT19/README.md) · [11.10.0 recording instructions](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.10.0/CERELOG_DGA_WORKFLOW.md) |
+| Compact Cerelog three-EMG/two-EOG/ALS | Select the compact 1,000 Hz route, confirm the `CERELOG_V1_EMG3_EOG2_ALS1_1K_US2` identity and register readback, then open the connector in **Connect & Launch**. Use LabRecorder for the multimodal study XDF. [Compact profile and evidence](../../hardware/cerelog-emg-als/3%20EMG%20%2B%202%20EOG%20%2B%20ALS-PT19/README.md) · [Historical 11.10.0 recording instructions](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.10.0/CERELOG_DGA_WORKFLOW.md) |
 | Cerelog 16 | Withheld/catalog candidate: exact firmware, transport, scaling, timing and physical contract remain unresolved. |
 
 Preserve the exact Cerelog layout and capture identity with each result. The compact route has provisional functional evidence. Electrical safety, amplitude calibration and simultaneous physical Cyton/Cerelog timing require separate qualification. To review a closed standalone capture, follow the [retained compact review workflow](releases/alpha-11.9.2/package/INTEGRATION_11_9.md#compact-cerelog-capture-review).

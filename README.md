@@ -2,9 +2,9 @@
 
 PRAYCG has two parts. The **[Workbench](workbench/README.md)** is a local Windows application for designing studies, checking signals, recording sessions and analyzing what was captured. The **[neuroscience research program](research/README.md)** asks how context, personal significance and competing tasks change the experience of a story and what lasts after it ends.
 
-## Public Workbench 11.18.2
+## Public Workbench 12.0.0
 
-**[Download the Windows application and source ZIP](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.18.2/PRAYCG_Workbench_Public_Alpha_11_18_2.zip)** · [Release and checksums](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.18.2) · [Install or update](workbench/docs/installation.md)
+**[Download the Windows application and source ZIP](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/PRAYCG_Workbench_Public_Alpha_12_0_0.zip)** · [Release and checksums](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A12.0.0) · [Install or update](workbench/docs/installation.md)
 
 [Feature list](workbench/docs/features.md) · [Study workflow](workbench/docs/workflow.md) · [Hardware support](workbench/docs/hardware-support.md) · [Optional films](examples/stimulus-masters/README.md) · [Changelog](workbench/CHANGELOG.md)
 
@@ -12,7 +12,11 @@ PRAYCG has two parts. The **[Workbench](workbench/README.md)** is a local Window
 
 **Already have a recording?** In **Analysis Forge → [Study record](workbench/docs/study-record.md)**, select the XDF and inspect its streams, timing and saved results. To inspect a study package, open **Research Exchange → Browse PRAYCG DATA**. The catalog distinguishes synthetic examples, aggregate results and report packages.
 
-**Recording with two boards?** The [off-body bench guide](workbench/docs/cerelog-bench.md) covers LabRecorder 1.19.0, compact Cerelog and Cyton+Daisy. Prepare a fresh hardware lock and plan. The [software test](workbench/docs/validation.md) used simulated inputs. Hardware verification is a separate step.
+**Try a benchmark.** Open **Choose Protocol → Neuroscience benchmarks**, select Visual P3b and click **Demo**. The [47-study library](workbench/docs/benchmarks.md) covers event-related EEG, behavioral tasks, offline decoders and posterior alpha. It runs separately from Protocol Atlas sessions.
+
+**Review a gamma result.** Use **Analysis Forge → Analyze → Gamma Scalpel** to compare historical scoring, artifact screening and [3.2 regional assessment](workbench/docs/gamma-scalpel.md). Inspect which positions and measurements support a contrast.
+
+**Recording with two boards?** The [off-body guide](workbench/docs/cerelog-bench.md) covers LabRecorder 1.19.0, compact Cerelog US2 and Cyton+Daisy. Review a fresh hardware profile. [Software checks](workbench/docs/validation.md) distinguish clock agreement from recording integrity.
 
 ## Research papers and reproducibility
 

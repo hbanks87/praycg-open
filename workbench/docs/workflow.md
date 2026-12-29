@@ -2,6 +2,12 @@
 
 After [installing the Workbench](installation.md), choose an example, a saved recording or a new study. Use the [feature list](features.md) to find a tool. If you already have an XDF, skip the acquisition steps.
 
+## Start with a benchmark
+
+1. Open **Choose Protocol → Neuroscience benchmarks** or **Analysis Forge → Benchmarks**. Search for `p3`, select Visual P3b, then **Demo**.
+2. Choose **View report**. Check the simulation label, trial counts and difference between conditions. **Private bundle** saves the report and task events. Test the resulting file with **Verify ZIP…**.
+3. For a real pilot, follow the [benchmark procedure](benchmarks.md#record-and-score-a-pilot) to rehearse, record the unique markers, attach the corresponding signal and score the run. These studies keep their own reports outside the Protocol Atlas session workflow.
+
 ## Start with a synthetic example
 
 For a first run, reopen **INSTALL**, select **Create synthetic example** and choose a writable parent directory. The command creates two synthetic XDF examples and runs the numerical workers. The clean recording contains a programmed 10 Hz component. The shorter recording demonstrates an unavailable endpoint. Read `START_HERE.txt` in the generated folder. In the graphical Workbench, **Try an example** opens a separate simulated recording for interactive inspection.
@@ -34,6 +40,19 @@ To inspect muscle and eye signals open **Live Monitor & Offline Replay → EMG M
 6. Stop and save the recording, then close the XDF before running saved-recording analysis. Retain the source with the protocol, settings and contemporaneous study records.
 
 ## Analyze and review
+
+1. In **Analysis Forge**, confirm the run folder, XDF and event files. If more than one XDF is present, identify the matching recording before proceeding.
+2. Select **Run Required QC**. Review integrity, event timing, EEG quality and line noise where applicable. A stream can be present and still lack the channels or usable intervals a particular endpoint needs.
+3. Review the recommended plan or choose modules, inspect required inputs and lock the plan. Open **Analyze** and use **Run pending analyses**. Check the status of dependencies before repeating an attempt.
+4. Open **Results**, inspect each module report and follow the evidence links. Check missing, partial, failed or skipped outcomes before relying on a summary.
+
+### Review a gamma comparison
+
+In **Analysis Forge → Analyze → Gamma Scalpel**, expand **Validation and historical plans** for a synthetic example. For a real comparison, confirm the electrode map, reference identities and the timing of paired intervals. In **Inputs and calibration → Positions and prior work**, inspect previous results and choose the same movie positions from independent playback evidence. **Use these details → Save choices** retires the current plan if you change the choices. Keep the prior result for comparison.
+
+Review raw, screened and adjusted estimates separately. Losing windows can change a condition difference even when the samples themselves remain unchanged. Check the [3.2 guide](gamma-scalpel.md) for independent calibration, matching and timing limits.
+
+### Check the analysis status
 
 Open the saved recording in the analysis workspace. Recommended analyses and a custom plan are separate choices. **READY BUT NOT RUN** means the current plan still needs **Run pending analyses**. Read [analysis and interpretation](analysis.md) for coverage, availability states, figures, frozen comparisons and cleaning review.
 

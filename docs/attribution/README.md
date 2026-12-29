@@ -1,8 +1,12 @@
 # Attribution guide
 
-**[Public Workbench 11.18.2](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.18.2)** · [Software citation](../../CITATION.cff)
+**[Public Workbench 12.0.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A12.0.0)** · [Software citation](../../CITATION.cff)
 
 Use this guide to find the references for the software, methods and materials actually used in a study. The [master attribution record](../../CITATIONS_AND_ATTRIBUTION.md) contains the project citation and retained source reviews; the [research bibliography](../../research/bibliography/README.md) supplies method and software references.
+
+## Public 12.0.0 · 29 December 2026
+
+[Study and software credits](alpha-12.0.0/README.md) cover benchmark adaptations, Gamma Scalpel 3.2 and the compact US2 recording procedure.
 
 ## Public 11.18.2 · 24 December 2026
 

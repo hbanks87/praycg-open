@@ -1,6 +1,6 @@
 {
-  "reviewed": "2026-12-24",
-  "workbench_tag": "PRAYCG_Workbench_Public_A11.18.2",
+  "reviewed": "2026-12-29",
+  "workbench_tag": "PRAYCG_Workbench_Public_A12.0.0",
   "research_tags": [
     "gamma-scalpel-studies-20261219",
     "labrecorder-timestamps-v0.4-20261219",
@@ -17,7 +17,7 @@
   ],
   "required_text": {
     "README.md": [
-      "Public Workbench 11.18.2",
+      "Public Workbench 12.0.0",
       "Gamma Scalpel screening v2.0",
       "CET-R v0.4",
       "API-A v0.3"
@@ -35,19 +35,19 @@
       "api-a-research-v0.3-20261215"
     ],
     "research/bibliography/README.md": [
-      "**Current public release: [Public Alpha 11.18.2]",
+      "**Current public release: [Public Alpha 12.0.0]",
       "gamma-scalpel-methods-v1.6-20261211",
       "cetr-research-v0.3-20261211",
       "api-a-research-v0.3-20261215"
     ],
     "research/algorithms/README.md": [
-      "The public Workbench is 11.18.2."
+      "The public Workbench is 12.0.0."
     ],
     "docs/attribution/README.md": [
-      "Public Workbench 11.18.2"
+      "Public Workbench 12.0.0"
     ],
     "docs/release-history/README.md": [
-      "Current public release, Public Alpha 11.18.2",
+      "Current public release, Public Alpha 12.0.0",
       "gamma-scalpel-methods-v1.6-20261211",
       "cetr-research-v0.3-20261211",
       "api-a-research-v0.3-20261215"
@@ -75,8 +75,8 @@
       "Gamma Scalpel correction v0.2"
     ],
     "workbench/docs/installation.md": [
-      "PRAYCG_Workbench_Public_Alpha_11_18_2.zip",
-      "28871bc29784ba876753d2f23156c7ebce0d4522eda2c5de601bd34ff1f6c410",
+      "PRAYCG_Workbench_Public_Alpha_12_0_0.zip",
+      "41d37eb5947abe4b358d6d5903ded3073e74548a1c49dd0c03fe55d52a1ae537",
       "START_PRAYCG.bat",
       "LabRecorder 1.19.0"
     ],
@@ -86,12 +86,12 @@
       "10.1162/IMAG.a.136"
     ],
     "CITATIONS_AND_ATTRIBUTION.md": [
-      "2.22",
-      "11.18.2",
+      "2.23",
+      "12.0.0",
       "EMG Monitor"
     ],
     "workbench/docs/features.md": [
-      "Public Workbench 11.18.2 features",
+      "Public Workbench 12.0.0 features",
       "Study record"
     ],
     "workbench/docs/study-record.md": [
@@ -108,6 +108,7 @@
       "praycg_protected_probe.py"
     ],
     "workbench/CHANGELOG.md": [
+      "Public Alpha 12.0.0 | 29 December 2026",
       "Public Alpha 11.18.2 | 24 December 2026",
       "Public Alpha 11.17.0 | 20 December 2026"
     ],
@@ -118,10 +119,25 @@
     "workbench/docs/cerelog-bench.md": [
       "LabRecorder 1.19.0",
       "45-second equipment check",
-      "qualification_review.json"
+      "qualification_review.json",
+      "CERELOG_V1_EMG3_EOG2_ALS1_1K_US2"
     ],
     "workbench/docs/study-tools.md": [
       "PRAYCG DATA"
+    ],
+    "docs/attribution/alpha-12.0.0/README.md": [
+      "Public Workbench 12.0.0 attribution",
+      "Gamma Scalpel 3.2"
+    ],
+    "workbench/docs/benchmarks.md": [
+      "Visual P3b",
+      "Replicate with LSL",
+      "Offline decoding (11)"
+    ],
+    "workbench/docs/validation.md": [
+      "41d37eb5947abe4b358d6d5903ded3073e74548a1c49dd0c03fe55d52a1ae537",
+      "1,240 passes",
+      "review required"
     ]
   }
 }
