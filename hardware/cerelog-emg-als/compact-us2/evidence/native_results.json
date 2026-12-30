@@ -1,0 +1,21 @@
+{
+  "compiler": "g++.exe (x86_64-posix-seh-rev1, Built by MinGW-Builds project) 13.1.0",
+  "scenarios": [
+    "guards rejected 167 register bit faults and invalid handshakes",
+    "clean attempts 30000 bytes 1110074 reason 0",
+    "wrap attempts 30000 bytes 1110074 reason 0",
+    "long attempts 359670 bytes 13307864 reason 0",
+    "day attempts 86400000 bytes 148 reason 0",
+    "boundary attempts 30000 bytes 1110074 reason 0",
+    "pending attempts 30000 bytes 1110074 reason 64",
+    "skip attempts 29999 bytes 1110037 reason 0",
+    "race attempts 29999 bytes 1110037 reason 0",
+    "late attempts 29999 bytes 1110037 reason 0",
+    "status attempts 29999 bytes 1110037 reason 0",
+    "badpost attempts 30000 bytes 1110074 reason 128",
+    "stall attempts 0 bytes 74 reason 1",
+    "write attempts 1235 bytes 45768 reason 2",
+    "stop attempts 0 bytes 74 reason 4",
+    "noirq attempts 29999 bytes 1110037 reason 0"
+  ]
+}

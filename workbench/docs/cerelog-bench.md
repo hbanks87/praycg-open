@@ -6,7 +6,7 @@ For ordinary recording, check the path in Settings. **Find LabRecorder** prefers
 
 ## Before taking a new recording
 
-The compact connector displays the firmware ID required by this build. Live capture requires **`CERELOG_V1_EMG3_EOG2_ALS1_1K_US2`**. V1 identifies the board. The panel reads the connector’s verified metadata without opening a serial port. The worker checks the board reply at capture start. The installer never writes firmware. If the board already runs this build of US2, leave the board as it is. Older recordings retain their original timing format.
+The [compact US2 firmware kit](../../hardware/cerelog-emg-als/compact-us2/README.md) contains the sketch, application, reader and offline checks. The compact connector displays the firmware ID required by this build. Live capture requires **`CERELOG_V1_EMG3_EOG2_ALS1_1K_US2`**. V1 identifies the board. The panel reads the connector’s verified metadata without opening a serial port. The worker checks the board reply at capture start. The installer never writes firmware. If the board already runs this build of US2, leave the board as it is. Older recordings retain their original timing format.
 
 **After updating** enable **Bench Test Mode (no participant)** in Monitor, Record & Arm for the off-body check. Select **Cerelog compact / 3 EMG + 2 EOG + ALS / 1000 Hz** from the current Hardware Library, use **Validate and Add Selected Device**, then **Create hardware setup…** and review the new hardware lock. Leave the protocol disarmed and its session unlocked. Preserve earlier profiles with their studies. The ZIP includes the compact guide and wire specification in `app/tools/Acquisition/Cerelog_V1_EMG_EOG_ALS_v1_0/`. Keep prior device layouts with their original documentation.
 

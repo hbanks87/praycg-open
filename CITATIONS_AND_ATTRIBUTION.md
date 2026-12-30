@@ -4,7 +4,9 @@
 
 **Latest optical-credit correction: Public Alpha 11.4.1, retained in 12.0.0. Earlier source reviews retain their stated version and date.**
 
-**Document revision 2.23** · 29 December 2026
+**Document revision 2.24** · 30 December 2026
+
+[Compact US2 firmware credits](hardware/cerelog-emg-als/compact-us2/LICENSE_NOTICE.md) identify the Cerelog source revision, PRAYCG changes, runtime notices and rebuild materials. For a study report, retain the application hash alongside the [decoder and observed timing checks](hardware/cerelog-emg-als/compact-us2/VERIFICATION.md).
 
 [Public 12.0.0 attribution](docs/attribution/alpha-12.0.0/README.md) connects the new benchmark library, Gamma Scalpel 3.2 and US2 to their methods, notices and versioned evidence.
 

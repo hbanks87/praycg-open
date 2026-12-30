@@ -28,7 +28,7 @@ Open **Settings → Updates → Check for updates**. Review the offered Public v
 
 For a local update, save the [signed update file](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/PRAYCG_Workbench_Public_Alpha_12_0_0.zip.update.json) beside the matching ZIP with both filenames unchanged. Choose **Import signed update ZIP** and select the ZIP. The checksum alone cannot authorize an update. If verification fails, keep the existing installation and consult [troubleshooting](troubleshooting.md).
 
-**Compact Cerelog users** should keep the prior installation with its plans and review a fresh profile before recording. The compact live connector expects `CERELOG_V1_EMG3_EOG2_ALS1_1K_US2`. The installer leaves firmware alone. See [two-board checks](cerelog-bench.md).
+**Compact Cerelog users** should keep the prior installation with its plans and review a fresh profile before recording. The compact live connector expects `CERELOG_V1_EMG3_EOG2_ALS1_1K_US2`. The installer leaves firmware alone. The [US2 firmware kit](../../hardware/cerelog-emg-als/compact-us2/README.md) is separate. See [two-board checks](cerelog-bench.md).
 
 ### First check without equipment
 

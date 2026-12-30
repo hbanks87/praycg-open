@@ -1,0 +1,10 @@
+/offline/
+/build/
+*.bin
+*.elf
+*.map
+*.raw
+*.xdf
+*.cfg
+__pycache__/
+*.pyc

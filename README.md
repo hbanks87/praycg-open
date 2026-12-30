@@ -16,7 +16,7 @@ PRAYCG has two parts. The **[Workbench](workbench/README.md)** is a local Window
 
 **Review a gamma result.** Use **Analysis Forge → Analyze → Gamma Scalpel** to compare historical scoring, artifact screening and [3.2 regional assessment](workbench/docs/gamma-scalpel.md). Inspect which positions and measurements support a contrast.
 
-**Recording with two boards?** The [off-body guide](workbench/docs/cerelog-bench.md) covers LabRecorder 1.19.0, compact Cerelog US2 and Cyton+Daisy. Review a fresh hardware profile. [Software checks](workbench/docs/validation.md) distinguish clock agreement from recording integrity.
+**Recording with two boards?** The [off-body guide](workbench/docs/cerelog-bench.md) covers LabRecorder 1.19.0, [compact Cerelog US2 firmware](hardware/cerelog-emg-als/compact-us2/README.md) and Cyton+Daisy. Review a fresh hardware profile. [Software checks](workbench/docs/validation.md) distinguish clock agreement from recording integrity.
 
 ## Research papers and reproducibility
 

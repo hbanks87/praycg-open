@@ -1,0 +1,124 @@
+{
+  "firmware_id": "CERELOG_V1_EMG3_EOG2_ALS1_1K_US2",
+  "board": "Cerelog ESP-EEG V1 ADS1299-8 compact",
+  "nominal_rate_hz": 1000,
+  "active_inputs": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "gains": [
+    24,
+    24,
+    1,
+    24,
+    24,
+    24
+  ],
+  "baud": 460800,
+  "record_bytes": 37,
+  "sketch_sha256": "7a9fd42ca1937b953af0abd79953fa92e656a7adbabb8170095423cf205b4289",
+  "decoder_sha256": "af9d3024c712b02e16b762bf0e0e547d8fb9651db2dc6a0ec9e12078a7cfe153",
+  "distributed_application": {
+    "path": "application/Cerelog_V1_EMG3_EOG2_ALS1_1k_US2.ino.bin",
+    "bytes": 281360,
+    "sha256": "d8d18ae00cb98aeb1f35fe407cc5ead7700348a44e2d4b4ba87513dcfbed531c",
+    "application_only": true,
+    "hardware_tested_this_exact_image": false,
+    "elf_sha256": "caf59540a1a3ce4b3c5d42d6d2921a83efb8c924408fcd7fe32b722686b12ea5",
+    "appended_digest_pass": true,
+    "esp_checksum_pass": true,
+    "independent_relink_same_bytes": true,
+    "reference_fqbn": "esp32:esp32:esp32da:UploadSpeed=115200"
+  },
+  "prior_bench_application": {
+    "sha256": "a1690bc101334692dfe1fed1c01f71dff966ac3501cd6968721348cd865e6f9e",
+    "board_readback_matched": true,
+    "observation": "Private bench image, same sketch. Does not qualify the public binary for human use."
+  },
+  "difference_from_board_readback": {
+    "total_changed_bytes": 261,
+    "allowed_ranges": [
+      {
+        "start": 176,
+        "end_exclusive": 208,
+        "field": "ELF digest",
+        "changed_bytes": 32
+      },
+      {
+        "start": 1059,
+        "end_exclusive": 1157,
+        "field": "UART source path prefix",
+        "changed_bytes": 95
+      },
+      {
+        "start": 2684,
+        "end_exclusive": 2704,
+        "field": "build time and date",
+        "changed_bytes": 6
+      },
+      {
+        "start": 3228,
+        "end_exclusive": 3326,
+        "field": "timer source path prefix",
+        "changed_bytes": 95
+      },
+      {
+        "start": 281327,
+        "end_exclusive": 281328,
+        "field": "ESP image checksum",
+        "changed_bytes": 1
+      },
+      {
+        "start": 281328,
+        "end_exclusive": 281360,
+        "field": "image digest",
+        "changed_bytes": 32
+      }
+    ],
+    "different_bytes_outside_list": 0,
+    "all_executable_segments_identical": true
+  },
+  "native_scenarios": 16,
+  "offline_checks": 659,
+  "replay_scope": "Cerelog only. Two previously saved, off-body USB sessions. Values checked locally. No raw signals published.",
+  "replay": [
+    {
+      "requested_s": 30,
+      "frames": 29988,
+      "sample_values_checked": 179928,
+      "interval_us": [
+        995,
+        1000.0,
+        1005
+      ],
+      "over_1500_us": 0,
+      "nonpositive_steps": 0,
+      "data_ready_interrupts": 29988,
+      "write_attempts": 29988,
+      "unmatched_attempts": 0,
+      "untrusted_bytes": 0,
+      "final_registers_ok": true
+    },
+    {
+      "requested_s": 360,
+      "frames": 359771,
+      "sample_values_checked": 2158626,
+      "interval_us": [
+        994,
+        1001.0,
+        1006
+      ],
+      "over_1500_us": 0,
+      "nonpositive_steps": 0,
+      "data_ready_interrupts": 359771,
+      "write_attempts": 359771,
+      "unmatched_attempts": 0,
+      "untrusted_bytes": 0,
+      "final_registers_ok": true
+    }
+  ]
+}
