@@ -1,0 +1,26 @@
+{
+  "edition": "PRAYCG Workbench Public Alpha 12.1.0",
+  "archive": "https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.1.0/PRAYCG_Workbench_Public_Alpha_12_1_0.zip",
+  "sha256": "2b394ec0f52eef7295f86b0b7501b588daecd7e5a763e54f3c0545f454061529",
+  "scope": "Selected study, catalog and gamma workers",
+  "files": {
+    "app/control_center/scripts/praycg_lab/primary.py": "cd0ff077ed7fab9bb8a044ab5b5846e94ef31a520c071b5995d05668f4729456",
+    "app/control_center/scripts/praycg_lab/instruments.py": "29ccc7abc6a92085478f0791605bfe39620179124ebe82bfc6e5f39d08d17fb7",
+    "app/control_center/scripts/praycg_lab/ending/signals.py": "2855ee499e6a19cc46167efffab0859f9ac0633d27e30343a7cd891bba3553e7",
+    "app/control_center/scripts/praycg_lab/ending/scoring.py": "60e8d204e0f817abe6fc8229314ac65423546305981e90664c91c3bc650eda0e",
+    "app/control_center/scripts/praycg_lab/ending/model.py": "3aff432982d8322a04e818dd338fa509a5eea4432113f493ff4568d7c3d624c1",
+    "app/control_center/scripts/praycg_lab/library.py": "57eccad21698ed3c40cc145164d8561524c0681a84be346f0ef65e8429e7bbfe",
+    "app/control_center/scripts/neurobench/catalog.py": "4c1c8873ca0992dc1de9c4dd0a29d045325179deec6d9802388415f9482b843f",
+    "app/control_center/scripts/neurobench/core.py": "1490f93c6b746c7b7387aca2feac02ec40e1b07abb456899c0ac6586e6f32c52",
+    "app/control_center/scripts/neurobench/presenter.py": "f090e6573db367b21f97527f3e29b91b8435fdb7fa345f729a8c5e3d8c18dfdc",
+    "app/control_center/scripts/neurobench/controls.py": "287267204a037f9624675a9bcdbab0e4acc6aca8ac6e4c2328e85b368a476e02",
+    "app/control_center/scripts/neurobench/decode.py": "a08d2bc21fd87f54fffd565276f570730bea127e624db4048256fea4c53f7d72",
+    "app/control_center/scripts/neurobench/exchange.py": "28e6cce0114fbd279b9bc9e548d54c5438fc535f22dacdbaf91af0656f85e2d6",
+    "app/tools/Gamma_Scalpel_v2_0/regional10.py": "055bd42deb5b4d6d28012c78a0c0e85ddb16bd5f8dd3cb1cb3ad1c54c586e954",
+    "app/tools/Gamma_Scalpel_v2_0/screen20.py": "bbe3a45c78900d7c4337f9c302cee12a9ba0241c6a597071172006af70c84a0d",
+    "app/tools/Gamma_Scalpel_v2_0/measured_reference.py": "ca62a9830591e62cb4deb3f28571a91f965b9459c3cfc7c33995f8626f695a51",
+    "app/tools/Gamma_Scalpel_v2_0/studio/position32.py": "4e06b231e5a6f64c990744a4a2162b27b1f4ceafe0f5d707616f3f39f9909e18",
+    "app/tools/Gamma_Scalpel_v2_0/studio/timing32.py": "cd37e5cfd52df4fb0d5671e1b09c551a1a3f82c21d8b60c9cd94888a3a03290f",
+    "app/tools/Gamma_Scalpel_v2_0/studio/assurance32.py": "e33956c083098a678474687cd700e2d62d52a58cc278bfc05177ab47b81211e9"
+  }
+}

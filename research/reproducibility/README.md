@@ -1,53 +1,35 @@
-# Reproducibility and replication
+# Reproducing a result
 
-## Research manuscripts • 19 December 2026
+Choose a [paper and edition](../publications/README.md) first. A GitHub tag can contain many projects. The two automatic source archives represent the repository at that tag. To repeat a particular result, use the files named below.
 
-[LabRecorder timestamps v0.4](https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.4-20261219/LabRecorder_Timestamps_v0_4.pdf) · [Gamma Scalpel screening v2.0](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-studies-20261219/Gamma_Scalpel_Screening_v2_0.pdf) · [Gamma Scalpel correction v0.2](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-studies-20261219/Gamma_Scalpel_Correction_v0_2.pdf)
+## What you can run
 
-[LabRecorder reproduction ZIP](https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.4-20261219/LabRecorder_Timestamps_v0_4_Reproducibility.zip) · [Release and checks](https://github.com/hbanks87/praycg-open/releases/tag/labrecorder-timestamps-v0.4-20261219) · [Gamma Scalpel release and verification files](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-studies-20261219)
+- **Timestamp recovery.** [Supplement S1](https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.5-20261224/S1_Recovery_limits.pdf) extends the [v0.4 replay kit](https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.4-20261219/LabRecorder_Timestamps_v0_4_Reproducibility.zip). Run `python research/reproducibility/check_examples.py` with Python 3.11 for the integer counterexample, the 12-row ambiguity counts and three-chunk observation checks. The script also checks a worked SMED-style index example and the NUPI overlap arithmetic.
+- **Timing and clocks.** The [timing guide](timing.md) separates the software writer, analysis smoothing, sample index and physical light sensor. The smoothing supplement proposes a new two-board experiment.
+- **Screening and correction.** The [December 19 companion](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-studies-20261219) covers screening 2.0 and correction 0.2. For the new movement and two-clock results, follow the scope of the respective 2.1 and 0.3 papers.
+- **Earlier studies.** The [December 15 collection](https://github.com/hbanks87/praycg-open/releases/tag/praycg-six-studies-20261215) covers its six named editions. Check the version before comparing to newer results. SMED and the burst study share motor imagery recordings. The correction comparisons reuse speech recordings.
+- **Behavioral and physiology papers.** The December 24 deposits present aggregate results. For a fresh analysis, obtain the named sources from their providers and preserve participant and stimulus grouping. The [source bibliography](../bibliography/README.md) gives the earlier method references.
 
-These are public research drafts. The December 19 revisions supersede the corresponding December 15 manuscripts. Earlier results reused in a revision count once.
+## Current materials by paper
 
-For LabRecorder, extract the ZIP and follow README.md. The offline run uses the preserved samples and original submitted clocks. It regenerates both figures and the sensitivity analysis. The [test record](https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.4-20261219/VERIFICATION.txt) lists the checks and scope. A separate live test uses the official Windows v1.19.0 application. The original historical executables are external dependencies for fresh acquisition.
+| Draft | Public coverage |
+| --- | --- |
+| [LabRecorder timestamps 0.5](https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.5-20261224/Timestamp_recovery_v0_5.pdf) | S1 and integer example. The v0.4 replay archive covers earlier work. |
+| [Timestamp smoothing 0.1](https://github.com/hbanks87/praycg-open/releases/download/timestamp-smoothing-v0.1-20261224/Timestamp_smoothing_v0_1.pdf) | Proposed bench protocol 1.0. Its new checks use simulations. |
+| [SMED timing 0.3](https://github.com/hbanks87/praycg-open/releases/download/smed-timing-v0.3-20261224/SMED_Timing_v0_3.pdf) | Event indexing guide and an illustrative example. Earlier tables belong to the December 15 companion. |
+| [Dual optical timing 0.3](https://github.com/hbanks87/praycg-open/releases/download/dual-optical-timing-v0.3-20261224/Dual_Optical_v0_3.pdf) | Relative timing table and separate marker-to-light protocol. |
+| [Burst morphology 0.5](https://github.com/hbanks87/praycg-open/releases/download/burst-morphology-v0.5-20261224/Burst_Morphology_v0_5.pdf) | Counterexample in the paper. The December 15 companion covers an earlier edition. |
+| [Gamma Scalpel screening 2.1](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-screening-v2.1-20261224/Gamma_Scalpel_Screening_v2_1.pdf) | The December 19 companion covers v2.0. |
+| [Gamma Scalpel correction 0.3](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-correction-v0.3-20261224/Gamma_Correction_v0_3.pdf) | The December 19 companion covers v0.2. |
+| [MRED 0.6](https://github.com/hbanks87/praycg-open/releases/download/mred-research-v0.6-20261224/MRED_v0_6.pdf) | Aggregate results and pilot design. Use the original data provider for reanalysis. |
+| [NUPI 24 Dec 2026](https://github.com/hbanks87/praycg-open/releases/download/nupi-window-stability-20261224/NUPI_Window_Stability_20261224.pdf) | Four external datasets. Aggregate overlap example in the timing guide. |
+| [CET-R 0.5](https://github.com/hbanks87/praycg-open/releases/download/cetr-research-v0.5-20261224/CET_R_v0_5.pdf) | Separate synthetic calibration example linked from the study guide. |
+| [API-A 0.4](https://github.com/hbanks87/praycg-open/releases/download/api-a-research-v0.4-20261224/API_A_v0_4.pdf) | Aggregate estimates with matched comparators. |
+| [Action or relationship 0.2](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/04_Action_or_Relationship_v0_2.pdf) | Original paper and update pages in the 11.16.0 deposit. |
 
-The check scripts verify hashes, aggregate calculations and figure inputs. The LabRecorder work includes an independent decode of synthetic captures. The Gamma Scalpel work includes independent signal calculations on the phantom and checks of human selection and correction results. Neither archive includes participant recordings or constitutes independent laboratory replication.
+### Historical companions
 
-## Previous manuscripts • 15 December 2026
-
-[Six research manuscripts](https://github.com/hbanks87/praycg-open/releases/tag/praycg-six-studies-20261215) cover SMED, LabRecorder, burst timing, two Gamma Scalpel studies and MRED. These public drafts include failed tests and unresolved questions.
-
-[Editable manuscripts, source tables and reproducibility checks](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/Six_Studies_Companion_20261215.zip) · [SHA-256 checksums](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/SHA256SUMS.txt)
-
-Run check.py and check_updates.py in an extracted copy. Read REPLICATION.md for the inputs needed by each additional analysis. Several checks begin at aggregate tables or study exports. Recreating figures is distinct from independently reconstructing the underlying recordings.
-
-The two Gamma Scalpel papers supersede the combined v1.8 draft. Screening asks which windows survive selection. Correction asks which detections survive processing of a fixed selection. The correction experiments repeatedly use eight speech recordings. The burst study and SMED timing study also share motor imagery data. Reused observations count once.
-
-## Earlier five manuscripts • 15 December 2026
-
-[Editable papers, figure tables, code and checks](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/Five_Studies_Companion_20261215.zip) · [SHA-256 checksums](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/SHA256SUMS.txt)
-
-Extract the named companion and run `python -B check.py` with Python 3.11 or later. The checks cover reported aggregates and selected calculations. Original recordings are held by their custodians. The XDF example checks the encoding pattern. Independent timing evidence is needed for a historical diagnosis. The comparison of peak order with covariance includes full and matched windows.
-
-[Gamma Scalpel methods v1.8](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/Gamma_Scalpel_Methods_v1_8.pdf) · [MRED v0.4](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/MRED_Relationship_Recognition_v0_4.pdf) · [SMED timing v0.1](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/SMED_Timing_v0_1.pdf) · [LabRecorder timestamps v0.1](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/LabRecorder_Timestamps_v0_1.pdf) · [Burst morphology v0.3](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/Burst_Morphology_v0_3.pdf)
-
-## Earlier checks from the Workbench 11.16.0 release
-
-[Gamma Scalpel methods v1.7](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/Gamma_Scalpel_Methods_v1_7.pdf), [CET-R v0.4](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/CETR_Research_Paper_v0_4.pdf), [MRED v0.3 · When the Wrong Connection Persists Within a Session](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/MRED_Relationship_Recognition_v0_3.pdf) and the optical timing, burst morphology and film EEG papers share the [aggregate tables and checks](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/Research_Evidence_20261215.zip). Extract the ZIP and run python check_tables.py with Python 3.10 or later. It checks the included file digests, selected reported numbers, paired simulation outcomes and film contrasts. It does not refit models or reconstruct raw recordings. [API-A v0.3](https://github.com/hbanks87/praycg-open/releases/tag/api-a-research-v0.3-20261215) carries its own evidence limits.
-
-## Earlier methods packages
-
-| Deposit | Inputs and first command | What the public check establishes |
-| --- | --- | --- |
-| [Gamma Scalpel v1.6](../studies/gamma-scalpel/README.md) | Extract the publication ZIP. Run `python verify_publication.py`, then `python manuscript_source/derive.py` in a copy. | Checks the listed files and rebuilds Table 9 and Figure 9 data. The v1.5 release retains the earlier archives. |
-| [CET-R v0.3](../studies/cetr/README.md) | Extract the publication ZIP. Run `python verify_publication.py`, then `python manuscript_source/derive.py` in a copy. | Checks the listed files and rebuilds Tables 2 and 3 using the degraded-speech exports. Source recordings and fitted arrays remain separate. |
-| [API-A v0.2](../studies/api-a/README.md) | Extract the publication ZIP. Run `python verify_publication.py`, then `python manuscript_source/derive.py` in a copy. | Checks the listed files and reconstructs Table 4 from held-out predictions. The POPANE checks address measurement eligibility only. |
-
-Use each release's `SHA256SUMS.txt` before extraction and retain the verifier's output, environment and any deviations. These deposits are evidence packages, not turnkey data installers or independent replications. Later study-page summaries do not expand an older package's contents.
-
-
-This hub catalogs artifact-bearing synthetic reproduction kits, the NUPI reanalysis companion and human replication plans in PRAYCG's public research tree. Other analysis definitions are indexed under [measures](../measures/README.md) and [protocols](../protocols/README.md). A runnable script, an internal replay and an independent replication establish different things. This index does not rerun the analyses or change the status of their original evidence.
-
-[Research entrance](../README.md) · [Studies](../studies/README.md) · [Opto-PING](../optoping/README.md) · [Opto-PING research](../../docs/README.md) · [Workbench development](../../workbench/development/README.md)
+The [four-study archive](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/Four_Studies_Public_Companion_20261212.zip) and [December 15 collection](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/Six_Studies_Companion_20261215.zip) document earlier analyses. The [Gamma Scalpel v1.6 supplement](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-methods-v1.6-20261211/Gamma_Scalpel_Supplementary_Information_v1_6.pdf) predates the separate screening and correction papers. Check the [changes to earlier supplements](../../PRIVACY.md) before using a saved download.
 
 ## November runnable examples
 

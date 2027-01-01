@@ -1,6 +1,10 @@
 # Release history
 
-**[Current public release, Public Alpha 12.0.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A12.0.0)**. Use the named Workbench ZIP and matching checksum. The [installation guide](../../workbench/docs/installation.md) covers manual installation and the signed companion required by Settings → Updates.
+**[Current public release, Public Alpha 12.1.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A12.1.0)**. Use the named Workbench ZIP and matching checksum. The [installation guide](../../workbench/docs/installation.md) covers manual installation and the signed companion required by Settings → Updates.
+
+## Public Workbench · 1 January 2027
+
+[12.1.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A12.1.0) brings the guided studies into Protocol Atlas and includes offline setup. [Changes](../../workbench/CHANGELOG.md) · [Test record](../../workbench/docs/validation.md) · [Research publications](../../research/publications/README.md)
 
 ## Public Workbench · 29 December 2026
 
@@ -14,30 +18,15 @@
 
 [Public Alpha 11.17.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.17.0) adds the Study record window, dual optical review, gamma screening checks and delayed-visit records. [Features](../../workbench/docs/features.md) · [Workflow](../../workbench/docs/workflow.md) · [Changelog](../../workbench/CHANGELOG.md)
 
-## Research manuscripts • 19 December 2026
+## Research papers
 
-[LabRecorder timestamps v0.4](https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.4-20261219/LabRecorder_Timestamps_v0_4.pdf) · [Gamma Scalpel screening v2.0](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-studies-20261219/Gamma_Scalpel_Screening_v2_0.pdf) · [Gamma Scalpel correction v0.2](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-studies-20261219/Gamma_Scalpel_Correction_v0_2.pdf)
-
-[LabRecorder reproduction ZIP](https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.4-20261219/LabRecorder_Timestamps_v0_4_Reproducibility.zip) · [Release and checks](https://github.com/hbanks87/praycg-open/releases/tag/labrecorder-timestamps-v0.4-20261219) · [Gamma Scalpel release and verification files](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-studies-20261219)
-
-LabRecorder v0.4 adds the replayable masked challenge, released-binary checks, false-support tests and archive-field evidence. The [v0.3 report](https://github.com/hbanks87/praycg-open/releases/tag/labrecorder-timestamps-v0.3-20261219) preserves the earlier analysis of ERP import settings.
-
-These are public research drafts. The December 19 revisions supersede the corresponding December 15 manuscripts. Earlier results reused in a revision count once.
-
-## Previous manuscripts • 15 December 2026
-
-[Six research manuscripts](https://github.com/hbanks87/praycg-open/releases/tag/praycg-six-studies-20261215) cover SMED, LabRecorder, burst timing, two Gamma Scalpel studies and MRED. These public drafts include failed tests and unresolved questions.
-
-[Editable manuscripts, source tables and reproducibility checks](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/Six_Studies_Companion_20261215.zip) · [SHA-256 checksums](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/SHA256SUMS.txt)
-
-## Earlier research release • 15 December 2026
-
-[Five research manuscripts](https://github.com/hbanks87/praycg-open/releases/tag/praycg-five-studies-20261215) includes first drafts on SMED timing and LabRecorder timestamps, plus revisions to burst morphology, Gamma Scalpel and MRED. [Editable papers, figure tables, code and checks](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/Five_Studies_Companion_20261215.zip) · [SHA-256 checksums](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/SHA256SUMS.txt)
+[Current editions and supplements](../../research/publications/README.md) · [Materials by version](../../research/reproducibility/README.md)
 
 ## Public releases and exact documentation
 
 | Release | Main change | Preserved documents |
 | --- | --- | --- |
+| [Public 12.1.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A12.1.0) | Unified Protocol Atlas and offline setup | [Workflow](../../workbench/docs/workflow.md) · [Verification](../../workbench/docs/validation.md) |
 | [Public 12.0.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A12.0.0) | Benchmarks, gamma comparisons and compact US2 | [Workflow](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/WORKFLOW.md) · [Verification](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/BUILD_REPORT.md) · [Credits](../attribution/alpha-12.0.0/README.md) |
 | [Public 11.18.2](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.18.2) | Workbench setup, local package review and LabRecorder 1.19.0 | [Workflow](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.18.2/INSTALL_WORKFLOW.md) · [Validation](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.18.2/BUILD_REPORT.md) · [Credits](../attribution/alpha-11.18.2/README.md) |
 | [Public 11.17.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.17.0) | Reconnect recordings, check saved results and audit event and visit support | [Workflow](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.17.0/INSTALL_WORKFLOW.md) · [Validation](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.17.0/BUILD_REPORT.md) · [Credits](../attribution/alpha-11.17.0/README.md) |
@@ -63,9 +52,17 @@ This is a selected reading index. [All GitHub releases](https://github.com/hbank
 
 ## Research releases
 
+### 24 December 2026
+
+[Eleven research releases](../../research/publications/README.md) include eleven primary PDFs, the LabRecorder recovery supplement and the smoothing bench protocol. Each paper has its own tag. The [reproduction guide](../../research/reproducibility/README.md) identifies the earlier companions.
+
+### 19 December 2026
+
+[LabRecorder v0.4 replay kit](https://github.com/hbanks87/praycg-open/releases/tag/labrecorder-timestamps-v0.4-20261219) · [Gamma Scalpel screening 2.0 and correction 0.2](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-studies-20261219)
+
 ### 15 December 2026
 
-The [seven-paper collection](https://github.com/hbanks87/praycg-open/blob/main/research/studies/README.md) includes revised Gamma Scalpel, CET-R, MRED, optical timing, burst morphology and film EEG drafts. The [aggregate tables and checks](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/Research_Evidence_20261215.zip) support the new analyses. [API-A v0.3](https://github.com/hbanks87/praycg-open/releases/tag/api-a-research-v0.3-20261215) is unchanged from the separate release.
+The [seven-paper collection](https://github.com/hbanks87/praycg-open/blob/PRAYCG_Workbench_Public_A11.16.0/research/studies/README.md) includes revised Gamma Scalpel, CET-R, MRED, optical timing, burst morphology and film EEG drafts. The [aggregate tables and checks](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/Research_Evidence_20261215.zip) support the new analyses. [API-A v0.3](https://github.com/hbanks87/praycg-open/releases/tag/api-a-research-v0.3-20261215) is unchanged from the separate release.
 
 ### 12 December 2026
 

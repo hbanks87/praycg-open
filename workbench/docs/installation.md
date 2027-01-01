@@ -1,23 +1,23 @@
 # Installation and first launch
 
-## Public Alpha 12.0.0
+## Public Alpha 12.1.0
 
-Use native Windows Python 3.11 with Tcl/Tk. Keep your studies, settings and any shared Zuna folder outside the application directory. Finish recordings and analysis jobs before changing versions. Keep the previous installation until you have checked the new one.
+Use Windows x64. The ZIP includes Python 3.11 with Tcl/Tk. Finish recording and analysis before changing versions. Keep your settings, study folders, shared Zuna setup and previous installation in place while you check the new copy.
 
 **Choose your route.** Use the named ZIP below for a new PC. If you already use a Public build with the signed updater, go to [Update an existing Public installation](#update-an-existing-public-installation). You can try the new examples without a headset, film collection, API key or reconstruction environment.
 
 ### New installation
 
-1. Download [`PRAYCG_Workbench_Public_Alpha_12_0_0.zip`](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/PRAYCG_Workbench_Public_Alpha_12_0_0.zip) and the [SHA-256 checksum](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/PRAYCG_Workbench_Public_Alpha_12_0_0.zip.sha256). Choose the named application ZIP under release assets. GitHub’s automatic source archives contain the repository snapshot.
+1. Download [`PRAYCG_Workbench_Public_Alpha_12_1_0.zip`](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.1.0/PRAYCG_Workbench_Public_Alpha_12_1_0.zip) and the [SHA-256 checksum](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.1.0/PRAYCG_Workbench_Public_Alpha_12_1_0.zip.sha256). Choose the named application ZIP under release assets. GitHub’s automatic source archives contain the repository snapshot.
 2. In PowerShell, open the download folder and check the ZIP.
 
    ```powershell
-   Get-FileHash -Algorithm SHA256 .\PRAYCG_Workbench_Public_Alpha_12_0_0.zip
+   Get-FileHash -Algorithm SHA256 .\PRAYCG_Workbench_Public_Alpha_12_1_0.zip
    ```
 
-   Expected size is **51,444,739 bytes**. The SHA-256 value should match `41d37eb5947abe4b358d6d5903ded3073e74548a1c49dd0c03fe55d52a1ae537`. Letter case is immaterial. If the value differs, stop and download again.
-3. Extract the complete archive to a new writable local folder. Open the extracted `PRAYCG_Workbench_Public_Alpha_12_0_0` folder. Leave earlier versions separate.
-4. Open **INSTALL.bat**. Leave **Workbench** selected and click **Install selected**. This includes LabRecorder 1.19.0. Allow time and network access for dependency installation. Check the installer output for failures in the main application, monitor or connectors before continuing.
+   Expected size is **169,848,666 bytes**. The SHA-256 value should match `2b394ec0f52eef7295f86b0b7501b588daecd7e5a763e54f3c0545f454061529`. Letter case is immaterial. If the value differs, stop and download again.
+3. Extract the complete archive to a new writable local folder. Open the extracted `PRAYCG_Workbench_Public_Alpha_12_1_0` folder. Leave earlier versions separate.
+4. Open **INSTALL.bat** and choose **Offline study tools only** for the guided tour or **Workbench** for full setup, including Live Monitor, connectors and LabRecorder 1.19.0. Click **Install selected**. Full setup downloads dependencies. Some equipment requires its own driver or vendor software.
 5. Close setup and open **START_PRAYCG.bat**. Confirm the version, selected workspace, recording destination and external application paths before opening a study.
 
 The recorder setup accepts an existing verified 1.19.0 installation. If a recorder download is unavailable, place the original [upstream Windows ZIP](https://github.com/labstreaminglayer/App-LabRecorder/releases/download/v1.19.0/LabRecorder-1.19.0-Win_x86_64.zip) beside **INSTALL** and retry. Keep any unverified copy for review. Other dependencies can require network access. Follow the [off-body bench guide](cerelog-bench.md) before using the joint recorder.
@@ -26,19 +26,19 @@ The recorder setup accepts an existing verified 1.19.0 installation. If a record
 
 Open **Settings → Updates → Check for updates**. Review the offered Public version, choose **Download & prepare update**, then **Update and restart** when no jobs are active. Verify the workspace and paths after restart. The updater also offers **Restore previous version**.
 
-For a local update, save the [signed update file](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/PRAYCG_Workbench_Public_Alpha_12_0_0.zip.update.json) beside the matching ZIP with both filenames unchanged. Choose **Import signed update ZIP** and select the ZIP. The checksum alone cannot authorize an update. If verification fails, keep the existing installation and consult [troubleshooting](troubleshooting.md).
+For a local update, save the [signed update file](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.1.0/PRAYCG_Workbench_Public_Alpha_12_1_0.zip.update.json) beside the matching ZIP with both filenames unchanged. Choose **Import signed update ZIP** and select the ZIP. The checksum alone cannot authorize an update. If verification fails, keep the existing installation and consult [troubleshooting](troubleshooting.md).
 
 **Compact Cerelog users** should keep the prior installation with its plans and review a fresh profile before recording. The compact live connector expects `CERELOG_V1_EMG3_EOG2_ALS1_1K_US2`. The installer leaves firmware alone. The [US2 firmware kit](../../hardware/cerelog-emg-als/compact-us2/README.md) is separate. See [two-board checks](cerelog-bench.md).
 
 ### First check without equipment
 
-For a quick check, open **Choose Protocol → Neuroscience benchmarks**, select **Visual P3b · delayed response** and choose **Demo → View report**. Confirm the result says it came from a simulation. [Continue with the benchmark guide](benchmarks.md).
+Select **Protocol Atlas → Guided tour**. Reopen both attempts in **Saved studies**. Look for the injected P3 effect in the first result and insufficient support in the flat control. [Explore guided studies](benchmarks.md).
 
 After installing the Workbench, reopen **INSTALL**, select **Create synthetic example** and choose a writable parent folder. Read `START_HERE.txt`, then inspect both generated runs in Analysis Forge. Look for the known 10 Hz component and the explicit unavailable estimate on the shorter run. For a display test, open **Live Monitor & Offline Replay → EMG Monitor → Synthetic demo** and zoom into the 20 ms burst.
 
 ### Optional components
 
-Reopen **INSTALL** to select the [seven-film collection or original Lantern Bridge](../../examples/stimulus-masters/README.md). The installer uses pinned sources. The release includes matching downloads. Review each film’s terms and complete stimulus preparation before use. Zuna, additional signal tools and event validation are separate choices in setup. Retain an existing shared Zuna installation and confirm its path before considering a new install.
+Reopen **INSTALL** to select the [seven-film collection or original Lantern Bridge](../../examples/stimulus-masters/README.md). The installer uses pinned sources. The linked catalog retains the original companion downloads. Review each film’s terms and complete stimulus preparation before use. Zuna, additional signal tools and event validation are separate choices in setup. Retain an existing shared Zuna installation and confirm its path before considering a new install.
 
 [Features](features.md) · [Study workflow](workflow.md) · [Hardware and recording](hardware-support.md) · [Troubleshooting](troubleshooting.md) · [Release history](../../docs/release-history/README.md)
 

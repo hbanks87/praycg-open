@@ -1,6 +1,10 @@
 # API-A: fixed cardiac composite and independent outcomes
 
-## Research paper v0.3 | 15 December 2026
+## Forecasting the next game
+
+[API-A 0.4](../../publications/README.md#api-a) · The index improved on a simpler training-selected rival by 0.062%, far short of the 5% target. The interval ranged from −0.132% to +0.256% across 1,307 forecasts for 272 players. Discriminating activities and predicting performance are different tests.
+
+## Earlier paper v0.3 | 15 December 2026
 
 [API-A v0.3](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/API_A_Research_Paper_v0_3.pdf). The fixed cardiac score showed a repeatable pattern during development. General predictive advantage and an interpretation as autonomic availability remain unestablished.
 

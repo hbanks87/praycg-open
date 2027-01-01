@@ -1,5 +1,7 @@
 # Cue-locked prediction and CET-R
 
+The speech signal still predicted residual activity. [CET-R · 24 December study](../../publications/README.md#cet-r)
+
 CET-R models how much measured EEG can be predicted from specified stimulus features using a declared calibration and held-out evaluation. The remaining activity is residual to that fitted sensory model.
 
 Paper v0.3 includes the original audiobook benchmark through analysis v0.6, with 19 people and 374 recordings. Its highest mean predictive skill is 0.23411% error reduction. Residual probes still detect acoustic information, and participant-specific penalty selection did not improve the benchmark. These results have not established dependable sensory subtraction across the movie recordings.

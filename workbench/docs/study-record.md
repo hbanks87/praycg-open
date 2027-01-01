@@ -1,5 +1,7 @@
 # Study record and evidence review
 
+For a guided task, open **Protocol Atlas → Saved studies** and select an attempt. **Find matched XDF** checks marker identity. For a full analysis, follow the recording and plan below.
+
 ## Reopen the right run
 
 In Analysis Forge, select a run, then open **Study record**. Use **Compare files** to inspect recordings in a folder and explicitly choose one. **Inspect streams** lists stream names, rates and sample counts. Selecting a file prepares a fresh review. Existing locks and earlier files retain their identity.

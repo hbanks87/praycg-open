@@ -1,6 +1,6 @@
 # Hardware and recording support
 
-Use the [current Workbench hardware workflow](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/CERELOG_DGA_WORKFLOW.md) for compact capture and the [hardware index](../../hardware/README.md) for firmware, notices and device-specific records. The [11.9 integration guide](releases/alpha-11.9.2/package/INTEGRATION_11_9.md) documents the earlier review routes.
+Use the [current Workbench hardware workflow](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.1.0/CERELOG_DGA_WORKFLOW.md) for compact capture and the [hardware index](../../hardware/README.md) for firmware, notices and device-specific records. The [11.9 integration guide](releases/alpha-11.9.2/package/INTEGRATION_11_9.md) documents the earlier review routes.
 
 ## LabRecorder 1.19.0
 
@@ -12,7 +12,7 @@ The compact live connector requires [US2 firmware](../../hardware/cerelog-emg-al
 
 Atlas separates **can record this task** from **supports its intended endpoint**. Select the actual hardware and task, then inspect required channels, source identity, units, clocks, recording ownership and output destinations. Exploratory recording does not supply missing task-critical streams or timing evidence.
 
-Select every required actual outlet in LabRecorder before starting the protocol. A connected but unrecorded sensor cannot be recovered later. For an external-publisher profile, a changed outlet UID or descriptor requires a newly built and reviewed profile and a new Equipment Session. The [retained external-profile workflow](releases/alpha-10.2.1/WORKFLOW_ALPHA_10_2_1.md) explains why a same-name replacement cannot satisfy the old lock.
+Select every required actual outlet in LabRecorder before starting the protocol. Check the saved recording for every expected sensor. For an external-publisher profile, a changed outlet UID or descriptor requires a newly built and reviewed profile and a new Equipment Session. The [retained external-profile workflow](releases/alpha-10.2.1/WORKFLOW_ALPHA_10_2_1.md) explains why a same-name replacement cannot satisfy the old lock.
 
 | Recorded source | What it can support | Boundary to retain |
 | --- | --- | --- |
@@ -53,7 +53,7 @@ In [Study record](study-record.md), inspect local gaps, missing or duplicate cod
 
 ## Review the recording
 
-Check source/channel identity, units, participant metadata, timing, gaps and coverage before interpreting results. A completed recording or software worker does not establish that every endpoint is estimable. See [analysis and interpretation](analysis.md) and the [Signal Review guide](releases/alpha-11.9.2/package/SIGNAL_REVIEW_GUIDE.md).
+Check source/channel identity, units, participant metadata, timing, gaps and coverage before interpreting results. Check input support for each endpoint in Results. See [analysis and interpretation](analysis.md) and the [Signal Review guide](releases/alpha-11.9.2/package/SIGNAL_REVIEW_GUIDE.md).
 
 For construction and original hardware records, use the [hardware index](../../hardware/README.md), including the [five-EMG/two-EOG/ALS project](../../hardware/cerelog-emg-als/2%20EOG%20%2B%205%20EMG%20%2B%20ALS-PT19/README.md).
 

@@ -1,6 +1,6 @@
 # Research protocols
 
-The preserved documents describe three named protocol families. Protocol versions and software release numbers refer to different records; use the selected protocol's own specification alongside the [Workbench workflow](../../workbench/docs/workflow.md).
+Start with the [supervised study visits and standalone pilots](pilots.md) for text experiments. For film studies, choose a design below and follow the [Workbench workflow](../../workbench/docs/workflow.md).
 
 [Research entrance](../README.md) · [Theory](../theory/README.md) · [Measures](../measures/README.md)
 
@@ -10,7 +10,7 @@ The preserved documents describe three named protocol families. Protocol version
 | PRAYCG4 v4.0 | Adds a shot-order structural control | [PRAYCG4](praycg4/README.md) |
 | Semantic Meaning Gradient v1.0 | Compares degrees of meaningful stimulus content and analytic override | [Semantic Meaning Gradient](semantic-meaning-gradient/README.md) |
 
-## November development pilots
+## Reading studies
 
 | Pilot | Design | Guide |
 | --- | --- | --- |
@@ -25,4 +25,4 @@ The preserved documents describe three named protocol families. Protocol version
 - [Runner v2.0 notes](originals/runner-v2-0/), [runner v1.8B notes](originals/runner-v1-8b/), and [MediaPrep v1.8 notes](originals/media-prep-v1-8/) retain version-specific operational details.
 - [Templates and quality checks](resources/README.md) provide the preserved supporting materials.
 
-Differences between conditions require consideration of order, familiarity, gaze, respiration, timing, sensory drive, and artifacts. Read the [ethics and claim boundaries](../ethics-and-claim-boundaries/README.md) before planning participant work. This navigation does not amend protocols or prescribe a new analysis plan.
+Differences between conditions require consideration of order, familiarity, gaze, respiration, timing, sensory drive, and artifacts. Read the [ethics and claim boundaries](../ethics-and-claim-boundaries/README.md) before planning participant work.

@@ -1,6 +1,10 @@
 # CET-R: sensory calibration, timing and interpretation
 
-## Current research paper v0.4 | 15 December 2026
+## What remains after predicting sound?
+
+[CET-R 0.5](../../publications/README.md#cet-r) · The best mean error reduction was 0.23411% in continuous speech. Acoustic features still predicted residual activity. The continuous-speech comparison covered 374 recordings from 19 people. In the separate degraded-speech comparison all six adjusted intervals included zero.
+
+## Earlier paper v0.4 | 15 December 2026
 
 [CET-R v0.4](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/CETR_Research_Paper_v0_4.pdf). Viewers who correctly anticipated the original action more often remembered a changed ending one week later. Adding neural measurements produced small, uncertain gains across separate studies.
 

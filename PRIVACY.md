@@ -16,4 +16,8 @@ The examples in some older distributions contained participant material. Older G
 
 Check the intended public contents and every nested archive. Prefer synthetic fixtures for software tests. Review small groups and single-participant summaries for possible inference by subtraction or linkage to earlier reports. Check participant permission, third-party rights and attribution separately.
 
-For a privacy concern, contact the maintainer using the contact information in [CITATION.cff](CITATION.cff). Identify the page or release privately. Please do not post sensitive information in a public issue.
+## Report a possible exposure
+
+If a repository file or release appears to expose private data, [report it privately to the maintainer](https://github.com/hbanks87/praycg-open/security/advisories/new). Sign in to GitHub and identify the page or release and filename. A short description is enough. Please leave out the sensitive contents, raw files and participant identifiers.
+
+[Study package review](data/PRIVACY.md) · [Verification](data/VERIFICATION.md)

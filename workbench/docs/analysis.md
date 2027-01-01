@@ -1,8 +1,8 @@
 # Analyze a recording and interpret results
 
-For an existing XDF, start with [the study workflow](workflow.md#analyze-and-review). For a benchmark run, [attach its recording](benchmarks.md#record-and-score-a-pilot) using the marker identity saved at presentation. For regional comparisons use [Gamma Scalpel 3.2](gamma-scalpel.md).
+For an existing XDF, start with [the study workflow](workflow.md#analyze-and-review). For a guided run, [attach its recording](benchmarks.md#record-and-score-a-pilot) using the marker identity saved at presentation. For regional comparisons use [Gamma Scalpel 3.2](gamma-scalpel.md).
 
-In Public 12.0.0, open **Analysis Forge → Results → Evidence and comparisons** to review a saved research record. Use [the review guide](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/RESEARCH_REVIEW.md) for supported formats, timing diagnostics, response records and interpretation limits. These read-only checks preserve the original analysis.
+In Public 12.1.0, open **Analysis Forge → Results → Evidence and comparisons** to review a saved research record. Use [the review guide](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.1.0/RESEARCH_REVIEW.md) for supported formats, timing diagnostics, response records and interpretation limits. These read-only checks preserve the original analysis.
 
 Analysis Forge records the selected source, method version and usable support for each result. For an endpoint marked unavailable, inspect its prerequisites and coverage before comparing conditions. The [11.13 endpoint map](../../research/algorithms/public-alpha-11-13.md) explains how to interpret partial support. The [11.9.2 workspace guide](releases/alpha-11.9.2/package/GUIDED_WORKSPACE_11_8.md) preserves earlier workflow details.
 
@@ -15,9 +15,9 @@ For timing claims, check support on both sides of the event and compare the same
 ## Run and inspect an analysis
 
 1. In **PRAYCG AI Assistant → Analyze a recording**, choose **Open recording…**. Confirm the exact recording/run, selected streams, channel labels, units and participant metadata. The [synthetic example](workflow.md#start-with-a-synthetic-example) is a way to learn this path without hardware.
-2. Choose **Run recommended analyses**, or **Choose modules…** for custom work. Required QC runs first when needed. If the plan is **READY BUT NOT RUN**, choose **Run pending analyses**. Local numerical analysis does not contact an AI provider.
+2. Choose **Run recommended analyses**, or **Choose modules…** for custom work. Required QC runs first when needed. If the plan is **READY BUT NOT RUN**, choose **Run pending analyses**. Numerical analysis runs locally.
 3. Choose **View latest report**. **Individual module reports**, **Open selected report** and **Advanced details… → Create / view local numerical summary** expose saved evidence.
-4. Read coverage and omissions alongside results. Distinguish included results, failed attempts, unavailable endpoints and skipped dependencies. Select prior results explicitly when reviewing an older run; do not treat an empty current run as evidence that an earlier run completed it.
+4. Read coverage and omissions alongside results. Distinguish included results, failed attempts, unavailable endpoints and skipped dependencies. Use the run selector to open an earlier result.
 
 Preserve historical results and plans. Recalculation creates a separate derivative; changing identifiers or hashes to force a historical result into a current pairing destroys the evidence the viewer is checking.
 
@@ -28,11 +28,11 @@ Preserve historical results and plans. Recalculation creates a separate derivati
 | Recorded measurement | Values observed from an identified recording in declared units; acquisition quality still matters. |
 | Calculated estimate | A result calculated from identified data using a stated method and support. |
 | Exploratory construct | An interpretation, reconstruction, simulation or research construct; not a directly measured mental state. |
-| Unclassified | No reviewed mapping is registered. Do not infer measurement status or established validity. |
-| NOT_ESTIMABLE / unavailable | The stated prerequisites or support were not met. Read the reason; absence is not a zero value. |
+| Unclassified | Check the source and method before interpreting this result. |
+| NOT_ESTIMABLE / unavailable | The stated prerequisites or support were not met. Read the reason and leave the estimate missing. |
 | Worker completed | The software task finished. Check which endpoints were actually available and which attempts failed or were skipped. |
 
-Classification does not validate an endpoint. Four-channel Athena is not a full-montage CAI/SID recording. Measured respiration and cardiac support are checked separately; one can be available while the other is unavailable. Missing autonomic position remains missing. See [hardware and recording support](hardware-support.md) for measured-source boundaries.
+The full-montage CAI/SID endpoint requires more channels than Athena records. Measured respiration and cardiac support are checked separately; one can be available while the other is unavailable. Missing autonomic position remains missing. See [hardware and recording support](hardware-support.md) for measured-source boundaries.
 
 ## Open figures and paired processing results
 
@@ -58,8 +58,8 @@ Use **Signal Quality & Cleaning Review** for reviewable processing candidates. I
 
 ## Explain or share the result
 
-AI explanation requires its separate provider configuration and explicit authorization. Provider failure does not invalidate or replace the local numerical reports. Review the evidence and omissions directly.
+AI explanation requires its separate provider configuration and explicit authorization. The numerical reports stay available if the provider fails. Review the evidence and omissions directly.
 
-Research Exchange can export a Research Bundle or a local browser inspection copy. The browser copy verifies the archive/ledger and contains bounded previews; it is not analysis replay, automatic anonymization or upload. Choose an unused HTML filename in a writable folder. Review identifiers, private paths, consent and rights before sharing. The [11.9.2 export reference](releases/alpha-11.9.2/package/GUIDED_WORKSPACE_11_8.md#7-export-a-local-browser-inspection-copy) records the exact limits.
+Research Exchange can export a Research Bundle or a local browser inspection copy. The browser copy checks the archive and ledger and displays limited previews. Review privacy separately before sharing. Choose an unused HTML filename in a writable folder. Review identifiers, private paths, consent and rights before sharing. The [11.9.2 export reference](releases/alpha-11.9.2/package/GUIDED_WORKSPACE_11_8.md#7-export-a-local-browser-inspection-copy) records the exact limits.
 
 [Workbench home](../README.md) · [Study workflow](workflow.md) · [Hardware](hardware-support.md) · [Troubleshooting](troubleshooting.md)

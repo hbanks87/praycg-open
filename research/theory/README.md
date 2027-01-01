@@ -1,27 +1,25 @@
 # Theory
 
-PRAYCG asks how prior context changes what a person recognizes in an experience, what it means to them and what they carry away. These topic areas trace each question through its definitions, measurements, research findings and available reproduction material.
+A story can change your mind, settle an old question or feel deeply familiar without changing what you believe. PRAYCG asks how to tell those experiences apart.
 
-| Topic | Development chat |
+[Master Theory v3.1 · reading edition](master/README.md) · [What changed](master/CHANGES.md) · [Results that changed the next experiment](master/EVIDENCE.md)
+
+| Topic | Testable question |
 | --- | --- |
-| [TSP, MeaningGamma and TaskGamma](tsp-gamma/README.md) | Start a TSP review |
-| [MRED and meaningful recognition](mred/README.md) | MRED review |
-| [Narrative Immersion Proxy](nip/README.md) | Start NIP review |
-| [CAI, SID and Micro Handoff](cai-sid-micro/README.md) | Start CAI/SID/Micro handoff review |
-| [After-states and Endogenous Echo Translation](eet/README.md) | Start EET review |
-| [Narrative Update Polarity and physiological cost](nupi/README.md) | Start a NUPI review |
-| [Autonomic availability and API-A](api-a/README.md) | API-A |
-| [Reception and extraction profiles](reception-extraction/README.md) | Thermodynamic Theft Index review |
-| [Decoder Gate and the reading pilot](decoder-gate/README.md) | DGA |
-| [Topo-OSM and human reciprocal-state models](topo-osm/README.md) | Review OptoPING Reproducibility |
-| [Fractal Presence and persistence duration](fractal-presence/README.md) | Review fractal presence equation |
-| [Narrative Absorption State Transition](nast/README.md) | Start NAST review |
-| [Cue-locked prediction and CET-R](cetr/README.md) | CET-R |
-| [Gamma Scalpel and artifact screening](gamma-scalpel/README.md) | Gamma Scalpel |
-
-Updated 9 December 2026. Topic pages retain dated earlier findings and add completed developments through 8 December where available. A later review is not automatically a new public reproduction package or a shipped algorithm. Each study's independent outcome, timing, signal support and comparator determine the claim it can test.
-
-Read the [Contact anchor provenance correction](../studies/contact-pilot/PROVENANCE_CORRECTION_2026_12_06.md) with the historical Contact and Field of Dreams interpretations. Original definitions and source reports remain unchanged. The current public papers are indexed under [studies](../studies/README.md).
+| [TSP, MeaningGamma and TaskGamma](tsp-gamma/README.md) | Can a regional contrast survive eye, muscle and task controls? |
+| [MRED and meaningful recognition](mred/README.md) | Does recognizing a relationship predict how it gets used? |
+| [Narrative Immersion Proxy](nip/README.md) | What does a sense of closeness add beyond attention? |
+| [CAI, SID and Micro Handoff](cai-sid-micro/README.md) | Can a lag score distinguish the order of two peaks? |
+| [After-states and Endogenous Echo Translation](eet/README.md) | Does a response continue into the quiet interval? |
+| [Narrative Update Polarity and physiological cost](nupi/README.md) | Who still meets the rule when the analysis window moves? |
+| [Autonomic availability and API-A](api-a/README.md) | Can the signal predict a future score? |
+| [Reception and extraction profiles](reception-extraction/README.md) | What would count as an independent measure of cost? |
+| [Decoder Gate and the reading pilot](decoder-gate/README.md) | How does prior experience change what someone reads? |
+| [Topo-OSM and human reciprocal-state models](topo-osm/README.md) | Can the same cue retrieve a different relationship? |
+| [Fractal Presence and persistence duration](fractal-presence/README.md) | How long does a pattern persist? |
+| [Narrative Absorption State Transition](nast/README.md) | What marks a transition into absorption? |
+| [Cue-locked prediction and CET-R](cetr/README.md) | How much acoustic information remains? |
+| [Gamma Scalpel and artifact screening](gamma-scalpel/README.md) | What does artifact screening leave in the sample? |
 
 ## Original framework and PDFs
 

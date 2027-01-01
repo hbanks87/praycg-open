@@ -4,7 +4,7 @@ The public installer offers the seven cleared film editions and the original Lan
 
 ## Download the public packs
 
-| Public Workbench 12.0.0 companion | Verify the exact edition |
+| Optional media for 12.1.0 · retained 12.0.0 downloads | Verify the exact edition |
 | --- | --- |
 | [Seven original film masters](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/PRAYCG_OPTIONAL_MASTER_STIMULI_7_20261013.zip) | [Manifest](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/PRAYCG_OPTIONAL_MASTER_STIMULI_7_20261013.manifest.json) · [SHA-256](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/PRAYCG_OPTIONAL_MASTER_STIMULI_7_20261013.zip.sha256) |
 | [Original Lantern Bridge installer pack](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/PRAYCG_ORIGINAL_LANTERN_INSTALLER_20261014.zip) | [Manifest](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/PRAYCG_ORIGINAL_LANTERN_INSTALLER_20261014.manifest.json) · [SHA-256](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/PRAYCG_ORIGINAL_LANTERN_INSTALLER_20261014.zip.sha256) |

@@ -30,6 +30,6 @@ The scene-test retraction neither rejects nor independently confirms the establi
 - [Worker inputs and timing](../../algorithms/public-alpha-11-13.md)
 - [Pilot methods and limitations](../../studies/reports/README.md)
 
-Updated 9 December 2026 from completed project reviews; the linked earlier source documents retain their dates. Development chat: *Start a TSP review*.
+Review date · 9 December 2026
 
 [All theory topics](../README.md) · [Algorithms](../../algorithms/README.md)

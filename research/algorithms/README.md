@@ -1,6 +1,6 @@
 # Algorithms
 
-Use the named implementation version to reproduce a calculation, and its latest research review to interpret the result. The public Workbench is 12.0.0. Its study-review tools retain versioned definitions and comparator records alongside the named numerical workers. The December research summaries include measurement proposals and interpretation corrections; they do not change the shipped workers. A candidate needs its own source identity, numerical definition and validation before adoption.
+[Public Alpha 12.1.0 calculations and file hashes](public-alpha-12-1.md) map the study questions to the code in the download. Earlier versions retain their own definitions.
 
 The [study record](../../workbench/docs/study-record.md) preserves original measurement fields and reviews event support. The optional planted-signal audit asks whether a gamma screen discards a known burst. See the [11.17.0 method notes](../../docs/attribution/alpha-11.17.0/README.md).
 

@@ -25,6 +25,6 @@ A future estimator must preserve the first-sustained-loss target, qualify templa
 - [Original master theory](../originals/docs/PRAYCG_Master_Theory_and_Protocol_PUBLIC_v1_1_v095.md)
 - [Formula/module report](../../archive/collections/public-docs/Formula_Module_Report_v1_0/PRAYCG_Formula_Module_Report_v1_0.md)
 
-Updated 9 December 2026 from completed project reviews; the linked earlier source documents retain their dates. Development chat: *Review fractal presence equation*.
+Review date · 9 December 2026
 
 [All theory topics](../README.md) · [Algorithms](../../algorithms/README.md)

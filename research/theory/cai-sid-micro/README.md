@@ -1,5 +1,7 @@
 # CAI, SID and Micro Handoff
 
+Changing the shape of a burst reversed the lag score while the peaks stayed fixed. [Burst shape · 24 December study](../../publications/README.md#burst-morphology)
+
 CAI combines declared fast and delayed features under artifact and coverage rules. SID summarizes supported time density. Micro Handoff asks a more specific question about the relative timing of gamma and theta envelopes. These quantities require their own intervals, direction definitions and validation targets.
 
 Historical Micro density favored Target over scrambled Control in five of six eligible recordings, predominantly from one person. In the separate 71-person, 4,457-case crossmodal comparison, its incremental predictive gain was −0.00155, with a 97.5% interval of −0.01351 to +0.00158. That interval excludes the study's +0.010 working benefit for this density feature beyond power and the specified controls.
@@ -28,6 +30,6 @@ The historical score, candidate width estimator and proposed peak-delay target r
 - [Original methods supplement](../../protocols/originals/docs/PRAYCG_v0_93_to_v0_95_Protocols_Theory_and_Analysis_Methods.md)
 - [Endpoint and coverage map](../../algorithms/public-alpha-11-13.md)
 
-Updated 9 December 2026 from completed project reviews; the linked earlier source documents retain their dates. Development chat: *Start CAI/SID/Micro handoff review*.
+Review date · 9 December 2026
 
 [All theory topics](../README.md) · [Algorithms](../../algorithms/README.md)

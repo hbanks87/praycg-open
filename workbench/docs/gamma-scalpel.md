@@ -1,5 +1,7 @@
 # Gamma Scalpel 3.2.0
 
+[Research papers](../../research/studies/gamma-scalpel/README.md) compare which events are retained and what happens to a retained event. Gamma Scalpel 1.0, 2.0 and 3.2 identify analysis modes. Each paper has its own revision number.
+
 [Analysis Forge](analysis.md) · [Workflow](workflow.md) · [Software checks](validation.md)
 
 Open **Analysis Forge → Analyze → Gamma Scalpel**. Expand **Validation and historical plans** for the demonstration or timing inspection. The active regional worker identifies itself as 3.2.0. Retain the original version when reopening older reports.
@@ -13,7 +15,7 @@ Start with the generated demonstration. Open the 3.2 report and locate Same movi
 1. Select one recording and a verified electrode map. A uses Cz, C3, C4, P7 and P8. B uses Fz, F3, F4, Pz, P3 and P4. T5 and T6 are aliases of P7 and P8. Missing groups stay unavailable.
 2. Identify the calibration and test intervals from recorded evidence. Select the two conditions in the order you intend to subtract. A blank selection defaults to Target minus Override when available. Confirm independent calibration only if it was actually separate. Unconfirmed calibration preserves the raw route.
 3. Open Positions and prior work. Use Template to create a new CSV. Complete the rows from independent playback evidence. Never fill in positions by finding interesting EEG. Load CSV, then use these details and save the choices. The saved copy is frozen. Reimport after any change.
-4. Review the status for every position before interpreting any contrast. The software checks consistency with supplied evidence. It cannot establish that an operator's playback assertion is true. If the evidence is missing, leave the map empty. The older condition averages remain available.
+4. Review the status for every position before interpreting any contrast. Compare the supplied playback times against the independent log. If the evidence is missing, leave the map empty. The older condition averages remain available.
 
 ## Movie position CSV
 
@@ -23,16 +25,16 @@ Use UTF-8 with a header. One row describes one two-second presentation. Supply m
 
 | Column | Meaning |
 | --- | --- |
-| source_sha256 | SHA-256 of the recording file. Fill it in if the template cannot supply it. |
+| source_sha256 | SHA-256 of the recording file. Enter it if the field is blank. |
 | clip_sha256 | SHA-256 of the identical movie edition shown in both viewings. Different encodings must be reconciled independently before designing a comparison. |
 | label | Exact spelling of the test condition in the interval records. |
 | start_s | Recorded seconds from the first EEG sample, even when the selected analysis starts later. This differs from the Forge manual interval editor, which uses the prepared window start. |
 | position_s | Movie time at the start of those two seconds. Use the same value in both viewings. The maximum precision for both time columns is six decimal places. |
 | status | Use continuous only for uninterrupted normal-speed presentation supported by playback records. Use review for pauses, drops, rejected flashes or unknown evidence. |
-| uncertainty_ms | Documented nonnegative bound on mapping uncertainty. Values above 100 ms are withheld. Zero requires justification. This review ceiling does not certify timing accuracy. |
+| uncertainty_ms | Documented nonnegative bound on mapping uncertainty. Values above 100 ms are withheld. Zero requires justification. Use the measured timing uncertainty for the analysis. |
 | evidence | Short reference to the independent playback or optical record. Avoid names or personal notes. |
 
-Use a distinct comparison for a repeat of the same material. Provide no overlapping recording or movie intervals. The same clip and movie time must appear once in each viewing. The two-second period including its timing margin must lie inside the designated block. A missing partner or interrupted viewing excludes the pair. The review cannot count unmapped positions absent from both viewings. Keep a separate record of planned positions. A mismatched recording, duplicate or overlapping window invalidates the map.
+Use a distinct comparison for a repeat of the same material. Provide no overlapping recording or movie intervals. The same clip and movie time must appear once in each viewing. The two-second period including its timing margin must lie inside the designated block. A missing partner or interrupted viewing excludes the pair. Keep a separate record of planned positions to catch any absent from both viewings. A mismatched recording, duplicate or overlapping window invalidates the map.
 
 ## How to read the outcome
 
@@ -47,14 +49,14 @@ Power is the mean native Hann periodogram density for the chosen bins, averaged 
 | Adjusted | Observed minus predicted. The raw-to-common change reflects selection. The common-to-adjusted change reflects the model. Their sum equals the full change. |
 | Local and same-band sensitivity | Alternative fits, each shown alongside the primary calculation on the same positions. A sign change warrants investigation. No automatic selection. |
 
-The primary map retains 3.1's role-pooled reference features, using 1 to below 15 Hz for EOG and 65 to below 90 Hz for EMG where supported. Missing modalities cannot be inferred. Inspect the model name and reference list. A common fit needs at least 20 calibration and eight evaluation windows plus variation and full support. The standardized ridge penalty is 0.10 times the number of calibration rows. No evaluation mean is subtracted. The primary model checks the nominal alignment and both supplied offset bounds. These three evaluations do not bound every intermediate shift. Channel-level secondary fits use nominal alignment. Inspect extrapolation counts.
+The primary map retains 3.1's role-pooled reference features, using 1 to below 15 Hz for EOG and 65 to below 90 Hz for EMG where supported. Mark missing modalities as unassessed. Inspect the model name and reference list. A common fit needs at least 20 calibration and eight evaluation windows plus variation and full support. The standardized ridge penalty is 0.10 times the number of calibration rows. No evaluation mean is subtracted. The primary model checks the nominal alignment and both supplied offset bounds. Review intermediate shifts separately. Channel-level secondary fits use nominal alignment. Inspect extrapolation counts.
 
-PairedViews gives per-condition sample variance of log power, residual variance and the separate variance of paired D. A single pair cannot supply a variance. Pair counts describe coverage. They cannot be used as independent participant counts. The reported sign is descriptive. Generalization requires new participants, counterbalanced order and independently checked task performance.
+PairedViews gives per-condition sample variance of log power, residual variance and the separate variance of paired D. Variance requires at least two pairs. Report pair coverage separately from the number of participants. The reported sign is descriptive. Generalization requires new participants, counterbalanced order and independently checked task performance.
 
 ## Evidence underneath the report
 
 - PositionReview and PairedWindows preserve pairing, screen membership, exclusions and available predictions. Selection separates support effects from model effects. Check missing electrode or reference evidence and the supported duration for each band.
-- Clocks, WindowSupport and Windows separate timestamp evidence, annotations, native support and range problems. A timestamp review can prevent a paired estimate. Raw intervals over 1.5 nominal are diagnostic flags. A regular median does not rule out missing samples.
+- Clocks, WindowSupport and Windows separate timestamp evidence, annotations, native support and range problems. A timestamp review can prevent a paired estimate. Raw intervals over 1.5 nominal are diagnostic flags. Inspect individual gaps alongside the median.
 - Pickup shows calibration and held-out Spearman associations between log power and each reference, including individual sites. LocalFit and LocalScores show joint channel-level sensitivity. Common task responses may create these associations.
 - OrderTrials and OrderTests use copies with a 400 ms cosine-squared envelope in A alone, B alone, equally or unequally in both. The central carrier is 38.75 Hz. Extended mode adds 33.75 and 43.75 Hz. The reference-pickup challenge also adds a 2 µV waveform to each reference. Fixed-reference cancellation is algebraic. Equal added voltages can produce unequal power changes.
 - Resolution compares broad, 5 Hz and 2.5 Hz windows on identical supported copies, including off-target change and distortion. A single broad band has no adjacent-bin localization test. A fine band still needs independent evidence of better discrimination and preservation.
@@ -66,4 +68,4 @@ Inspect XDF timing can run before a spectral analysis. It loads native XDF times
 
 A region may still contain eye, muscle, motion, reference and task effects after adjustment. A remaining difference cannot identify the cortical source, psychological meaning or a successful artifact removal. The next validation needs a measurable driven response, independent eye and muscle channels, separate calibration and matched control periods in the same people. Keep findings exploratory until tested.
 
-Prior-work search uses your workspace records. An empty search does not establish novelty.
+Prior-work search covers the current workspace. Search other sources separately.

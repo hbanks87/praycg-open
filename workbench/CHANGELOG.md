@@ -1,5 +1,16 @@
 # PRAYCG Workbench changelog
 
+## Public Alpha 12.1.0 | 1 January 2027
+
+[Download the Windows ZIP](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.1.0/PRAYCG_Workbench_Public_Alpha_12_1_0.zip) · [Setup](docs/installation.md) · [Verification](docs/validation.md) · [Credits](../docs/attribution/alpha-12.1.0/README.md)
+
+- Protocol Atlas brings 64 full protocols, 52 guided tasks and eight analysis presets into one searchable view. Reopen saved attempts without changing an existing protocol lock.
+- The Windows x64 runtime and offline study tools support a guided P3 tour with a flat control. Full installation still downloads dependencies.
+- Find matched XDF checks run identity and marker order. Confirm the stream and units before analysis. Reopen linked guided results from Analysis Forge.
+- New options cover delayed ink conflict, 0/2-back target responses, matched-cue imagery, eye and jaw checks, and forearm calibration. The forearm feedback demonstration uses replay.
+- Compare Sternberg response times and paired eye-state alpha estimates. Review evidence and unavailable estimates beside each result.
+- The compact Cerelog route keeps US2, allows a declared error outlet with zero events and preserves both approved light channels. Verify the profile after updating.
+
 ## Public Alpha 12.0.0 | 29 December 2026
 
 [Download for Windows](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/PRAYCG_Workbench_Public_Alpha_12_0_0.zip) · [Installation](docs/installation.md) · [Workflow](docs/workflow.md) · [All features](docs/features.md) · [Verification](docs/validation.md)
@@ -204,7 +215,7 @@ The Public build records **1,028 selected checks passed and one Windows director
 - Adds current Athena catalog/source bindings with explicit acquisition-versus-endpoint support, per-endpoint cardiac/respiration checks, verified native paired Original/Processed views and offline compact 3-EMG/2-EOG/ALS Cerelog review with separate provenance-bound exports.
 - Adds the guided study/recording/synthetic-example Home paths, persistent source context, frozen same-sample comparisons, question-first navigation, read-only evidence review and explicit measurement/estimate/exploratory labels. Local Research Bundle HTML export does not upload or anonymize content; browser rendering remains unverified.
 - Adds eight original research task packages with frozen materials and response evidence, recording-bound signal selections, independent short-window numerical checks, optional isolated HED validation and processing-history review. Unsupported measurements remain unavailable.
-- Retains the optical-credit correction and repository attribution, signed same-edition update support, optional media, public research programs, external settings, recordings, historical results and Zuna contracts. The independent Public AI Assistant requires no private AUL implementation.
+- Retains the optical-credit correction and repository attribution, signed same-edition update support, optional media, public research programs, external settings, recordings, historical results and Zuna contracts. The Public AI Assistant runs independently.
 
 The Public build records **979 passed, 1 skipped and 10 installer-wrapper checks refused by the isolated test guard**. The refused cases remain unverified; repeated GUI qualifications overlap the selected cases and are not additional distinct passes. Fifteen synthetic data scenarios, a 1,335-check protocol/hardware contract matrix and eight-stream synthetic Athena readback supply separate bounded evidence. No fresh-machine installation, physical acquisition, real provider request, Zuna inference or browser rendering was performed for this build. The archive's original manual-build documents remain exact mirrors; the separately published signed updater companion and publication verification are described in the [release guide](docs/releases/alpha-11.9.2/README.md).
 

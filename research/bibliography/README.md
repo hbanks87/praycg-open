@@ -1,73 +1,10 @@
 # Research bibliography and software credits
 
-## Research manuscripts • 19 December 2026
-
-- Banks, H. (2026). *One marker, three sample indices. Timing sensitivity in the SMED EEG dataset*. [SMED timing v0.2](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/SMED_Timing_v0_2.pdf).
-- Banks, H. (2026). *When can an omitted XDF timestamp be recovered? A masked evaluation of LabRecorder timing errors*. [LabRecorder timestamps v0.4](https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.4-20261219/LabRecorder_Timestamps_v0_4.pdf).
-- Banks, H. (2026). *How burst morphology can reverse apparent gamma–theta temporal order*. [Burst morphology v0.4](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/Burst_Morphology_v0_4.pdf).
-- Banks, H. (2026). *When EEG artifact screening rejects the response under study*. [Gamma Scalpel screening v2.0](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-studies-20261219/Gamma_Scalpel_Screening_v2_0.pdf).
-- Banks, H. (2026). *When reference-assisted gamma correction fails under changing timing*. [Gamma Scalpel correction v0.2](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-studies-20261219/Gamma_Scalpel_Correction_v0_2.pdf).
-- Banks, H. (2026). *When the wrong connection lasts within a session*. [MRED v0.5](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/MRED_Relationship_Recognition_v0_5.pdf).
-
-Hoyt Banks, 15 and 19 December 2026. Public research drafts with AI assistance. Independent review and new participant validation remain outstanding. Original manuscripts and figures are CC BY 4.0. MIT covers original companion code. Upstream data and software retain their own terms.
-
-New comparisons draw on [Chen et al., SMED](https://doi.org/10.34740/kaggle/dsv/16646295), [Saba-Sadiya, OpenBCI oddball](https://github.com/sari-saba-sadiya/cognitive-experiments-with-openbci-and-lsl), [Brain Products timing data](https://pressrelease.brainproducts.com/timing-verification/), [hardware triggers](https://bci.plus/lsl-markers-vs-hardware-triggers/), [RealNoi](https://doi.org/10.7554/eLife.51501), [delayed auditory feedback](https://openneuro.org/datasets/ds005403/versions/1.0.1), [Grob et al.](https://doi.org/10.25592/uhhfdm.12928) and [McClary et al.](https://doi.org/10.1038/s41598-026-69464-9). Banks reported [LabRecorder #149](https://github.com/labstreaminglayer/App-LabRecorder/issues/149). Chadwick Boulay implemented the [upstream fix](https://github.com/labstreaminglayer/App-LabRecorder/pull/162). The [v1.19.0 release](https://github.com/labstreaminglayer/App-LabRecorder/releases/tag/v1.19.0) supplied the Windows command-line binary.
-
-The [v0.4 reproducibility package](https://github.com/hbanks87/praycg-open/releases/tag/labrecorder-timestamps-v0.4-20261219) includes masked synthetic records, the controls and the 24-cell noise sensitivity analysis. It credits [D’Amico and de Sa](https://doi.org/10.3390/s26041153) and the [archive at 285354a](https://github.com/ollie-d/brainamp_cyton/tree/285354a609ce5dcfd6073b6f397a9523cb1f86e4) for the derived timestamp and count evidence under CC BY-SA 4.0. [Zhu et al.](https://doi.org/10.18112/openneuro.ds009136.v1.0.0) supplied loss positions for one synthetic schedule. See also [Kothe et al.](https://doi.org/10.1162/IMAG.a.136) and the [XDF specification](https://github.com/sccn/xdf/wiki/Specifications). The numerical figures were drawn from replay outputs using AI-assisted plotting code.
-
-[LabRecorder reproduction ZIP](https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.4-20261219/LabRecorder_Timestamps_v0_4_Reproducibility.zip) · [Release and checks](https://github.com/hbanks87/praycg-open/releases/tag/labrecorder-timestamps-v0.4-20261219) · [Gamma Scalpel release and verification files](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-studies-20261219)
-
-The new analyses draw on [D’Amico et al.](https://doi.org/10.3390/s26041153) and [their analysis files](https://github.com/ollie-d/brainamp_cyton/tree/285354a609ce5dcfd6073b6f397a9523cb1f86e4), [KU Leuven SVAD by Yao, De Swaef, Geirnaert and Bertrand](https://doi.org/10.5281/zenodo.15665101) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), filtered and summarized with controlled additions), and [Downey and Ferris’s conductive phantom](https://doi.org/10.18112/openneuro.ds004784.v1.0.4) (CC0). The correction experiments reuse the [delayed auditory feedback recordings](https://openneuro.org/datasets/ds005403/versions/1.0.1). Original article text and figures are CC BY 4.0. The original companion code is MIT. Upstream data, dependencies and software retain their respective terms.
-
-[December 15 archive, including the other three papers and historical versions](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/Six_Studies_Companion_20261215.zip) · [SHA-256 checksums](https://github.com/hbanks87/praycg-open/releases/download/praycg-six-studies-20261215/SHA256SUMS.txt)
-
-## Earlier five manuscripts • 15 December 2026
-
-- Banks, H. (2026). *One marker, three sample indices. Timing sensitivity in the SMED EEG dataset*. [SMED timing v0.1](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/SMED_Timing_v0_1.pdf).
-- Banks, H. (2026). *When can an omitted XDF timestamp be recovered? A masked evaluation of LabRecorder timing errors*. [LabRecorder timestamps v0.1](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/LabRecorder_Timestamps_v0_1.pdf).
-- Banks, H. (2026). *How burst morphology can reverse apparent gamma–theta temporal order*. [Burst morphology v0.3](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/Burst_Morphology_v0_3.pdf).
-- Banks, H. (2026). *When EEG artifact screening rejects the response under study*. [Gamma Scalpel methods v1.8](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/Gamma_Scalpel_Methods_v1_8.pdf).
-- Banks, H. (2026). *When the wrong connection lasts within a session*. [MRED v0.4](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/MRED_Relationship_Recognition_v0_4.pdf).
-
-[Five research manuscripts](https://github.com/hbanks87/praycg-open/releases/tag/praycg-five-studies-20261215) · [Editable papers, figure tables, code and checks](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/Five_Studies_Companion_20261215.zip) · [SHA-256 checksums](https://github.com/hbanks87/praycg-open/releases/download/praycg-five-studies-20261215/SHA256SUMS.txt)
-
-Cite the upstream sources as well as the analysis. Chen, Shi and De Silva released [SMED v1](https://doi.org/10.34740/kaggle/dsv/16646295). [LabRecorder issue 149](https://github.com/labstreaminglayer/App-LabRecorder/issues/149) documents the report by Banks. Chadwick Boulay committed the upstream fix in [pull request 162](https://github.com/labstreaminglayer/App-LabRecorder/pull/162). Brain Products supplied the [optical verification](https://pressrelease.brainproducts.com/timing-verification/) and [marker comparison](https://bci.plus/lsl-markers-vs-hardware-triggers/) files.
-
-The MRED case and influence tables adapt [Grob et al. (2023)](https://doi.org/10.25592/uhhfdm.12928) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with episode selection, added predictions and aggregate analysis. Gamma Scalpel v1.8 cites dataset versions, comparison software and the longer benchmark archive. See the manuscripts for method records and limitations.
-
-Original manuscripts and figures © 2026 Hoyt Banks, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). MIT applies to the original companion code. External data and software retain their own terms.
-
-## Earlier research collection accompanying Public Workbench 11.16.0
-
-Banks, H. (2026). Cite the title printed in the manuscript, its edition below and its [versioned deposit](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.16.0). For the two-page updates, include the update title and date. Sources for new analyses follow each paper. Earlier methods, data credits and licenses remain in the appended manuscripts.
-
-- [Gamma Scalpel methods v1.7](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/Gamma_Scalpel_Methods_v1_7.pdf). [OpenNeuro ds005403 v1.0.1 · Delayed Auditory Feedback EEG/EGG](https://openneuro.org/datasets/ds005403/versions/1.0.1) · [Original screening benchmark, supplementary methods and archived code](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-methods-v1.6-20261211).
-- [CET-R v0.4](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/CETR_Research_Paper_v0_4.pdf). [Sievers et al. · Ambiguous films and consensus](https://doi.org/10.1038/s41467-023-43253-8) · [Stawarczyk et al. · Activity changes and fMRI](https://pmc.ncbi.nlm.nih.gov/articles/PMC7703536/) · [Stawarczyk et al. · Spoken predictions and later memory](https://pubmed.ncbi.nlm.nih.gov/37384437/) · [CET-R acoustic benchmark and original supplement](https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.3-20261211).
-- [MRED v0.3 · When the Wrong Connection Persists Within a Session](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/MRED_Relationship_Recognition_v0_3.pdf). [Ciranka et al. · Learning ranked items and inferring new relations](https://doi.org/10.1038/s41562-021-01263-w) · [Illusory implications · Experiment 2 and author-keyed outcomes](https://doi.org/10.1098/rsos.240716) · [Wilson and Bauer · Integration of separate facts](https://doi.org/10.3758/s13421-021-01155-4) · [Nelli et al. · Linking two learned rankings](https://doi.org/10.1016/j.neuron.2023.02.014).
-- [Low-Cost Optical Synchronization of Independent EEG and EMG Acquisition Systems v0.2](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/02_Dual_Optical_Timing_v0_2.pdf). [OpenBCI · Cyton external trigger and analog input documentation](https://docs.openbci.com/Cyton/CytonExternal/) · [LabRecorder issue 149 · Reproduction and local test scope](https://github.com/labstreaminglayer/App-LabRecorder/issues/149) · [LabRecorder pull request 162 · Timestamp correction](https://github.com/labstreaminglayer/App-LabRecorder/pull/162) · [LabRecorder 1.19.0 release](https://github.com/labstreaminglayer/App-LabRecorder/releases/tag/v1.19.0).
-- [How Burst Morphology Can Reverse Apparent Gamma–Theta Temporal Order v0.2](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/03_Burst_Morphology_v0_2.pdf). [Original simulation paper and calibration rules](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/03_Burst_Morphology_v0_1.pdf) · [Archived simulation tables and code · 03_direction.csv](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/Four_Studies_Public_Companion_20261212.zip).
-- [Does Neural Activity Follow an Action or Its Narrative Relationship? v0.2](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/04_Action_or_Relationship_v0_2.pdf). [Papp-Zipernovszky et al. (2023) · Film comprehension, nCognito](https://doi.org/10.14232/ncognito/2023.1.40-58) · [Csanády EEG study and earlier PRAYCG methods](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/04_Action_or_Relationship_v0_1.pdf) · [Original group contrasts · 04_sensitivity.csv](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.15.0/Four_Studies_Public_Companion_20261212.zip).
-- [API-A v0.3](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/API_A_Research_Paper_v0_3.pdf). [API-A manuscript and source document](https://github.com/hbanks87/praycg-open/releases/tag/api-a-research-v0.3-20261215).
-
-The MRED follow-ups include the [ranked-item materials](https://doi.org/10.5281/zenodo.5561411) and [implication study materials](https://github.com/derekpowell/illusory-implication/tree/af73baa1374dace5a2ee6b2cddde08f9d2ecce64). The [aggregate tables and checks](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/Research_Evidence_20261215.zip) include selected group-level results. Please cite the original studies and observe their data terms.
-
-For the live signal display, see the [EMG Monitor software and method credits](https://github.com/hbanks87/praycg-open/blob/main/docs/attribution/alpha-11.16.0/README.md). The [master attribution record](https://github.com/hbanks87/praycg-open/blob/main/CITATIONS_AND_ATTRIBUTION.md) and the distributed license notices have separate purposes.
-
-## Earlier research deposits — 11 December 2026
-
-| PRAYCG publication | Citation and reuse records |
-| --- | --- |
-| Banks, H. (2026). *EEG artifact screening across datasets using peripheral recordings and gamma response preservation*, v1.6. | [Release](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-methods-v1.6-20261211) · [Citation](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-methods-v1.6-20261211/CITATION.cff) · [Rights](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-methods-v1.6-20261211/RIGHTS_AND_ATTRIBUTION.txt) |
-| Banks, H. (2026). *Calibrating acoustic prediction and testing residual EEG predictability*, v0.3. | [Release](https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.3-20261211) · [Citation](https://github.com/hbanks87/praycg-open/releases/download/cetr-research-v0.3-20261211/CITATION.cff) · [Rights](https://github.com/hbanks87/praycg-open/releases/download/cetr-research-v0.3-20261211/RIGHTS_AND_ATTRIBUTION.txt) |
-| Banks, H. (2026). *Incremental validity of a fixed cardiac composite*, v0.2. | [Release](https://github.com/hbanks87/praycg-open/releases/tag/api-a-research-v0.2-20261211) · [Citation](https://github.com/hbanks87/praycg-open/releases/download/api-a-research-v0.2-20261211/CITATION.cff) · [Rights](https://github.com/hbanks87/praycg-open/releases/download/api-a-research-v0.2-20261211/RIGHTS_AND_ATTRIBUTION.txt) |
-
-The papers and original figures carry CC BY 4.0 terms; original PRAYCG code carries MIT terms. The grants apply to original PRAYCG material only. Each deposit's source inventory, evidence records and notices retain the dataset investigators, exact source revisions, software and method credits. AI-assisted work is disclosed in the deposits. Cite the version actually used. See the [release history](../../docs/release-history/README.md) for earlier deposits.
-
-The December Opto-PING biological benchmark credits Russo, Claar et al. (2025), [Nature Communications, DOI 10.1038/s41467-025-58717-2](https://doi.org/10.1038/s41467-025-58717-2), for the original experiment. PRAYCG's secondary spike-endpoint reanalysis has different endpoint and unit-selection limits. It does not establish a new optical mechanism. The [Opto-PING account](../optoping/README.md) distinguishes that benchmark from the retained synthetic programs.
+Cite the exact paper version and the original dataset. The [publication index](../publications/README.md) links the current manuscripts and article-specific supplements. The [reproduction guide](../reproducibility/README.md) identifies the scope of earlier companions.
 
 ## Dataset and method credits for the December papers
 
-These entries identify source work used in the named studies. The release inventories retain the full benchmark lists and exact file revisions; they are not new acquisition by PRAYCG.
+The named studies reuse the sources below. Each paper lists its own datasets and methods.
 
 | Use | Source and version |
 | --- | --- |
@@ -83,16 +20,16 @@ API-A's other source comparisons retain the [Sugino gameplay dataset](https://ze
 
 ## Historical research deposits and later reviews
 
-- Banks, H. (2026). *EEG artifact screening across datasets using peripheral recordings and gamma response preservation*, v1.2. Includes the recorded-response evaluation, supplement, code, source inventories and dataset notices. Original code is MIT licensed; the manuscript and original figures are CC BY 4.0. AI-assisted implementation and drafting are disclosed. [Gamma Scalpel deposit](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-methods-v1.2-20261125)
-- Banks, H. (2026). *CET-R Research Snapshot*, v0.1. Includes the portable report, selected archival originals and licensing/provenance records, with its replay limits stated in the package. [CET-R deposit](https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.1-20261128)
+- Banks, H. (2026). *EEG artifact screening across datasets using peripheral recordings and gamma response preservation*, v1.2. The original deposit included recorded responses. The supporting data archive was withdrawn. See the [download history](../../PRIVACY.md). Original code is MIT licensed; the manuscript and original figures are CC BY 4.0. AI-assisted implementation and drafting are disclosed. [Gamma Scalpel deposit](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-methods-v1.2-20261125)
+- Banks, H. (2026). *CET-R Research Snapshot*, v0.1. The paper remains available. Its supporting archive was withdrawn. [CET-R deposit](https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.1-20261128)
 - Jamann, N., et al. (2021). *Sensory input drives rapid homeostatic scaling of the axon initial segment in mouse barrel cortex*. Nature Communications. The Opto-PING comparison uses the authors' same-cell AIS-length/current-threshold tables and attributes the original experiment and workbook to them. Its reproduced pooled associations retain their cell/animal linkage limitations. [Original article](https://doi.org/10.1038/s41467-020-20232-x)
 
 The [theory topics](../theory/README.md) record the later reviews by construct. The [11.16.0 attribution guide](../../docs/attribution/README.md) remains the versioned reference for the shipped Workbench's NeuroKit2, EEGLAB, optical and Decoder Gate credits.
 
 
-**Current public release: [Public Alpha 12.0.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A12.0.0).**
+**[Public Alpha 12.1.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A12.1.0)** · [Software citation](../../CITATION.cff)
 
-Banks, H. (2026). *PRAYCG Workbench, Public edition*, Alpha 12.0.0. [Software and methods](../../docs/attribution/alpha-12.0.0/README.md) · [Citation](../../CITATION.cff).
+Banks, H. (2027). *PRAYCG Workbench, Public edition*, Alpha 12.1.0. [Software and methods](../../docs/attribution/alpha-12.1.0/README.md).
 
 The versioned entries below identify which release and operation each review covers.
 
@@ -182,7 +119,7 @@ The [attribution guide](../../docs/attribution/README.md) records a focused chec
 
 The complete 11.4.1 correction guide is distributed separately alongside the 11.9.2 release and remains available in the repository. The following historical integration section retains its original heading and links. No new scientific paper, attribution change to an original manuscript, or retrospective executed-method credit is inferred merely from the later software release.
 
-## Public Alpha 11.4.1 current integration
+## Public Alpha 11.4.1 integration
 
 The [current attribution supplement](../../docs/attribution/alpha-11.4.1/README.md) links the exact corrected registry and package addendum. Public Alpha 11.4.1 repairs required metadata on the relative-hemoglobin reference so new affected receipts can retain their automatic method/software credits. Optical numerical calculations and historical receipts are unchanged. Scholarly references identify the method lineage; an execution receipt must still identify what actually ran.
 

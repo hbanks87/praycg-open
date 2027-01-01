@@ -50,6 +50,10 @@ A 45-second check has 44 overlapping two-second windows with a one-second stride
 
 A recording can pass a relative clock test while providing zero usable reference windows. Check device counters, CRC and the stop record before attributing gaps to sample loss. The older millisecond clock cannot resolve every boundary. Check host receipt and published times before attributing an interval change to a recorder. Low light contrast and absolute display delay are separate questions.
 
+## Reading the joint recording
+
+A declared error outlet can legitimately contain zero events. Check that the expected outlet exists and review the source counters separately. In a two-board profile, keep the primary optical source and the approved secondary source. Confirm both assignments before saving. A timing comparison and an EEG integrity check answer different questions.
+
 ## Functional pilot
 
 Use a fresh three-minute pilot plan. The pilot uses verified LabRecorder 1.19.0 and logs Cyton samples. Require independent review of the complete electrical configuration before any participant use. Earlier checks cannot grant that approval. Review the three EMG, two EOG and EEG responses separately in pilot_review.md or pilot_review.json. A completed task schedule does not establish that a person performed every movement. Inspect task response, quiet baseline, exclusions, reference shifts and the clock comparison. Four codes estimate relative timing for this recording only. A missing alignment leaves descriptive measurements on XDF time and prevents claims of qualified synchronization.

@@ -1,5 +1,7 @@
 # MRED and meaningful recognition
 
+Eight observations accounted for almost all of the gain. [MRED · 24 December study](../../publications/README.md#mred)
+
 MRED asks when meaningful recognition and encoding or updating coincide, and when they dissociate. A deeply familiar scene may be recognized as significant while producing little observable new updating. A different experience may update a relationship with little personal resonance.
 
 The current event-level K calculation fits lagged relations between overlapping gamma-derived signals. It contains neither an independent encoding outcome nor theta. A November 28 diagnosis reproduced all 2,609 archived BBBD estimates, while deleting one transition could reverse the product sign in 77.4% of windows. This limits the operator's interpretation as reciprocal recognition–encoding feedback.
@@ -23,6 +25,6 @@ The [6 December correction](../../studies/contact-pilot/PROVENANCE_CORRECTION_20
 - [Peak and resolution](../../measures/originals/master-suite-v1-5-5/MRED_Peak_Resolution_Method_v1_5_5.md)
 - [Pilot methods and limitations](../../studies/reports/README.md)
 
-Updated 9 December 2026 from completed project reviews; the linked earlier source documents retain their dates. Development chat: *MRED review*.
+Review date · 9 December 2026
 
 [All theory topics](../README.md) · [Algorithms](../../algorithms/README.md)

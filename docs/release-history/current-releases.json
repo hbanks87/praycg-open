@@ -1,82 +1,73 @@
 {
-  "reviewed": "2026-12-29",
-  "workbench_tag": "PRAYCG_Workbench_Public_A12.0.0",
+  "reviewed": "2027-01-01",
+  "workbench_tag": "PRAYCG_Workbench_Public_A12.1.0",
   "research_tags": [
-    "gamma-scalpel-studies-20261219",
-    "labrecorder-timestamps-v0.4-20261219",
-    "labrecorder-timestamps-v0.3-20261219",
-    "praycg-six-studies-20261215",
-    "praycg-five-studies-20261215",
-    "PRAYCG_Workbench_Public_A11.16.0",
-    "api-a-research-v0.3-20261215",
-    "mred-research-v0.2-20261212",
-    "gamma-scalpel-methods-v1.6-20261211",
-    "cetr-research-v0.3-20261211",
-    "api-a-research-v0.2-20261211",
-    "PRAYCG_Workbench_Public_A11.15.0"
+    "labrecorder-timestamps-v0.5-20261224",
+    "timestamp-smoothing-v0.1-20261224",
+    "smed-timing-v0.3-20261224",
+    "dual-optical-timing-v0.3-20261224",
+    "burst-morphology-v0.5-20261224",
+    "gamma-scalpel-screening-v2.1-20261224",
+    "gamma-scalpel-correction-v0.3-20261224",
+    "mred-research-v0.6-20261224",
+    "nupi-window-stability-20261224",
+    "cetr-research-v0.5-20261224",
+    "api-a-research-v0.4-20261224",
+    "PRAYCG_Workbench_Public_A11.16.0"
   ],
   "required_text": {
     "README.md": [
-      "Public Workbench 12.0.0",
-      "Gamma Scalpel screening v2.0",
-      "CET-R v0.4",
-      "API-A v0.3"
+      "Public Alpha 12.1.0",
+      "PRAYCG_Workbench_Public_Alpha_12_1_0.zip",
+      "research/publications/README.md",
+      "data/README.md"
     ],
     "research/studies/gamma-scalpel/README.md": [
-      "Gamma Scalpel correction v0.2",
+      "Gamma Scalpel correction 0.3",
+      "Gamma Scalpel screening 2.1",
       "gamma-scalpel-methods-v1.6-20261211"
     ],
     "research/studies/cetr/README.md": [
-      "Current research paper v0.4",
+      "CET-R 0.5",
       "cetr-research-v0.3-20261211"
     ],
     "research/studies/api-a/README.md": [
-      "Research paper v0.3",
+      "API-A 0.4",
       "api-a-research-v0.3-20261215"
     ],
     "research/bibliography/README.md": [
-      "**Current public release: [Public Alpha 12.0.0]",
-      "gamma-scalpel-methods-v1.6-20261211",
-      "cetr-research-v0.3-20261211",
-      "api-a-research-v0.3-20261215"
+      "Public Alpha 12.1.0",
+      "../publications/README.md",
+      "CITATION.cff"
     ],
     "research/algorithms/README.md": [
-      "The public Workbench is 12.0.0."
+      "Public Alpha 12.1.0",
+      "public-alpha-12-1.md",
+      "public-alpha-11-13.md"
     ],
     "docs/attribution/README.md": [
-      "Public Workbench 12.0.0"
+      "Public Workbench 12.1.0"
     ],
     "docs/release-history/README.md": [
-      "Current public release, Public Alpha 12.0.0",
+      "Current public release, Public Alpha 12.1.0",
       "gamma-scalpel-methods-v1.6-20261211",
       "cetr-research-v0.3-20261211",
       "api-a-research-v0.3-20261215"
     ],
     "research/reproducibility/README.md": [
-      "Six research manuscripts",
-      "CET-R v0.4",
-      "API-A v0.3"
+      "check_examples.py",
+      "Four_Studies_Public_Companion_20261212.zip",
+      "Gamma_Scalpel_Supplementary_Information_v1_6.pdf",
+      "Six_Studies_Companion_20261215.zip"
     ],
     "research/studies/README.md": [
-      "When the Wrong Connection Lasts",
-      "How Burst Morphology",
-      "Four_Studies_Public_Companion_20261212.zip",
-      "Low-Cost Optical Synchronization",
-      "Does Neural Activity Follow an Action",
-      "API-A v0.3",
-      "Gamma Scalpel screening v2.0",
-      "CET-R v0.4",
-      "Research_Evidence_20261215.zip",
-      "MRED v0.5",
-      "Gamma_Scalpel_Supplementary_Information_v1_6.pdf",
-      "SMED timing v0.2",
-      "LabRecorder timestamps v0.4",
-      "Burst morphology v0.4",
-      "Gamma Scalpel correction v0.2"
+      "../publications/README.md",
+      "../protocols/pilots.md",
+      "contact-pilot/PROVENANCE_CORRECTION_2026_12_06.md"
     ],
     "workbench/docs/installation.md": [
-      "PRAYCG_Workbench_Public_Alpha_12_0_0.zip",
-      "41d37eb5947abe4b358d6d5903ded3073e74548a1c49dd0c03fe55d52a1ae537",
+      "PRAYCG_Workbench_Public_Alpha_12_1_0.zip",
+      "2b394ec0f52eef7295f86b0b7501b588daecd7e5a763e54f3c0545f454061529",
       "START_PRAYCG.bat",
       "LabRecorder 1.19.0"
     ],
@@ -86,12 +77,12 @@
       "10.1162/IMAG.a.136"
     ],
     "CITATIONS_AND_ATTRIBUTION.md": [
-      "2.23",
-      "12.0.0",
-      "EMG Monitor"
+      "12.1.0",
+      "EMG Monitor",
+      "CITATION.cff"
     ],
     "workbench/docs/features.md": [
-      "Public Workbench 12.0.0 features",
+      "Public Workbench 12.1.0 features",
       "Study record"
     ],
     "workbench/docs/study-record.md": [
@@ -108,6 +99,7 @@
       "praycg_protected_probe.py"
     ],
     "workbench/CHANGELOG.md": [
+      "Public Alpha 12.1.0 | 1 January 2027",
       "Public Alpha 12.0.0 | 29 December 2026",
       "Public Alpha 11.18.2 | 24 December 2026",
       "Public Alpha 11.17.0 | 20 December 2026"
@@ -132,12 +124,39 @@
     "workbench/docs/benchmarks.md": [
       "Visual P3b",
       "Replicate with LSL",
-      "Offline decoding (11)"
+      "Offline BCI",
+      "Guided tour"
     ],
     "workbench/docs/validation.md": [
-      "41d37eb5947abe4b358d6d5903ded3073e74548a1c49dd0c03fe55d52a1ae537",
+      "2b394ec0f52eef7295f86b0b7501b588daecd7e5a763e54f3c0545f454061529",
       "1,240 passes",
       "review required"
+    ],
+    "research/publications/README.md": [
+      "Timestamp_recovery_v0_5.pdf",
+      "Timestamp_smoothing_v0_1.pdf",
+      "SMED_Timing_v0_3.pdf",
+      "Dual_Optical_v0_3.pdf",
+      "Burst_Morphology_v0_5.pdf",
+      "Gamma_Scalpel_Screening_v2_1.pdf",
+      "Gamma_Correction_v0_3.pdf",
+      "MRED_v0_6.pdf",
+      "NUPI_Window_Stability_20261224.pdf",
+      "CET_R_v0_5.pdf",
+      "API_A_v0_4.pdf",
+      "04_Action_or_Relationship_v0_2.pdf"
+    ],
+    "docs/attribution/alpha-12.1.0/README.md": [
+      "Public Workbench 12.1.0",
+      "OFFLINE_COMPONENTS.json"
+    ],
+    "research/theory/master/EVIDENCE.md": [
+      "0.001571",
+      "predeclared",
+      "participant did not see"
     ]
-  }
+  },
+  "released": "2027-01-01",
+  "workbench_zip": "PRAYCG_Workbench_Public_Alpha_12_1_0.zip",
+  "workbench_sha256": "2b394ec0f52eef7295f86b0b7501b588daecd7e5a763e54f3c0545f454061529"
 }

@@ -2,12 +2,12 @@
 
 These proposals identify useful next tests for the software. For shipped changes, read the [Workbench changelog](CHANGELOG.md). For research hypotheses and study design, see the [research program](../research/README.md).
 
-## After 12.0.0
+## After 12.1.0
 
-- Check the [benchmarks](docs/benchmarks.md) on independently characterized displays and audio devices. Compare outcomes across sessions before interpreting decoder performance.
+- Check the [guided tasks](docs/benchmarks.md) on independently characterized displays and audio devices. Compare outcomes across sessions before interpreting decoder performance.
 - Recheck compact US2 acquisition on a fresh setup and resolve channel-level recording warnings independently of the relative timing score.
 
-- Repeat installation and moved-recording recovery on a second Windows system. Compare the file checks and unavailable results across machines.
+- Repeat installation and moved-recording recovery on a second Windows system, including the offline P3 tour. Compare the file checks and unavailable results across machines.
 - Measure pauses during long analysis and review operations, including cancellation and switching recordings.
 - Test both optical inputs with LabRecorder 1.19.0 on fresh off-body recordings. Preserve unmatched events and compare each sensor with independent timing evidence.
 - Check gamma selection effects on additional eligible recordings and validate the return-visit procedure with separately reviewed materials.

@@ -1,6 +1,6 @@
 # Cerelog V1 compact US2 firmware
 
-**For PRAYCG Workbench Public Alpha 12.0.0** · 3 EMG, 2 EOG and 1 light channel · 1,000 samples/s nominal
+**For PRAYCG Workbench Public Alpha 12.0.0 and 12.1.0** · 3 EMG, 2 EOG and 1 light channel · 1,000 samples/s nominal
 
 [Download the US2 firmware kit](https://github.com/hbanks87/praycg-open/raw/refs/heads/main/hardware/cerelog-emg-als/compact-us2/PRAYCG_Cerelog_V1_US2.zip) · [Checksums](SHA256SUMS.txt) · [Sketch](firmware/Cerelog_V1_EMG3_EOG2_ALS1_1k_US2/Cerelog_V1_EMG3_EOG2_ALS1_1k_US2.ino) · [Bench results](VERIFICATION.md) · [Build and relink](BUILD.md)
 

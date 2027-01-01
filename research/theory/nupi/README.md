@@ -1,5 +1,7 @@
 # Narrative Update Polarity and physiological cost
 
+Two starting times selected equally large groups with only one person in common. [Window sensitivity · 24 December study](../../publications/README.md#nupi)
+
 NUPI compares an acute-load profile with a later regulation/depth profile. Its original question concerns the physiological cost of meaningful updating and the relationship between the demand-bearing response and the later after-state.
 
 The November 28 working standard requires a named demand measure, direction, interval and comparator before assigning a cost interpretation. It then asks whether that component persists, attenuates or transforms afterward. A whole-state similarity score alone cannot establish that chain.
@@ -28,6 +30,6 @@ Test the named demand component and after-state on matched support, with elapsed
 - [Pilot methods and limitations](../../studies/reports/README.md)
 - [Update polarity definitions](../../concepts/update-availability.md)
 
-Updated 9 December 2026 from completed project reviews; the linked earlier source documents retain their dates. Development chat: *Start a NUPI review*.
+Review date · 9 December 2026
 
 [All theory topics](../README.md) · [Algorithms](../../algorithms/README.md)

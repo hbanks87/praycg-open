@@ -1,6 +1,11 @@
 # PRAYCG — Master Citations and Attribution
 
-**Current public PRAYCG Workbench release: [Public Alpha 12.0.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A12.0.0)**
+**[Public Alpha 12.1.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A12.1.0)** · [Software citation](CITATION.cff) · [Study and component credits](docs/attribution/alpha-12.1.0/README.md) · [Papers](research/publications/README.md)
+
+Cite Hoyt Banks, PRAYCG Workbench Public Alpha 12.1.0 (2027), and the specific methods and sources used in your study. Use the original authors and version of each dataset. The [notices](THIRD_PARTY_NOTICES/README.md) and licenses packaged with the software apply to their respective components.
+
+## Historical attribution records
+
 
 **Latest optical-credit correction: Public Alpha 11.4.1, retained in 12.0.0. Earlier source reviews retain their stated version and date.**
 
@@ -14,11 +19,7 @@
 
 [Public 11.17.0 attribution and methods](docs/attribution/alpha-11.17.0/README.md) covers the study record, dual optical display, planted gamma probes and visit checks. Cite each analysis worker and dataset used in addition to the software release.
 
-[LabRecorder timestamps v0.4](https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.4-20261219/LabRecorder_Timestamps_v0_4.pdf) · [Gamma Scalpel screening v2.0](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-studies-20261219/Gamma_Scalpel_Screening_v2_0.pdf) · [Gamma Scalpel correction v0.2](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-studies-20261219/Gamma_Scalpel_Correction_v0_2.pdf)
-
-[LabRecorder reproduction ZIP](https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.4-20261219/LabRecorder_Timestamps_v0_4_Reproducibility.zip) · [Release and checks](https://github.com/hbanks87/praycg-open/releases/tag/labrecorder-timestamps-v0.4-20261219) · [Gamma Scalpel release and verification files](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-studies-20261219)
-
-These are public research drafts. The December 19 revisions supersede the corresponding December 15 manuscripts. Earlier results reused in a revision count once.
+[Research references](research/bibliography/README.md) · [Materials by paper](research/reproducibility/README.md)
 
 The new analyses draw on [D’Amico et al.](https://doi.org/10.3390/s26041153) and [their analysis files](https://github.com/ollie-d/brainamp_cyton/tree/285354a609ce5dcfd6073b6f397a9523cb1f86e4), [KU Leuven SVAD by Yao, De Swaef, Geirnaert and Bertrand](https://doi.org/10.5281/zenodo.15665101) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), filtered and summarized with controlled additions), and [Downey and Ferris’s conductive phantom](https://doi.org/10.18112/openneuro.ds004784.v1.0.4) (CC0). The correction experiments reuse the [delayed auditory feedback recordings](https://openneuro.org/datasets/ds005403/versions/1.0.1). Original article text and figures are CC BY 4.0. The original companion code is MIT. Upstream data, dependencies and software retain their respective terms.
 
@@ -142,7 +143,7 @@ The optical relative-hemoglobin reference was missing fields required by automat
 
 Credit the six authors of the optical pathlength reference: Delpy, D. T., Cope, M., van der Zee, P., Arridge, S., Wray, S., & Wyatt, J. (1988). *Estimation of optical pathlength through tissue from direct time of flight measurement.* Physics in Medicine and Biology, 33(12), 1433–1442. [DOI](https://doi.org/10.1088/0031-9155/33/12/008). MNE-Python's [fNIRS processing tutorial](https://mne.tools/stable/auto_tutorials/preprocessing/70_fnirs_processing.html) supplies methodological context; it does not establish that PRAYCG's native conversion calls MNE's optical conversion functions. Retain PRAYCG's own versioned instrument, baseline, wavelength, pathlength and extinction-coefficient assumptions alongside the applicable source citations. The bundled Athena profile remains raw-only.
 
-The [current bibliography](research/bibliography/README.md#public-alpha-1141-current-integration) also updates the newer Signal Review routes. NeuroKit2 credits cover the actual ECG, respiration, PPG, EDA, frequency-domain HRV or paired-signal RSA operation used. Native phase/RR coupling remains a separate PRAYCG method. EEGLAB `.set` import through MNE and optional Python ASR/ICLabel comparisons are now present; no MATLAB EEGLAB runtime is bundled. Cite the exact Python implementation and original method where used, including MNE-ICALabel and the ICLabel model separately. Current references and retained licenses also cover Pycrostates and the native adaptation of pinned SPAR-EEG pass logic.
+The [current bibliography](research/bibliography/README.md#public-alpha-1141-integration) also updates the newer Signal Review routes. NeuroKit2 credits cover the actual ECG, respiration, PPG, EDA, frequency-domain HRV or paired-signal RSA operation used. Native phase/RR coupling remains a separate PRAYCG method. EEGLAB `.set` import through MNE and optional Python ASR/ICLabel comparisons are now present; no MATLAB EEGLAB runtime is bundled. Cite the exact Python implementation and original method where used, including MNE-ICALabel and the ICLabel model separately. Current references and retained licenses also cover Pycrostates and the native adaptation of pinned SPAR-EEG pass logic.
 
 Citation repair does not make every module observed, every candidate adopted or every result estimable. Preserve source hashes, actual software versions, execution state and study-specific method selection. The release's targeted correction and test record are not a new comprehensive source-origin audit, transitive-license review or scientific validation. Earlier source and bibliography snapshots remain unchanged.
 

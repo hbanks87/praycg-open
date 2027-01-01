@@ -1,0 +1,505 @@
+{
+  "schema": "PRAYCG_PUBLICATIONS_1",
+  "papers": [
+    {
+      "family": "LabRecorder timestamps",
+      "version": "0.5",
+      "title": "When can an omitted XDF timestamp be recovered?",
+      "author": "Hoyt Banks",
+      "status": "public research draft",
+      "tag": "labrecorder-timestamps-v0.5-20261224",
+      "release": "https://github.com/hbanks87/praycg-open/releases/tag/labrecorder-timestamps-v0.5-20261224",
+      "pdf": {
+        "name": "Timestamp_recovery_v0_5.pdf",
+        "digest": "sha256:1bd0c4a644d211071fbc64a1dae38c40e4f8f013caad93279a1301dac81c9d2a",
+        "size": 657243,
+        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.5-20261224/Timestamp_recovery_v0_5.pdf"
+      },
+      "supplements": [
+        {
+          "name": "S1_Recovery_limits.pdf",
+          "digest": "sha256:6bdc95c4029188e57bb42a2185849487597c2819635135652a69d77550aa8041",
+          "size": 132647,
+          "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.5-20261224/S1_Recovery_limits.pdf"
+        }
+      ],
+      "result": "The rule recovered 940 of 1,173 timing errors in a masked challenge. All 233 missed errors were ambiguous.",
+      "interpretation": "Two different input sequences can produce identical stored fields. None of 49 public recordings justified a correction.",
+      "materials": "S1 and integer example. The v0.4 replay archive covers earlier work.",
+      "source": "Writer simulations, a masked challenge and 49 public XDF files",
+      "subtitle": "A masked evaluation of LabRecorder timing errors",
+      "date": "2026-12-24",
+      "citation": "Hoyt Banks. (2026-12-24). When can an omitted XDF timestamp be recovered? A masked evaluation of LabRecorder timing errors. PRAYCG, public research draft 0.5. https://github.com/hbanks87/praycg-open/releases/tag/labrecorder-timestamps-v0.5-20261224"
+    },
+    {
+      "family": "Timestamp smoothing",
+      "version": "0.1",
+      "title": "When timestamp smoothing moves an EEG event to the wrong sample",
+      "author": "Hoyt Banks",
+      "status": "public research draft",
+      "tag": "timestamp-smoothing-v0.1-20261224",
+      "release": "https://github.com/hbanks87/praycg-open/releases/tag/timestamp-smoothing-v0.1-20261224",
+      "pdf": {
+        "name": "Timestamp_smoothing_v0_1.pdf",
+        "digest": "sha256:0a056a706b498e80a70f8051b8deda1ec84d482bf7427d45a62d19f0fda5655f",
+        "size": 331159,
+        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/timestamp-smoothing-v0.1-20261224/Timestamp_smoothing_v0_1.pdf"
+      },
+      "supplements": [
+        {
+          "name": "Bench_Protocol_v1_0.pdf",
+          "digest": "sha256:d8053a5a4659a2cf7966012c8b1f15c35fa2cd1a019b501815c168e37048e20d",
+          "size": 227834,
+          "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/timestamp-smoothing-v0.1-20261224/Bench_Protocol_v1_0.pdf"
+        }
+      ],
+      "result": "Smoothing reduced average error from 9.93 to 4.33 rows but worsened 265 of 1,406 predictions.",
+      "interpretation": "The best treatment depended on whether rows disappeared or timestamps shifted. The proposed physical experiment tests that distinction.",
+      "materials": "Proposed bench protocol 1.0. Its new checks use simulations.",
+      "source": "Five people, 1,406 visual events and simulated timing disruptions",
+      "subtitle": "",
+      "date": "2026-12-24",
+      "citation": "Hoyt Banks. (2026-12-24). When timestamp smoothing moves an EEG event to the wrong sample. PRAYCG, public research draft 0.1. https://github.com/hbanks87/praycg-open/releases/tag/timestamp-smoothing-v0.1-20261224"
+    },
+    {
+      "family": "SMED timing",
+      "version": "0.3",
+      "title": "One marker, three sample indices",
+      "author": "Hoyt Banks",
+      "status": "public research draft",
+      "tag": "smed-timing-v0.3-20261224",
+      "release": "https://github.com/hbanks87/praycg-open/releases/tag/smed-timing-v0.3-20261224",
+      "pdf": {
+        "name": "SMED_Timing_v0_3.pdf",
+        "digest": "sha256:d406cfb6f34e716785321c8eebdd569762c9dc615fc44364ff3963a0f0061b18",
+        "size": 131634,
+        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/smed-timing-v0.3-20261224/SMED_Timing_v0_3.pdf"
+      },
+      "supplements": [],
+      "result": "Matching by onset time reproduced every smoothed visual prediction. The supplied row and fitted time differed by a median 2.017 seconds on the last visual trial.",
+      "interpretation": "The analysis compared 44 recordings from 22 people. Changing the time convention affected phase consistency and classification differently.",
+      "materials": "Event indexing guide and an illustrative example. Earlier tables belong to the December 15 companion.",
+      "source": "SMED recordings, two per participant",
+      "subtitle": "Timing sensitivity in the SMED EEG dataset",
+      "date": "2026-12-24",
+      "citation": "Hoyt Banks. (2026-12-24). One marker, three sample indices. Timing sensitivity in the SMED EEG dataset. PRAYCG, public research draft 0.3. https://github.com/hbanks87/praycg-open/releases/tag/smed-timing-v0.3-20261224"
+    },
+    {
+      "family": "Dual optical timing",
+      "version": "0.3",
+      "title": "Two light sensors and two acquisition clocks",
+      "author": "Hoyt Banks",
+      "status": "public research draft",
+      "tag": "dual-optical-timing-v0.3-20261224",
+      "release": "https://github.com/hbanks87/praycg-open/releases/tag/dual-optical-timing-v0.3-20261224",
+      "pdf": {
+        "name": "Dual_Optical_v0_3.pdf",
+        "digest": "sha256:6e9d9c963c27a76c25058305094c5d6e082efd019efa3235127086c364007b3c",
+        "size": 227178,
+        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/dual-optical-timing-v0.3-20261224/Dual_Optical_v0_3.pdf"
+      },
+      "supplements": [],
+      "result": "The two historical held-out 95th percentiles were 7.30 and 5.25 ms. All six comparisons using the higher Cyton crossing exceeded 10 ms.",
+      "interpretation": "The sensors observed the same light. Their agreement leaves the absolute display delay open.",
+      "materials": "Relative timing table and separate marker-to-light protocol.",
+      "source": "Two off-body Cerelog and Cyton+Daisy captures with ALS-PT19 sensors",
+      "subtitle": "Relative optical agreement and a separate marker-to-light test",
+      "date": "2026-12-24",
+      "citation": "Hoyt Banks. (2026-12-24). Two light sensors and two acquisition clocks. Relative optical agreement and a separate marker-to-light test. PRAYCG, public research draft 0.3. https://github.com/hbanks87/praycg-open/releases/tag/dual-optical-timing-v0.3-20261224"
+    },
+    {
+      "family": "Burst morphology",
+      "version": "0.5",
+      "title": "How burst morphology can reverse apparent gamma–theta temporal order",
+      "author": "Hoyt Banks",
+      "status": "public research draft",
+      "tag": "burst-morphology-v0.5-20261224",
+      "release": "https://github.com/hbanks87/praycg-open/releases/tag/burst-morphology-v0.5-20261224",
+      "pdf": {
+        "name": "Burst_Morphology_v0_5.pdf",
+        "digest": "sha256:3ee76a1b988e2a14d552e5a301f955868bea5f4d9fd8e682c16efff90bad9075",
+        "size": 134419,
+        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/burst-morphology-v0.5-20261224/Burst_Morphology_v0_5.pdf"
+      },
+      "supplements": [],
+      "result": "Changing burst shape reversed the lag score with both peak times fixed.",
+      "interpretation": "Each sampled pipeline passed 45 of 98 conditions. They shared 44 passes. Interpreting the sign as the order of two neural events goes beyond that test.",
+      "materials": "Counterexample in the paper. The December 15 companion covers an earlier edition.",
+      "source": "Constructed burst pairs and a secondary motor-imagery comparison",
+      "subtitle": "",
+      "date": "2026-12-24",
+      "citation": "Hoyt Banks. (2026-12-24). How burst morphology can reverse apparent gamma–theta temporal order. PRAYCG, public research draft 0.5. https://github.com/hbanks87/praycg-open/releases/tag/burst-morphology-v0.5-20261224"
+    },
+    {
+      "family": "Gamma Scalpel screening",
+      "version": "2.1",
+      "title": "When EEG artifact screening rejects the response under study",
+      "author": "Hoyt Banks",
+      "status": "public research draft",
+      "tag": "gamma-scalpel-screening-v2.1-20261224",
+      "release": "https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-screening-v2.1-20261224",
+      "pdf": {
+        "name": "Gamma_Scalpel_Screening_v2_1.pdf",
+        "digest": "sha256:884880f3fccb42d65cf4ffb8a25456d36e9c2b56c1dabe0ac9c505597fa4772f",
+        "size": 151732,
+        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-screening-v2.1-20261224/Gamma_Scalpel_Screening_v2_1.pdf"
+      },
+      "supplements": [],
+      "result": "Adding a gamma burst made some windows less likely to survive screening. Peak-to-peak screening had lower amplitude error on a phantom.",
+      "interpretation": "The quota comparison had 10,480 eligible windows from 10,500 initial windows. Accuracy, retention and remaining contamination answer different questions.",
+      "materials": "The December 19 companion covers v2.0.",
+      "source": "EESM19, Cardiff, speech and phantom comparisons",
+      "subtitle": "",
+      "date": "2026-12-24",
+      "citation": "Hoyt Banks. (2026-12-24). When EEG artifact screening rejects the response under study. PRAYCG, public research draft 2.1. https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-screening-v2.1-20261224"
+    },
+    {
+      "family": "Gamma Scalpel correction",
+      "version": "0.3",
+      "title": "When timing errors turn gamma subtraction into a source of false detections",
+      "author": "Hoyt Banks",
+      "status": "public research draft",
+      "tag": "gamma-scalpel-correction-v0.3-20261224",
+      "release": "https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-correction-v0.3-20261224",
+      "pdf": {
+        "name": "Gamma_Correction_v0_3.pdf",
+        "digest": "sha256:6a574e75af8c67c9b99db1b704d063f90ba4ee1e573516ad4769d9c3e0bfb1f6",
+        "size": 211607,
+        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-correction-v0.3-20261224/Gamma_Correction_v0_3.pdf"
+      },
+      "supplements": [],
+      "result": "With two simulated clocks, recovery reached 53.22% and 34.04% at the two frequencies. Both missed the sham criterion.",
+      "interpretation": "Selection stayed fixed. The timing challenge used imposed transfers and the earlier experiments reused speech recordings.",
+      "materials": "The December 19 companion covers v0.2.",
+      "source": "Speech data from OpenNeuro ds005403 and two simulated clocks",
+      "subtitle": "A fixed-window test with speech recordings and a separate two-clock simulation",
+      "date": "2026-12-24",
+      "citation": "Hoyt Banks. (2026-12-24). When timing errors turn gamma subtraction into a source of false detections. A fixed-window test with speech recordings and a separate two-clock simulation. PRAYCG, public research draft 0.3. https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-correction-v0.3-20261224"
+    },
+    {
+      "family": "MRED",
+      "version": "0.6",
+      "title": "When the competing connection wins",
+      "author": "Hoyt Banks",
+      "status": "public research draft",
+      "tag": "mred-research-v0.6-20261224",
+      "release": "https://github.com/hbanks87/praycg-open/releases/tag/mred-research-v0.6-20261224",
+      "pdf": {
+        "name": "MRED_v0_6.pdf",
+        "digest": "sha256:a6fc203e6a03e0fd72effb103da69fb1659fa384b2c8cf9087caf3d61208dd79",
+        "size": 185221,
+        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/mred-research-v0.6-20261224/MRED_v0_6.pdf"
+      },
+      "supplements": [],
+      "result": "Relationship ratings improved prediction of a later choice by 36.69%. The gain fell to 0.27% after removing eight observations and refitting.",
+      "interpretation": "The crossed interval ran from −5.92% to +65.24%. The planned criterion failed. The next question is whether readers use their chosen relationship in a new situation.",
+      "materials": "Aggregate results and pilot design. Use the original data provider for reanalysis.",
+      "source": "Grob and colleagues’ animation study, 232 episodes from 61 viewers",
+      "subtitle": "Does relationship preference predict a later story choice beyond general understanding?",
+      "date": "2026-12-24",
+      "citation": "Hoyt Banks. (2026-12-24). When the competing connection wins. Does relationship preference predict a later story choice beyond general understanding? PRAYCG, public research draft 0.6. https://github.com/hbanks87/praycg-open/releases/tag/mred-research-v0.6-20261224"
+    },
+    {
+      "family": "NUPI",
+      "version": "24 Dec 2026",
+      "title": "Timing sensitivity of paired heart-rate classifications",
+      "author": "Hoyt Banks",
+      "status": "public research draft",
+      "tag": "nupi-window-stability-20261224",
+      "release": "https://github.com/hbanks87/praycg-open/releases/tag/nupi-window-stability-20261224",
+      "pdf": {
+        "name": "NUPI_Window_Stability_20261224.pdf",
+        "digest": "sha256:f046476f2440b2fe891e414a75790aad966cf9f6a78bd25ce54dd200cde01a6c",
+        "size": 288567,
+        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/nupi-window-stability-20261224/NUPI_Window_Stability_20261224.pdf"
+      },
+      "supplements": [],
+      "result": "In the quiet-rest comparison, five of 44 people met the rule at each of two starting times. Only one person met it at both.",
+      "interpretation": "The membership analysis was exploratory. The signed difference, its magnitude and a reversal are separate outcomes.",
+      "materials": "Four external datasets. Aggregate overlap example in the timing guide.",
+      "source": "Heart-rate comparisons across four datasets",
+      "subtitle": "A NUPI methods study of changing windows and stable counts",
+      "date": "2026-12-24",
+      "citation": "Hoyt Banks. (2026-12-24). Timing sensitivity of paired heart-rate classifications. A NUPI methods study of changing windows and stable counts. PRAYCG, public research draft 24 Dec 2026. https://github.com/hbanks87/praycg-open/releases/tag/nupi-window-stability-20261224"
+    },
+    {
+      "family": "CET-R",
+      "version": "0.5",
+      "title": "How much acoustic information survives an EEG encoding model?",
+      "author": "Hoyt Banks",
+      "status": "public research draft",
+      "tag": "cetr-research-v0.5-20261224",
+      "release": "https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.5-20261224",
+      "pdf": {
+        "name": "CET_R_v0_5.pdf",
+        "digest": "sha256:a23d9be1f72a114a0d6a9bc699830be894a803bf1e8a06058d1a62ce2d537db6",
+        "size": 216124,
+        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/cetr-research-v0.5-20261224/CET_R_v0_5.pdf"
+      },
+      "supplements": [],
+      "result": "The best mean error reduction was 0.23411% in continuous speech. Acoustic features still predicted residual activity.",
+      "interpretation": "The continuous-speech comparison covered 374 recordings from 19 people. In the separate degraded-speech comparison all six adjusted intervals included zero.",
+      "materials": "Separate synthetic calibration example linked from the study guide.",
+      "source": "Continuous speech and a separate degraded-speech comparison",
+      "subtitle": "A calibration and residual-prediction audit with a separate degraded-speech comparison",
+      "date": "2026-12-24",
+      "citation": "Hoyt Banks. (2026-12-24). How much acoustic information survives an EEG encoding model? A calibration and residual-prediction audit with a separate degraded-speech comparison. PRAYCG, public research draft 0.5. https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.5-20261224"
+    },
+    {
+      "family": "API-A",
+      "version": "0.4",
+      "title": "Does a cardiac index improve forecasts of game performance?",
+      "author": "Hoyt Banks",
+      "status": "public research draft",
+      "tag": "api-a-research-v0.4-20261224",
+      "release": "https://github.com/hbanks87/praycg-open/releases/tag/api-a-research-v0.4-20261224",
+      "pdf": {
+        "name": "API_A_v0_4.pdf",
+        "digest": "sha256:b5e080180be4e0d6a8cbfd9884499cc5c45d4d570d531d071dd4ff60d84658d2",
+        "size": 195124,
+        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/api-a-research-v0.4-20261224/API_A_v0_4.pdf"
+      },
+      "supplements": [],
+      "result": "The index improved on a simpler training-selected rival by 0.062%, far short of the 5% target.",
+      "interpretation": "The interval ranged from −0.132% to +0.256% across 1,307 forecasts for 272 players. Discriminating activities and predicting performance are different tests.",
+      "materials": "Aggregate estimates with matched comparators.",
+      "source": "CEPAV game performance records",
+      "subtitle": "A matched challenge to the fixed API-A score",
+      "date": "2026-12-24",
+      "citation": "Hoyt Banks. (2026-12-24). Does a cardiac index improve forecasts of game performance? A matched challenge to the fixed API-A score. PRAYCG, public research draft 0.4. https://github.com/hbanks87/praycg-open/releases/tag/api-a-research-v0.4-20261224"
+    },
+    {
+      "family": "Action or relationship",
+      "version": "0.2",
+      "title": "Does neural activity follow an action or its narrative relationship?",
+      "author": "Hoyt Banks",
+      "status": "public research draft",
+      "tag": "PRAYCG_Workbench_Public_A11.16.0",
+      "release": "https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.16.0",
+      "pdf": {
+        "name": "04_Action_or_Relationship_v0_2.pdf",
+        "digest": "sha256:e2c4caec7751fda67ab5db2af6cce5ff65130e29b7be4ed9777fec2e60fa77f1",
+        "size": 493232,
+        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/04_Action_or_Relationship_v0_2.pdf"
+      },
+      "supplements": [],
+      "result": "When each viewer had equal weight, two films pointed in opposite directions.",
+      "interpretation": "The primary film’s two edits also disagreed. This revision compares saved summaries. Read the two update pages before the earlier text.",
+      "materials": "Original paper and update pages in the 11.16.0 deposit.",
+      "source": "Two edits of each film in the same 34 viewers",
+      "subtitle": "Does the result depend on how the two edits are weighted?",
+      "date": "2026-12-15",
+      "citation": "Hoyt Banks. (2026-12-15). Does neural activity follow an action or its narrative relationship? Update. Does the result depend on how the two edits are weighted? PRAYCG, public research draft 0.2. https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.16.0"
+    }
+  ],
+  "summary_only": [
+    {
+      "family": "Arrival Paper I",
+      "version": "draft 6",
+      "status": "film summary",
+      "path": "../studies/reports/Arrival_LatestMods/README.md"
+    }
+  ],
+  "earlier_pdfs": {
+    "labrecorder-timestamps-v0.4-20261219/LabRecorder_Timestamps_v0_4.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:0ea29f55cb48eda3fac71e480df73b67bd68fb7fc871e3f5463b79311ee9a87f"
+    },
+    "labrecorder-timestamps-v0.3-20261219/LabRecorder_Timestamps_v0_3.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:bc4cd06ae8ff1d0d4856d75c65eb62cbd0db956aa374874277f7aa257ff59608"
+    },
+    "gamma-scalpel-studies-20261219/Gamma_Scalpel_Correction_v0_2.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:fa02befa410a98ac84b572ebd2b73ebd1a7a3ec244cd6a8332806122c2ce3fac"
+    },
+    "gamma-scalpel-studies-20261219/Gamma_Scalpel_Screening_v2_0.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:3633d65547f2b11d46f6edca9e2f7a328a05fded53e4709e496213161cbce36c"
+    },
+    "praycg-six-studies-20261215/Burst_Morphology_v0_4.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:22a8ce239a73963e9134cc659abc7bfa947116ac9a83a3624c6405f8fad335f0"
+    },
+    "praycg-six-studies-20261215/Gamma_Scalpel_Correction_v0_1.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:7ed25d7db78cbe0198781f414059d8242b41b331602db36b674d103a2f6a15df"
+    },
+    "praycg-six-studies-20261215/Gamma_Scalpel_Screening_v1_9.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:d11dc9f69da6761c8ae129740b538f19836138657f360878fe0b3e6ab5e185f1"
+    },
+    "praycg-six-studies-20261215/LabRecorder_Timestamps_v0_2.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:590ccc52f00f3db7803aabb9024099becee65616bcd82b4353747e852ce534a1"
+    },
+    "praycg-six-studies-20261215/MRED_Relationship_Recognition_v0_5.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:786f2ed58b239b847e66c5abdc9b0463d640ab7e92b1e7ed40b6646777eb8bae"
+    },
+    "praycg-six-studies-20261215/SMED_Timing_v0_2.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:0bd7572e26f59b4d7bec480cd0f51db2751f5d555fd271aacc9033d61415acd5"
+    },
+    "praycg-five-studies-20261215/Burst_Morphology_v0_3.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:e0b5b9242ee8e94bf75d8bd65f076338887ec07944736c6e255cef9ea37076cd"
+    },
+    "praycg-five-studies-20261215/Gamma_Scalpel_Methods_v1_8.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:cf213c83996563c342f416754c4e46cd89de24edb65d03fa7f373eec77cc446e"
+    },
+    "praycg-five-studies-20261215/LabRecorder_Timestamps_v0_1.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:ae51ac6cd7ef0b6d3f24aee2ce367e9a3cd8b59f69cf6135edc9491db6a1e638"
+    },
+    "praycg-five-studies-20261215/MRED_Relationship_Recognition_v0_4.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:ac4ea5ceddb60760b8738201a9f5e0f88f8c2769e8598f0ef8eac73c20374a0d"
+    },
+    "praycg-five-studies-20261215/SMED_Timing_v0_1.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:831496c210e2d0390060758653982bf77e2a6a0b2cacbce5a388a5ce37c0bb59"
+    },
+    "arrival-paper-i-draft-6-20261216/PRAYCG_Arrival_Paper_I_Draft_6.pdf": {
+      "reason": "Film summary only in the reading index",
+      "digest": "sha256:fcd7594a7e25c94f323bffe92df2147c1e7f813e61d456828cfa5cd949e9efa6"
+    },
+    "arrival-paper-i-draft-5-20261215/PRAYCG_Arrival_Paper_I_Draft_5.pdf": {
+      "reason": "Film summary only in the reading index",
+      "digest": "sha256:f88f3a438d48a7bd1240fa475bf6ecbc793999bceef552d72d148222d25b22b1"
+    },
+    "PRAYCG_Workbench_Public_A11.16.0/02_Dual_Optical_Timing_v0_2.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:253a826ac0125b8d763734b8a9ff0bab8c294ac79d8c2214b89f4594038d2441"
+    },
+    "PRAYCG_Workbench_Public_A11.16.0/03_Burst_Morphology_v0_2.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:fd8f4d82f1cdd3503d575dcce438da7a9d6acfa046e7880cca2997cd96250e2d"
+    },
+    "PRAYCG_Workbench_Public_A11.16.0/API_A_Research_Paper_v0_3.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:623e2bbf4dd930f1e91d881df3d8b23298cb2e73b3c4e515520d1e7e27f052c9"
+    },
+    "PRAYCG_Workbench_Public_A11.16.0/CETR_Research_Paper_v0_4.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:9df29bbbfc5f6147baf88833b2cd3c902ed0092c3c4c4a9fa8f84468c0f0ff4b"
+    },
+    "PRAYCG_Workbench_Public_A11.16.0/Gamma_Scalpel_Methods_v1_7.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:f08e0dca696d6c93d85fcf4093d1ed59d000313c57b75f63a84d91c65c4cca80"
+    },
+    "PRAYCG_Workbench_Public_A11.16.0/Gamma_Scalpel_Supplementary_Information_v1_6.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:83d24bf5a6395ea81f77996a48c3bd0fa43b521b4c6f22ae177395d3e45411fb"
+    },
+    "PRAYCG_Workbench_Public_A11.16.0/MRED_Relationship_Recognition_v0_3.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:ad834e18c9f852dd9fdf8879ea2a0bfce01f27bba0bdadf02de1a45e2e42260a"
+    },
+    "mred-research-v0.2-20261212/MRED_Relationship_Recognition_v0_2.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:f60d49cb29d7567decc9eb928455d5ed325a4b089329abd9852d39c210e45775"
+    },
+    "api-a-research-v0.3-20261215/API_A_Research_Paper_v0_3.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:623e2bbf4dd930f1e91d881df3d8b23298cb2e73b3c4e515520d1e7e27f052c9"
+    },
+    "PRAYCG_Workbench_Public_A11.15.0/01_MRED_Relationship_Recognition_v0_1_Public.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:f47df7b04de2262836c904325b83c16c1c138291d2ca92fc027f4fcaa1bdc3f8"
+    },
+    "PRAYCG_Workbench_Public_A11.15.0/01_MRED_Relationship_Recognition_v0_1_With_Appendix.pdf": {
+      "reason": "Historical appendix excluded from current reading index",
+      "digest": "sha256:519970c8a1402ee6551bbddbc2dc0f0704769df9204af05990e31648aea39631"
+    },
+    "PRAYCG_Workbench_Public_A11.15.0/02_Dual_Optical_Timing_v0_1.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:2ac159983d7450e5557ad2723736a0028b4f2cc84603f9b833bbd2487fdcabfd"
+    },
+    "PRAYCG_Workbench_Public_A11.15.0/03_Burst_Morphology_v0_1.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:2439370b08456c5f81ca742af0990c70f8a5e838240271e42ad66bb5695715da"
+    },
+    "PRAYCG_Workbench_Public_A11.15.0/04_Action_or_Relationship_v0_1.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:ba8aa0f004f6d001485a00e32b9078cff005fc6c0d7bff54eb7da888eebb9b57"
+    },
+    "PRAYCG_Workbench_Public_A11.15.0/API_A_Research_Paper_v0_2.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:8eb6a9d6cbd5934272d2f7b28310808dfa20dedc5dca1b19c407a248dcfc9f4a"
+    },
+    "PRAYCG_Workbench_Public_A11.15.0/CETR_Research_Paper_v0_3.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:432e524eac707a8e50a4c54dce36a28fc66497c24f33983dc8959b0d5f514ee0"
+    },
+    "PRAYCG_Workbench_Public_A11.15.0/Gamma_Scalpel_Methods_v1_6.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:3b233098b49125fe58478bad444d54143207a7d7d91eed0b3d189566a9cfb933"
+    },
+    "PRAYCG_Workbench_Public_A11.15.0/Gamma_Scalpel_Supplementary_Information_v1_6.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:83d24bf5a6395ea81f77996a48c3bd0fa43b521b4c6f22ae177395d3e45411fb"
+    },
+    "gamma-scalpel-methods-v1.6-20261211/Gamma_Scalpel_Methods_v1_6.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:3b233098b49125fe58478bad444d54143207a7d7d91eed0b3d189566a9cfb933"
+    },
+    "gamma-scalpel-methods-v1.6-20261211/Gamma_Scalpel_Supplementary_Information_v1_6.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:83d24bf5a6395ea81f77996a48c3bd0fa43b521b4c6f22ae177395d3e45411fb"
+    },
+    "cetr-research-v0.3-20261211/CETR_Research_Paper_v0_3.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:432e524eac707a8e50a4c54dce36a28fc66497c24f33983dc8959b0d5f514ee0"
+    },
+    "api-a-research-v0.2-20261211/API_A_Research_Paper_v0_2.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:8eb6a9d6cbd5934272d2f7b28310808dfa20dedc5dca1b19c407a248dcfc9f4a"
+    },
+    "gamma-scalpel-methods-v1.5-20261206/Gamma_Scalpel_Methods_v1_5.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:5123ca8ebcf181675e74eedb029ac51c9df895916f31110c74221d0f78d3a983"
+    },
+    "gamma-scalpel-methods-v1.5-20261206/Gamma_Scalpel_Supplementary_Information_v1_5.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:5ecf5c5ecda1baec209c8d88cc247c40534232d914755c65e23a01d547da36b1"
+    },
+    "gamma-scalpel-methods-v1.3-20261129/Gamma_Scalpel_Methods_v1_3.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:7d2a8edcd75caef859e14157ca1f57f13126153af843265335e7d808a535748d"
+    },
+    "gamma-scalpel-methods-v1.3-20261129/Gamma_Scalpel_Supplementary_Information_v1_3.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:8b9d3ae8d20fe2c95200e3cfcb9a3b4a9f2cae18a2e5f85f7955b0dae94b8f04"
+    },
+    "cetr-research-v0.2-20261206/CETR_Research_Paper_v0_2.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:cfa37f645b23e0c16db106d1e613ce4ff15ff4b48df4381a2ee35079bab97f7f"
+    },
+    "api-a-research-v0.1-20261206/API_A_Research_Paper_v0_1.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:322584ef55ff84d06b6a3bf0f1fb8baa6d774d45c20fdd7fd855ab0cd443986a"
+    },
+    "gamma-scalpel-methods-v1.2-20261125/Gamma_Scalpel_Methods_v1_2.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:d0be20ca686bd84f497060063cfc6562f3b7f12eb1477c97a8dbd967ede77be4"
+    },
+    "gamma-scalpel-methods-v1.2-20261125/Gamma_Scalpel_Supplementary_Information_v1_2.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:2ff4564d5e5324af1ed1298281eb27a58b90db0e3a3ae6f4aa36276820f1b422"
+    },
+    "gamma-scalpel-methods-v1.1-20261125/Gamma_Scalpel_Methods_v1_1.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:35376b865562d37c9d5334b44097057d451960ccf7e96d55e8d5910b13d390c9"
+    },
+    "gamma-scalpel-methods-v1.1-20261125/Gamma_Scalpel_Supplementary_Information_v1_1.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:33845fceb0eb55fe7fcee57a3b586f1c163d054f056c7ac80beff4548c6e126c"
+    },
+    "cetr-research-v0.1-20261128/CETR_Research_Snapshot_v0_1.pdf": {
+      "reason": "Prior edition or its companion",
+      "digest": "sha256:0d09e39657560a8a07fc1217a4b60ac61aa7e8fa0dfd1c973151be404186172f"
+    }
+  }
+}

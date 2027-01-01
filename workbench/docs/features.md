@@ -1,6 +1,6 @@
-# Public Workbench 12.0.0 features
+# Public Workbench 12.1.0 features
 
-[Get the Windows ZIP](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/PRAYCG_Workbench_Public_Alpha_12_0_0.zip) · [Installation](installation.md) · [Workflow](workflow.md) · [Changelog](../CHANGELOG.md) · [Test results](validation.md)
+[Get the Windows ZIP](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.1.0/PRAYCG_Workbench_Public_Alpha_12_1_0.zip) · [Installation](installation.md) · [Workflow](workflow.md) · [Changelog](../CHANGELOG.md) · [Test results](validation.md)
 
 The Workbench supports study design, synchronized recording, signal review, analysis and research exchange on Windows. You can explore the application with synthetic data or start from an existing recording.
 
@@ -8,7 +8,7 @@ The Workbench supports study design, synchronized recording, signal review, anal
 
 | Goal | Open | What you can do |
 | --- | --- | --- |
-| Learn without devices | **Choose Protocol → Neuroscience benchmarks → Demo** | Inspect simulated events, a result and a report for one task. |
+| Learn without devices | **Protocol Atlas → Guided tour** | Compare a simulated P3 result with a flat control. |
 | Check the complete analysis route | **INSTALL → Create synthetic example** | Compare a programmed 10 Hz signal with a shorter recording that lacks support for an estimate. |
 | Run a protocol | **Protocol Atlas** | Review requirements, prepare materials, confirm the equipment and lock the session. |
 | Review a recording | **Analysis Forge** | Inspect streams, check quality, select a plan, run supported analyses and reopen reports. |
@@ -16,20 +16,17 @@ The Workbench supports study design, synchronized recording, signal review, anal
 | Inspect a prior result | **Study record** | Check the source recording, attempts, outputs, exclusions and evidence for the result. |
 | Compare research packages | **Research Exchange → Browse PRAYCG DATA** | Verify the contents and see which analyses a local package can support. |
 
-## Two ways to run a study
+## One Protocol Atlas
 
-**Protocol Atlas** has 24 studies, 30 exploratory tasks and 10 calibrations in the active catalog. Readiness and history retain 15 retired tasks and two historical instruments for older work. The [Atlas review](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/ATLAS_REVIEW.md) records the decisions. Compatibility depends on the selected equipment, the task and any required materials.
+| Choice | Contents | Use |
+| --- | --- | --- |
+| 64 full protocols | 24 studies, 30 exploratory tasks and 10 calibrations | Prepare a study and review its recording requirements. |
+| 52 guided tasks | ERP, behavior, offline decoding, resting alpha and reference checks | Try a demo, practice, record where supported and save a report. |
+| 8 analysis presets | Prepared EEG epochs | Inspect a recorded response using the existing epoch labels. |
 
-**Neuroscience benchmarks** is a separate library of 47 pilot workflows. [The complete task index](benchmarks.md) lists every study, schedule size, channel requirement and source. The benchmark workspace has its own plans, markers and reports. It does not arm the main protocol runner.
+Search by duration, channels or question. Save favorites and reopen individual attempts. Fifteen retired and two historical protocol identities preserve earlier studies.
 
-| Benchmark family | Count | Examples |
-| --- | ---: | --- |
-| Event-related potentials (ERP) | 13 | Visual and auditory oddballs, N400, P600, memory, feedback, anticipation and spatial attention |
-| Behavior | 22 | Stroop, sustained attention, switching, paired associates, working memory, perspective, delay discounting and regulation |
-| Offline decoding | 11 | Letter and object targets, executed and imagined movement, frequency tags, competing speech, gestures, EEG plus EMG and workload |
-| Resting spectral power | 1 | Eyes-open and eyes-closed posterior alpha at O1 and O2 |
-
-Each benchmark offers generated demonstration data and a practice route. Replication uses Lab Streaming Layer (LSL) markers recorded with the required signals. The workflow preserves the schedule seed, run identity, events and results. Extensions record a change and the original plan fingerprint.
+[Guided task list](benchmarks.md) includes delayed ink conflict, 0/2-back targets, imagery controls, face and forearm checks. Revisit a completed run with its exact recording. The XDF matcher checks marker identity and event order. The optional spoken instructions have a written alternative.
 
 ### Compare and reproduce
 
@@ -50,21 +47,21 @@ Each benchmark offers generated demonstration data and a practice route. Replica
 - Select a [hardware route](hardware-support.md) for EEG, EMG, EOG, cardiac, respiration, optical or event data. Direct connectors, external LSL publishers and catalog-only entries have different support levels. Check the actual outlet metadata and units.
 - Use supported OpenBCI Cyton+Daisy, compact Cerelog, Muse S Athena, Polar and Vernier routes as appropriate. Inspect which channels the selected configuration really records. Sampled heart rate alone cannot supply beat-to-beat variability.
 - Record selected outlets to XDF using LabRecorder 1.19.0. The [compact two-board procedure](cerelog-bench.md) checks stream identity, frame evidence, native timestamps, usable windows, both light tracks and held-out barcode edges.
-- Use live views and saved replay with channel selection, transport controls and linked signal views. [EMG Monitor](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/EMG_MONITOR.md) shows raw and filtered traces, spectra, RMS, marker navigation and short bursts alongside available reference channels. Inspect gaps before measuring a response.
+- Use live views and saved replay with channel selection, transport controls and linked signal views. [EMG Monitor](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.1.0/EMG_MONITOR.md) shows raw and filtered traces, spectra, RMS, marker navigation and short bursts alongside available reference channels. Inspect gaps before measuring a response.
 
 ## Analysis Forge
 
 - **Quality and planning** cover run integrity, event timing, EEG signal quality, line noise, eligible methods, dependencies and a locked analysis plan. Review incomplete or unavailable endpoints separately from completed calculations.
 - **Visual and numerical review** includes spectra, time-frequency and event-related responses, preprocessing comparisons and exploratory modules when the source supports them. Inspect the EEG recipe, channel map, intervals, reference and exclusions.
-- **Signal Quality & Cleaning Review** compares original, candidate and removed signals. Review discontinuities, exclusions and support by channel. [The signal guide](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/SIGNAL_REVIEW_GUIDE.md) explains the available methods and optional dependencies.
+- **Signal Quality & Cleaning Review** compares original, candidate and removed signals. Review discontinuities, exclusions and support by channel. [The signal guide](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.1.0/SIGNAL_REVIEW_GUIDE.md) explains the available methods and optional dependencies.
 - **Gamma Scalpel** retains 1.0 scoring, 2.0 screening and historical plans alongside [3.2 regional comparisons](gamma-scalpel.md). Inspect independent calibration, eye and muscle associations, retained movie positions, timing shifts, variance, sensitivity to frequency resolution and prior analyses. A remaining contrast alone cannot establish its neural origin.
 - **Study record** checks file fingerprints, reconnects a moved recording and links attempts to results. Review timing, alternative explanations, shared observations and follow-up visits in [study review](study-record.md) and [study tools](study-tools.md).
 
 ## Reporting, privacy and maintenance
 
-- Review per-module reports, local explanations, a consolidated summary, source tables and method credits. The PRAYCG AI Assistant offers a guided recording workflow. Review the proposed evidence and authorize any external provider request separately. Local analyses and benchmark demos work without a provider.
-- Use Research Exchange for study bundles, file ledgers and local PRAYCG DATA packages. Choose deliberately whether to include telemetry. A benchmark ZIP includes events and responses even when raw waveforms are absent. Review consent and identifiers before sharing.
+- Review per-module reports, local explanations, a consolidated summary, source tables and method credits. The PRAYCG AI Assistant offers a guided recording workflow. Review the proposed evidence and authorize any external provider request separately. Local analyses and guided demos work without a provider.
+- Use Research Exchange for study bundles, file ledgers and local PRAYCG DATA packages. Choose deliberately whether to include telemetry. A guided study ZIP includes events and responses even when raw waveforms are absent. Review consent and identifiers before sharing.
 - Setup includes the application, Live Monitor, supported hardware connectors and LabRecorder. Optional film packs, signal tools, event validation and Zuna reconstruction can be selected separately. Verify observed electrodes independently of reconstructed channels.
 - Use **Settings → Updates** to check for signed Public updates, import a signed local ZIP or restore a previous installation. Keep old recordings and their method versions together.
 
-[Read the workflow](workflow.md) · [Analysis details](analysis.md) · [Troubleshooting](troubleshooting.md) · [Methods and attribution](../../docs/attribution/alpha-12.0.0/README.md)
+[Read the workflow](workflow.md) · [Analysis details](analysis.md) · [Troubleshooting](troubleshooting.md) · [Methods and attribution](../../docs/attribution/alpha-12.1.0/README.md)

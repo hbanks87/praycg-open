@@ -17,6 +17,6 @@ The six-passage item-review prototype is distinct from the shipped Literary Pilo
 - [Literary sources and rights](../../protocols/decoder-gate-pilot/SOURCES_AND_RIGHTS.md)
 - [Original DGA method](../../measures/originals/offline-interpreter-v1-5-6/DGA_Decoder_Gate_Availability_Method_v1_5_6.md)
 
-Updated 9 December 2026 from completed project reviews; the linked earlier source documents retain their dates. Development chat: *DGA*.
+Review date · 9 December 2026
 
 [All theory topics](../README.md) · [Algorithms](../../algorithms/README.md)

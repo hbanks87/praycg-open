@@ -1,3 +1,5 @@
+> Historical proposal for Alpha 11.2.1. See [current setup](installation.md).
+
 # Proposed update: Public Alpha 11.2.1
 
 **PROPOSED — for review; this page does not announce a published release.**

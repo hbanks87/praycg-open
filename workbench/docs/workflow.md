@@ -2,11 +2,12 @@
 
 After [installing the Workbench](installation.md), choose an example, a saved recording or a new study. Use the [feature list](features.md) to find a tool. If you already have an XDF, skip the acquisition steps.
 
-## Start with a benchmark
+## Start with a guided task
 
-1. Open **Choose Protocol → Neuroscience benchmarks** or **Analysis Forge → Benchmarks**. Search for `p3`, select Visual P3b, then **Demo**.
-2. Choose **View report**. Check the simulation label, trial counts and difference between conditions. **Private bundle** saves the report and task events. Test the resulting file with **Verify ZIP…**.
-3. For a real pilot, follow the [benchmark procedure](benchmarks.md#record-and-score-a-pilot) to rehearse, record the unique markers, attach the corresponding signal and score the run. These studies keep their own reports outside the Protocol Atlas session workflow.
+1. Open **Protocol Atlas → Guided tour**. Compare the generated P3 recording and flat control. Both can be reopened from **Saved studies**.
+2. Search the Atlas by task or question. Use a guided demonstration, practice a task or select a full protocol. Analysis presets open existing epochs.
+3. To attach real data, stop LabRecorder, choose the saved attempt and use **Find matched XDF**. Review the run ID, marker order, source and units. Resolve multiple matches explicitly.
+4. Open the report and evidence folder. **Analysis Forge → Results** links to the last guided result. See [record and score a pilot](benchmarks.md#record-and-score-a-pilot).
 
 ## Start with a synthetic example
 

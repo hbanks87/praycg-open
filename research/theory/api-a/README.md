@@ -1,5 +1,7 @@
 # Autonomic availability and API-A
 
+The forecast missed the planned 5% improvement. [API-A · 24 December study](../../publications/README.md#api-a)
+
 API-A combines baseline-referenced heart rate, RMSSD, SDNN and the magnitude of heart-rate slope. Its proposed interpretation is regulated autonomic availability, tested against an independently specified demand or regulatory outcome.
 
 The fixed score is −0.35 z(ΔHR) + 0.35 z(ΔRMSSD) + 0.15 z(ΔSDNN) − 0.15 z(Δ|HR slope|). The reference, window and cleaner belong to the definition.

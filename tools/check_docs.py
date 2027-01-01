@@ -9,6 +9,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 import argparse
 import html
+import hashlib
 import json
 import posixpath
 import re
@@ -153,6 +154,45 @@ def audit(root):
         for value in required:
             if value not in text:
                 errors.append({'source': name, 'type': 'release_reference', 'expected': value})
+    papers = json.loads((root / 'research/publications/CATALOG.json').read_text(encoding='utf8'))
+    index = (root / 'research/publications/README.md').read_text(encoding='utf8')
+    coverage = (root / 'research/reproducibility/README.md').read_text(encoding='utf8')
+    if len(set(p['family'] for p in papers['papers'])) != len(papers['papers']):
+        errors.append({'type': 'duplicate_paper'})
+    if set(p['tag'] for p in papers['papers']) != set(catalog['research_tags']):
+        errors.append({'type': 'paper_edition_mismatch'})
+    for p in papers['papers']:
+        if (p['pdf']['browser_download_url'] not in coverage or not p['materials'].strip()
+                or p['release'] not in index or not p['source'].strip()):
+            errors.append({'type': 'paper_coverage', 'source': p['family']})
+        for asset in [p['pdf'], *p['supplements']]:
+            if asset['browser_download_url'] not in index or not re.fullmatch(r'sha256:[0-9a-f]{64}', asset['digest']):
+                errors.append({'type': 'paper_reference', 'source': asset['name']})
+    cff = (root / 'CITATION.cff').read_text(encoding='utf8')
+    version = catalog['workbench_tag'].split('_A')[-1]
+    if (catalog['workbench_tag'] not in cff or 'version: "' + version + '"' not in cff
+            or 'date-released: ' + catalog['released'] not in cff):
+        errors.append({'type': 'software_citation'})
+    for name in ('README.md', 'workbench/README.md', 'workbench/docs/installation.md',
+                 'workbench/docs/workflow.md', 'workbench/docs/benchmarks.md'):
+        body = (root / name).read_text(encoding='utf8')
+        if 'Protocol Atlas' not in body or re.search(r'(?i)(open|choose|click) (?:the )?\*{0,2}neuroscience benchmarks', body):
+            errors.append({'type': 'atlas_navigation', 'source': name})
+    data = json.loads((root / 'data/CATALOG.json').read_text(encoding='utf8'))
+    entries = set()
+    if data['schema'] != 'PRAYCG_DATA_CATALOG_1.0' or len(data['studies']) > 500:
+        errors.append({'type': 'data_catalog'})
+    for d in data['studies']:
+        path = d['path']
+        key = (d['id'], d['version'])
+        if key in entries or not re.fullmatch(r'[A-Za-z0-9_-]+/STUDY\.json', path):
+            errors.append({'type': 'data_identity'})
+            continue
+        entries.add(key)
+        blob = (root / 'data' / path).read_bytes()
+        record = json.loads(blob)
+        if hashlib.sha256(blob).hexdigest() != d['sha256'] or any(record[k] != d[k] for k in ('id', 'version', 'status')):
+            errors.append({'type': 'data_record', 'source': path})
     return {'counts': dict(counts), 'errors': errors,
             'historical_reference_issues': historical, 'external_urls': external}
 

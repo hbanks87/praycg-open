@@ -34,3 +34,10 @@ Do not claim that PRAYCG demonstrates consciousness, clinical efficacy, cellular
 Identify upstream sources, exact versions or commits, applicable notices and material modifications. Preserve original notices. Citation and software availability do not by themselves establish permission or scientific validity.
 
 [Attribution](CITATIONS_AND_ATTRIBUTION.md) · [License](LICENSE.md) · [Code of conduct](CODE_OF_CONDUCT.md)
+
+
+## Checking a release
+
+Run `python tools/check_docs.py` to check maintained links, navigation, the software citation and catalogs. Run `python research/reproducibility/check_examples.py` for the timing examples. Run `python tools/check_public_releases.py` after publication to compare public release assets, paper versions and hashes with GitHub. The last command needs internet access.
+
+When adding a paper, update the publication catalog, its reading page and the matching materials entry. If an older deposit is intentionally outside the current list, retain the exact file digest and give the reason.

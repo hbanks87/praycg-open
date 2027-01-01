@@ -6,8 +6,8 @@ Keep the recording, original receipt and error details while investigating. Chec
 
 | Symptom | Check or next action |
 | --- | --- |
-| Download has no application launchers | Download the named [`PRAYCG_Workbench_Public_Alpha_12_0_0.zip`](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.0.0/PRAYCG_Workbench_Public_Alpha_12_0_0.zip) release asset. GitHub source archives are repository snapshots. |
-| Installation or first launch fails | Confirm native Windows Python 3.11 with Tcl/Tk, extract into a new writable folder and run `INSTALL.bat`, then `START_PRAYCG.bat`. Retain the failing component's installer output. Core, Live Monitor and Hardware Connectors have separate environments; follow the [installation guide](installation.md). |
+| Download has no application launchers | Download the named [`PRAYCG_Workbench_Public_Alpha_12_1_0.zip`](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.1.0/PRAYCG_Workbench_Public_Alpha_12_1_0.zip) release asset. GitHub source archives are repository snapshots. |
+| Installation or first launch fails | Extract the entire package to a new writable folder. Check the setup log for the bundled Python runtime. Retry the offline option to separate a download failure from a launch problem. |
 | Signed ZIP import is rejected | Use the matching Public ZIP and its exact `.zip.update.json` companion from the release. Edition, signature, archive and state checks must pass. Do not change hashes or bypass signature checks. |
 | Update preparation fails or appears incomplete | In **Settings → Updates**, choose **Open update folder / logs**. Prepared updates live under the edition's folder in `%LOCALAPPDATA%\PRAYCG\updates`. Dependencies can require internet access or cached packages even with a local ZIP. Preserve the existing installation and inspect the recorded failure. |
 | Update/restart is blocked | Finish acquisition, analyses, provider requests and exports; stop/save LabRecorder and close running viewers/tools. Active ownership and jobs block restart. **Cancel preparation safely** waits for a safe boundary. |

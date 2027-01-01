@@ -25,6 +25,6 @@ The next test must first qualify the measurement and template on independent sup
 - [CET-R sensory comparison](../../studies/cetr/README.md)
 - [Pilot methods and limitations](../../studies/reports/README.md)
 
-Updated 9 December 2026 from completed project reviews; the linked earlier source documents retain their dates. Development chat: *Start EET review*.
+Review date · 9 December 2026
 
 [All theory topics](../README.md) · [Algorithms](../../algorithms/README.md)

@@ -1,6 +1,6 @@
 # Stimuli and examples
 
-Choose a demonstration, a screening master or a preparation recipe. The [public stimulus catalog](stimulus-masters/README.md) identifies the packs available for installation.
+For a first experiment, open **Protocol Atlas → Guided tour**. Both P3 recordings are synthetic and work offline. For the full recording-to-analysis example, use **INSTALL → Create synthetic example**. The [public stimulus catalog](stimulus-masters/README.md) identifies the packs available for installation.
 
 | Your task | Start here | What you receive |
 | --- | --- | --- |
