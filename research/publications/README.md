@@ -4,11 +4,17 @@ How much does a timestamp change a result? Can a screen remove the response we h
 
 Hoyt Banks · Public research drafts awaiting peer review. Each entry links to the paper and its exact edition. [Reproduction guide](../reproducibility/README.md) · [Citations and checksums](CATALOG.json) · [Study directory](../studies/README.md)
 
+**[Download the 19 PDFs together](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/PRAYCG_Research_Reading_Edition_1_0_0.zip)** · [Reading edition 1.0.0](https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102) · 2 January 2027
+
+The twelve studies below keep their original dates, methods and results. The new edition shortens repeated qualifications and places limitations beside the findings they affect. Each paper title opens the edited PDF. The version beside it links to the original deposit.
+
+[Timing and measurement](#timing-and-measurement) · [Gamma and artifact control](#gamma-and-artifact-control) · [Theory and commentary](#theory-and-commentary)
+
 ## Timing and measurement
 
 ### LabRecorder timestamps
 
-**[When can an omitted XDF timestamp be recovered?](https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.5-20261224/Timestamp_recovery_v0_5.pdf)** · [0.5](https://github.com/hbanks87/praycg-open/releases/tag/labrecorder-timestamps-v0.5-20261224) · [Recovery examples S1](https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.5-20261224/S1_Recovery_limits.pdf)
+**[When can an omitted XDF timestamp be recovered?](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/Timestamp_recovery_v0_5_ed1.pdf)** · [0.5](https://github.com/hbanks87/praycg-open/releases/tag/labrecorder-timestamps-v0.5-20261224) · [Recovery examples S1](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/S1_Recovery_limits_ed1.pdf)
 
 24 Dec 2026 · Writer simulations, a masked challenge and 49 public XDF files
 
@@ -16,7 +22,7 @@ The rule recovered 940 of 1,173 timing errors in a masked challenge. All 233 mis
 
 ### Timestamp smoothing
 
-**[When timestamp smoothing moves an EEG event to the wrong sample](https://github.com/hbanks87/praycg-open/releases/download/timestamp-smoothing-v0.1-20261224/Timestamp_smoothing_v0_1.pdf)** · [0.1](https://github.com/hbanks87/praycg-open/releases/tag/timestamp-smoothing-v0.1-20261224) · [Bench protocol 1.0](https://github.com/hbanks87/praycg-open/releases/download/timestamp-smoothing-v0.1-20261224/Bench_Protocol_v1_0.pdf)
+**[When timestamp smoothing moves an EEG event to the wrong sample](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/Timestamp_smoothing_v0_1_ed1.pdf)** · [0.1](https://github.com/hbanks87/praycg-open/releases/tag/timestamp-smoothing-v0.1-20261224) · [Bench protocol 1.0](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/Bench_Protocol_v1_0_ed1.pdf)
 
 24 Dec 2026 · Five people, 1,406 visual events and simulated timing disruptions
 
@@ -24,7 +30,7 @@ Smoothing reduced average error from 9.93 to 4.33 rows but worsened 265 of 1,406
 
 ### SMED timing
 
-**[One marker, three sample indices](https://github.com/hbanks87/praycg-open/releases/download/smed-timing-v0.3-20261224/SMED_Timing_v0_3.pdf)** · [0.3](https://github.com/hbanks87/praycg-open/releases/tag/smed-timing-v0.3-20261224)
+**[One marker, three sample indices](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/SMED_Timing_v0_3_ed1.pdf)** · [0.3](https://github.com/hbanks87/praycg-open/releases/tag/smed-timing-v0.3-20261224)
 
 24 Dec 2026 · SMED recordings, two per participant
 
@@ -32,7 +38,7 @@ Matching by onset time reproduced every smoothed visual prediction. The supplied
 
 ### Dual optical timing
 
-**[Two light sensors and two acquisition clocks](https://github.com/hbanks87/praycg-open/releases/download/dual-optical-timing-v0.3-20261224/Dual_Optical_v0_3.pdf)** · [0.3](https://github.com/hbanks87/praycg-open/releases/tag/dual-optical-timing-v0.3-20261224)
+**[Two light sensors and two acquisition clocks](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/Dual_Optical_v0_3_ed1.pdf)** · [0.3](https://github.com/hbanks87/praycg-open/releases/tag/dual-optical-timing-v0.3-20261224)
 
 24 Dec 2026 · Two off-body Cerelog and Cyton+Daisy captures with ALS-PT19 sensors
 
@@ -40,7 +46,7 @@ The two historical held-out 95th percentiles were 7.30 and 5.25 ms. All six comp
 
 ### Burst morphology
 
-**[How burst morphology can reverse apparent gamma–theta temporal order](https://github.com/hbanks87/praycg-open/releases/download/burst-morphology-v0.5-20261224/Burst_Morphology_v0_5.pdf)** · [0.5](https://github.com/hbanks87/praycg-open/releases/tag/burst-morphology-v0.5-20261224)
+**[How burst morphology can reverse apparent gamma–theta temporal order](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/Burst_Morphology_v0_5_ed1.pdf)** · [0.5](https://github.com/hbanks87/praycg-open/releases/tag/burst-morphology-v0.5-20261224)
 
 24 Dec 2026 · Constructed burst pairs and a secondary motor-imagery comparison
 
@@ -50,7 +56,7 @@ Changing burst shape reversed the lag score with both peak times fixed. Each sam
 
 ### Gamma Scalpel screening
 
-**[When EEG artifact screening rejects the response under study](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-screening-v2.1-20261224/Gamma_Scalpel_Screening_v2_1.pdf)** · [2.1](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-screening-v2.1-20261224)
+**[When EEG artifact screening rejects the response under study](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/Gamma_Scalpel_Screening_v2_1_ed1.pdf)** · [2.1](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-screening-v2.1-20261224)
 
 24 Dec 2026 · EESM19, Cardiff, speech and phantom comparisons
 
@@ -58,7 +64,7 @@ Adding a gamma burst made some windows less likely to survive screening. Peak-to
 
 ### Gamma Scalpel correction
 
-**[When timing errors turn gamma subtraction into a source of false detections](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-correction-v0.3-20261224/Gamma_Correction_v0_3.pdf)** · [0.3](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-correction-v0.3-20261224)
+**[When timing errors turn gamma subtraction into a source of false detections](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/Gamma_Correction_v0_3_ed1.pdf)** · [0.3](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-correction-v0.3-20261224)
 
 24 Dec 2026 · Speech data from OpenNeuro ds005403 and two simulated clocks
 
@@ -68,7 +74,7 @@ With two simulated clocks, recovery reached 53.22% and 34.04% at the two frequen
 
 ### MRED
 
-**[When the competing connection wins](https://github.com/hbanks87/praycg-open/releases/download/mred-research-v0.6-20261224/MRED_v0_6.pdf)** · [0.6](https://github.com/hbanks87/praycg-open/releases/tag/mred-research-v0.6-20261224)
+**[When the competing connection wins](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/MRED_v0_6_ed1.pdf)** · [0.6](https://github.com/hbanks87/praycg-open/releases/tag/mred-research-v0.6-20261224)
 
 24 Dec 2026 · Grob and colleagues’ animation study, 232 episodes from 61 viewers
 
@@ -76,7 +82,7 @@ Relationship ratings improved prediction of a later choice by 36.69%. The gain f
 
 ### NUPI
 
-**[Timing sensitivity of paired heart-rate classifications](https://github.com/hbanks87/praycg-open/releases/download/nupi-window-stability-20261224/NUPI_Window_Stability_20261224.pdf)** · [24 Dec 2026](https://github.com/hbanks87/praycg-open/releases/tag/nupi-window-stability-20261224)
+**[Timing sensitivity of paired heart-rate classifications](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/NUPI_Window_Stability_20261224_ed1.pdf)** · [24 Dec 2026](https://github.com/hbanks87/praycg-open/releases/tag/nupi-window-stability-20261224)
 
 24 Dec 2026 · Heart-rate comparisons across four datasets
 
@@ -84,7 +90,7 @@ In the quiet-rest comparison, five of 44 people met the rule at each of two star
 
 ### CET-R
 
-**[How much acoustic information survives an EEG encoding model?](https://github.com/hbanks87/praycg-open/releases/download/cetr-research-v0.5-20261224/CET_R_v0_5.pdf)** · [0.5](https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.5-20261224)
+**[How much acoustic information survives an EEG encoding model?](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/CET_R_v0_5_ed1.pdf)** · [0.5](https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.5-20261224)
 
 24 Dec 2026 · Continuous speech and a separate degraded-speech comparison
 
@@ -92,7 +98,7 @@ The best mean error reduction was 0.23411% in continuous speech. Acoustic featur
 
 ### API-A
 
-**[Does a cardiac index improve forecasts of game performance?](https://github.com/hbanks87/praycg-open/releases/download/api-a-research-v0.4-20261224/API_A_v0_4.pdf)** · [0.4](https://github.com/hbanks87/praycg-open/releases/tag/api-a-research-v0.4-20261224)
+**[Does a cardiac index improve forecasts of game performance?](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/API_A_v0_4_ed1.pdf)** · [0.4](https://github.com/hbanks87/praycg-open/releases/tag/api-a-research-v0.4-20261224)
 
 24 Dec 2026 · CEPAV game performance records
 
@@ -100,11 +106,21 @@ The index improved on a simpler training-selected rival by 0.062%, far short of 
 
 ### Action or relationship
 
-**[Does neural activity follow an action or its narrative relationship?](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/04_Action_or_Relationship_v0_2.pdf)** · [0.2](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.16.0)
+**[Does neural activity follow an action or its narrative relationship?](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/04_Action_or_Relationship_v0_2_ed1.pdf)** · [0.2](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.16.0)
 
 15 Dec 2026 · Two edits of each film in the same 34 viewers
 
 When each viewer had equal weight, two films pointed in opposite directions. The primary film’s two edits also disagreed. This revision compares saved summaries. Read the two update pages before the earlier text.
+
+## Theory and commentary
+
+These documents cover proposals and their history. The [current theory guide](../theory/master/README.md) follows the revisions to the original framework.
+
+- [PRAYCG working theoretical paper · 0.6](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/PRAYCG_Working_Theory_v0_6_ed1.pdf). An early account of the three film conditions. The current theory guide tracks the later revisions.
+- [State-locked handoff compendium · 1.0](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/State_Locked_Handoff_Compendium_v1_0_ed1.pdf). Read this first for both the model and the analysis. The two shorter notes below present its parts separately.
+- [State-locked handoff model · 1.0](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/State_Locked_Handoff_Model_v1_0_ed1.pdf). The hypothesis behind aligning responses to an individual transition.
+- [State-locked handoff analysis · 1.0](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/State_Locked_Handoff_Analysis_v1_0_ed1.pdf). The rules for comparing transition time with film time, including failure criteria.
+- [Schrödinger’s Protocol · 1.1](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/Schrodingers_Protocol_v1_1_ed1.pdf). A personal essay on why it took so much equipment to ask whether care leaves a trace.
 
 ## Film pilot
 
@@ -112,4 +128,4 @@ When each viewer had equal weight, two films pointed in opposite directions. The
 
 ## Citation and earlier editions
 
-Cite Hoyt Banks, the year, full title, version, research draft status and the specific release link. The [bibliography](../bibliography/README.md) records upstream data and method sources. [Earlier research deposits](../../docs/release-history/README.md#research-releases) retain their own scope and dates.
+Cite Hoyt Banks, the original year, paper title and study version. For this text, add “Reading edition 1.0.0, 2 January 2027” and the [collection link](https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102). The [bibliography](../bibliography/README.md) records upstream data and method sources. [Earlier research deposits](../../docs/release-history/README.md#research-releases) retain their own scope and dates.

@@ -7,20 +7,20 @@
       "title": "When can an omitted XDF timestamp be recovered?",
       "author": "Hoyt Banks",
       "status": "public research draft",
-      "tag": "labrecorder-timestamps-v0.5-20261224",
-      "release": "https://github.com/hbanks87/praycg-open/releases/tag/labrecorder-timestamps-v0.5-20261224",
+      "tag": "praycg-research-edition-v1.0.0-20270102",
+      "release": "https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
       "pdf": {
-        "name": "Timestamp_recovery_v0_5.pdf",
-        "digest": "sha256:1bd0c4a644d211071fbc64a1dae38c40e4f8f013caad93279a1301dac81c9d2a",
-        "size": 657243,
-        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.5-20261224/Timestamp_recovery_v0_5.pdf"
+        "name": "Timestamp_recovery_v0_5_ed1.pdf",
+        "digest": "sha256:a73870108dbead24c3372af7697d71f7a3751ddb73867b00b8d9840f9a70e359",
+        "size": 692371,
+        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/Timestamp_recovery_v0_5_ed1.pdf"
       },
       "supplements": [
         {
-          "name": "S1_Recovery_limits.pdf",
-          "digest": "sha256:6bdc95c4029188e57bb42a2185849487597c2819635135652a69d77550aa8041",
-          "size": 132647,
-          "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.5-20261224/S1_Recovery_limits.pdf"
+          "name": "S1_Recovery_limits_ed1.pdf",
+          "digest": "sha256:b5a13240d043b87fee0553a47f00fc08ed657ca8602c040bcb2b5671c1d4a650",
+          "size": 154377,
+          "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/S1_Recovery_limits_ed1.pdf"
         }
       ],
       "result": "The rule recovered 940 of 1,173 timing errors in a masked challenge. All 233 missed errors were ambiguous.",
@@ -29,7 +29,26 @@
       "source": "Writer simulations, a masked challenge and 49 public XDF files",
       "subtitle": "A masked evaluation of LabRecorder timing errors",
       "date": "2026-12-24",
-      "citation": "Hoyt Banks. (2026-12-24). When can an omitted XDF timestamp be recovered? A masked evaluation of LabRecorder timing errors. PRAYCG, public research draft 0.5. https://github.com/hbanks87/praycg-open/releases/tag/labrecorder-timestamps-v0.5-20261224"
+      "citation": "Hoyt Banks. (2026-12-24). When can an omitted XDF timestamp be recovered? A masked evaluation of LabRecorder timing errors. PRAYCG, public research draft 0.5. Reading edition 1.0.0 (2027-01-02). https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
+      "original": {
+        "tag": "labrecorder-timestamps-v0.5-20261224",
+        "release": "https://github.com/hbanks87/praycg-open/releases/tag/labrecorder-timestamps-v0.5-20261224",
+        "citation": "Hoyt Banks. (2026-12-24). When can an omitted XDF timestamp be recovered? A masked evaluation of LabRecorder timing errors. PRAYCG, public research draft 0.5. https://github.com/hbanks87/praycg-open/releases/tag/labrecorder-timestamps-v0.5-20261224",
+        "pdf": {
+          "name": "Timestamp_recovery_v0_5.pdf",
+          "digest": "sha256:1bd0c4a644d211071fbc64a1dae38c40e4f8f013caad93279a1301dac81c9d2a",
+          "size": 657243,
+          "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.5-20261224/Timestamp_recovery_v0_5.pdf"
+        },
+        "supplements": [
+          {
+            "name": "S1_Recovery_limits.pdf",
+            "digest": "sha256:6bdc95c4029188e57bb42a2185849487597c2819635135652a69d77550aa8041",
+            "size": 132647,
+            "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.5-20261224/S1_Recovery_limits.pdf"
+          }
+        ]
+      }
     },
     {
       "family": "Timestamp smoothing",
@@ -37,20 +56,20 @@
       "title": "When timestamp smoothing moves an EEG event to the wrong sample",
       "author": "Hoyt Banks",
       "status": "public research draft",
-      "tag": "timestamp-smoothing-v0.1-20261224",
-      "release": "https://github.com/hbanks87/praycg-open/releases/tag/timestamp-smoothing-v0.1-20261224",
+      "tag": "praycg-research-edition-v1.0.0-20270102",
+      "release": "https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
       "pdf": {
-        "name": "Timestamp_smoothing_v0_1.pdf",
-        "digest": "sha256:0a056a706b498e80a70f8051b8deda1ec84d482bf7427d45a62d19f0fda5655f",
-        "size": 331159,
-        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/timestamp-smoothing-v0.1-20261224/Timestamp_smoothing_v0_1.pdf"
+        "name": "Timestamp_smoothing_v0_1_ed1.pdf",
+        "digest": "sha256:e98efe8a2381316fcb18312b6f93c9ccf029f4b0f34aed3afb9d99dcec10e7c3",
+        "size": 399867,
+        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/Timestamp_smoothing_v0_1_ed1.pdf"
       },
       "supplements": [
         {
-          "name": "Bench_Protocol_v1_0.pdf",
-          "digest": "sha256:d8053a5a4659a2cf7966012c8b1f15c35fa2cd1a019b501815c168e37048e20d",
-          "size": 227834,
-          "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/timestamp-smoothing-v0.1-20261224/Bench_Protocol_v1_0.pdf"
+          "name": "Bench_Protocol_v1_0_ed1.pdf",
+          "digest": "sha256:de7755c132bfed6047fcec869bf2bace4ad51c0e613814e59b40785ed9fb7d14",
+          "size": 273592,
+          "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/Bench_Protocol_v1_0_ed1.pdf"
         }
       ],
       "result": "Smoothing reduced average error from 9.93 to 4.33 rows but worsened 265 of 1,406 predictions.",
@@ -59,7 +78,26 @@
       "source": "Five people, 1,406 visual events and simulated timing disruptions",
       "subtitle": "",
       "date": "2026-12-24",
-      "citation": "Hoyt Banks. (2026-12-24). When timestamp smoothing moves an EEG event to the wrong sample. PRAYCG, public research draft 0.1. https://github.com/hbanks87/praycg-open/releases/tag/timestamp-smoothing-v0.1-20261224"
+      "citation": "Hoyt Banks. (2026-12-24). When timestamp smoothing moves an EEG event to the wrong sample. PRAYCG, public research draft 0.1. Reading edition 1.0.0 (2027-01-02). https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
+      "original": {
+        "tag": "timestamp-smoothing-v0.1-20261224",
+        "release": "https://github.com/hbanks87/praycg-open/releases/tag/timestamp-smoothing-v0.1-20261224",
+        "citation": "Hoyt Banks. (2026-12-24). When timestamp smoothing moves an EEG event to the wrong sample. PRAYCG, public research draft 0.1. https://github.com/hbanks87/praycg-open/releases/tag/timestamp-smoothing-v0.1-20261224",
+        "pdf": {
+          "name": "Timestamp_smoothing_v0_1.pdf",
+          "digest": "sha256:0a056a706b498e80a70f8051b8deda1ec84d482bf7427d45a62d19f0fda5655f",
+          "size": 331159,
+          "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/timestamp-smoothing-v0.1-20261224/Timestamp_smoothing_v0_1.pdf"
+        },
+        "supplements": [
+          {
+            "name": "Bench_Protocol_v1_0.pdf",
+            "digest": "sha256:d8053a5a4659a2cf7966012c8b1f15c35fa2cd1a019b501815c168e37048e20d",
+            "size": 227834,
+            "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/timestamp-smoothing-v0.1-20261224/Bench_Protocol_v1_0.pdf"
+          }
+        ]
+      }
     },
     {
       "family": "SMED timing",
@@ -67,13 +105,13 @@
       "title": "One marker, three sample indices",
       "author": "Hoyt Banks",
       "status": "public research draft",
-      "tag": "smed-timing-v0.3-20261224",
-      "release": "https://github.com/hbanks87/praycg-open/releases/tag/smed-timing-v0.3-20261224",
+      "tag": "praycg-research-edition-v1.0.0-20270102",
+      "release": "https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
       "pdf": {
-        "name": "SMED_Timing_v0_3.pdf",
-        "digest": "sha256:d406cfb6f34e716785321c8eebdd569762c9dc615fc44364ff3963a0f0061b18",
-        "size": 131634,
-        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/smed-timing-v0.3-20261224/SMED_Timing_v0_3.pdf"
+        "name": "SMED_Timing_v0_3_ed1.pdf",
+        "digest": "sha256:0dd0145bea75f450e0b59754752dab57228cd43c2c648a01c1018dd2fb888f49",
+        "size": 170761,
+        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/SMED_Timing_v0_3_ed1.pdf"
       },
       "supplements": [],
       "result": "Matching by onset time reproduced every smoothed visual prediction. The supplied row and fitted time differed by a median 2.017 seconds on the last visual trial.",
@@ -82,7 +120,19 @@
       "source": "SMED recordings, two per participant",
       "subtitle": "Timing sensitivity in the SMED EEG dataset",
       "date": "2026-12-24",
-      "citation": "Hoyt Banks. (2026-12-24). One marker, three sample indices. Timing sensitivity in the SMED EEG dataset. PRAYCG, public research draft 0.3. https://github.com/hbanks87/praycg-open/releases/tag/smed-timing-v0.3-20261224"
+      "citation": "Hoyt Banks. (2026-12-24). One marker, three sample indices. Timing sensitivity in the SMED EEG dataset. PRAYCG, public research draft 0.3. Reading edition 1.0.0 (2027-01-02). https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
+      "original": {
+        "tag": "smed-timing-v0.3-20261224",
+        "release": "https://github.com/hbanks87/praycg-open/releases/tag/smed-timing-v0.3-20261224",
+        "citation": "Hoyt Banks. (2026-12-24). One marker, three sample indices. Timing sensitivity in the SMED EEG dataset. PRAYCG, public research draft 0.3. https://github.com/hbanks87/praycg-open/releases/tag/smed-timing-v0.3-20261224",
+        "pdf": {
+          "name": "SMED_Timing_v0_3.pdf",
+          "digest": "sha256:d406cfb6f34e716785321c8eebdd569762c9dc615fc44364ff3963a0f0061b18",
+          "size": 131634,
+          "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/smed-timing-v0.3-20261224/SMED_Timing_v0_3.pdf"
+        },
+        "supplements": []
+      }
     },
     {
       "family": "Dual optical timing",
@@ -90,13 +140,13 @@
       "title": "Two light sensors and two acquisition clocks",
       "author": "Hoyt Banks",
       "status": "public research draft",
-      "tag": "dual-optical-timing-v0.3-20261224",
-      "release": "https://github.com/hbanks87/praycg-open/releases/tag/dual-optical-timing-v0.3-20261224",
+      "tag": "praycg-research-edition-v1.0.0-20270102",
+      "release": "https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
       "pdf": {
-        "name": "Dual_Optical_v0_3.pdf",
-        "digest": "sha256:6e9d9c963c27a76c25058305094c5d6e082efd019efa3235127086c364007b3c",
-        "size": 227178,
-        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/dual-optical-timing-v0.3-20261224/Dual_Optical_v0_3.pdf"
+        "name": "Dual_Optical_v0_3_ed1.pdf",
+        "digest": "sha256:ccd242736d704b300ad3ecd6b1cc69c47e408bdfc7a56a7a7aa7f76bcca985f0",
+        "size": 282087,
+        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/Dual_Optical_v0_3_ed1.pdf"
       },
       "supplements": [],
       "result": "The two historical held-out 95th percentiles were 7.30 and 5.25 ms. All six comparisons using the higher Cyton crossing exceeded 10 ms.",
@@ -105,7 +155,19 @@
       "source": "Two off-body Cerelog and Cyton+Daisy captures with ALS-PT19 sensors",
       "subtitle": "Relative optical agreement and a separate marker-to-light test",
       "date": "2026-12-24",
-      "citation": "Hoyt Banks. (2026-12-24). Two light sensors and two acquisition clocks. Relative optical agreement and a separate marker-to-light test. PRAYCG, public research draft 0.3. https://github.com/hbanks87/praycg-open/releases/tag/dual-optical-timing-v0.3-20261224"
+      "citation": "Hoyt Banks. (2026-12-24). Two light sensors and two acquisition clocks. Relative optical agreement and a separate marker-to-light test. PRAYCG, public research draft 0.3. Reading edition 1.0.0 (2027-01-02). https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
+      "original": {
+        "tag": "dual-optical-timing-v0.3-20261224",
+        "release": "https://github.com/hbanks87/praycg-open/releases/tag/dual-optical-timing-v0.3-20261224",
+        "citation": "Hoyt Banks. (2026-12-24). Two light sensors and two acquisition clocks. Relative optical agreement and a separate marker-to-light test. PRAYCG, public research draft 0.3. https://github.com/hbanks87/praycg-open/releases/tag/dual-optical-timing-v0.3-20261224",
+        "pdf": {
+          "name": "Dual_Optical_v0_3.pdf",
+          "digest": "sha256:6e9d9c963c27a76c25058305094c5d6e082efd019efa3235127086c364007b3c",
+          "size": 227178,
+          "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/dual-optical-timing-v0.3-20261224/Dual_Optical_v0_3.pdf"
+        },
+        "supplements": []
+      }
     },
     {
       "family": "Burst morphology",
@@ -113,13 +175,13 @@
       "title": "How burst morphology can reverse apparent gamma–theta temporal order",
       "author": "Hoyt Banks",
       "status": "public research draft",
-      "tag": "burst-morphology-v0.5-20261224",
-      "release": "https://github.com/hbanks87/praycg-open/releases/tag/burst-morphology-v0.5-20261224",
+      "tag": "praycg-research-edition-v1.0.0-20270102",
+      "release": "https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
       "pdf": {
-        "name": "Burst_Morphology_v0_5.pdf",
-        "digest": "sha256:3ee76a1b988e2a14d552e5a301f955868bea5f4d9fd8e682c16efff90bad9075",
-        "size": 134419,
-        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/burst-morphology-v0.5-20261224/Burst_Morphology_v0_5.pdf"
+        "name": "Burst_Morphology_v0_5_ed1.pdf",
+        "digest": "sha256:46a33b010218a5d2b84d7a002f883d181b6a1c13cd0ce6b6753f78788b9d32f4",
+        "size": 159565,
+        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/Burst_Morphology_v0_5_ed1.pdf"
       },
       "supplements": [],
       "result": "Changing burst shape reversed the lag score with both peak times fixed.",
@@ -128,7 +190,19 @@
       "source": "Constructed burst pairs and a secondary motor-imagery comparison",
       "subtitle": "",
       "date": "2026-12-24",
-      "citation": "Hoyt Banks. (2026-12-24). How burst morphology can reverse apparent gamma–theta temporal order. PRAYCG, public research draft 0.5. https://github.com/hbanks87/praycg-open/releases/tag/burst-morphology-v0.5-20261224"
+      "citation": "Hoyt Banks. (2026-12-24). How burst morphology can reverse apparent gamma–theta temporal order. PRAYCG, public research draft 0.5. Reading edition 1.0.0 (2027-01-02). https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
+      "original": {
+        "tag": "burst-morphology-v0.5-20261224",
+        "release": "https://github.com/hbanks87/praycg-open/releases/tag/burst-morphology-v0.5-20261224",
+        "citation": "Hoyt Banks. (2026-12-24). How burst morphology can reverse apparent gamma–theta temporal order. PRAYCG, public research draft 0.5. https://github.com/hbanks87/praycg-open/releases/tag/burst-morphology-v0.5-20261224",
+        "pdf": {
+          "name": "Burst_Morphology_v0_5.pdf",
+          "digest": "sha256:3ee76a1b988e2a14d552e5a301f955868bea5f4d9fd8e682c16efff90bad9075",
+          "size": 134419,
+          "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/burst-morphology-v0.5-20261224/Burst_Morphology_v0_5.pdf"
+        },
+        "supplements": []
+      }
     },
     {
       "family": "Gamma Scalpel screening",
@@ -136,13 +210,13 @@
       "title": "When EEG artifact screening rejects the response under study",
       "author": "Hoyt Banks",
       "status": "public research draft",
-      "tag": "gamma-scalpel-screening-v2.1-20261224",
-      "release": "https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-screening-v2.1-20261224",
+      "tag": "praycg-research-edition-v1.0.0-20270102",
+      "release": "https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
       "pdf": {
-        "name": "Gamma_Scalpel_Screening_v2_1.pdf",
-        "digest": "sha256:884880f3fccb42d65cf4ffb8a25456d36e9c2b56c1dabe0ac9c505597fa4772f",
-        "size": 151732,
-        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-screening-v2.1-20261224/Gamma_Scalpel_Screening_v2_1.pdf"
+        "name": "Gamma_Scalpel_Screening_v2_1_ed1.pdf",
+        "digest": "sha256:bdbefc747628181d79ca5c2638229fe5de31c23d125678e6443603d28574dd32",
+        "size": 210987,
+        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/Gamma_Scalpel_Screening_v2_1_ed1.pdf"
       },
       "supplements": [],
       "result": "Adding a gamma burst made some windows less likely to survive screening. Peak-to-peak screening had lower amplitude error on a phantom.",
@@ -151,7 +225,19 @@
       "source": "EESM19, Cardiff, speech and phantom comparisons",
       "subtitle": "",
       "date": "2026-12-24",
-      "citation": "Hoyt Banks. (2026-12-24). When EEG artifact screening rejects the response under study. PRAYCG, public research draft 2.1. https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-screening-v2.1-20261224"
+      "citation": "Hoyt Banks. (2026-12-24). When EEG artifact screening rejects the response under study. PRAYCG, public research draft 2.1. Reading edition 1.0.0 (2027-01-02). https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
+      "original": {
+        "tag": "gamma-scalpel-screening-v2.1-20261224",
+        "release": "https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-screening-v2.1-20261224",
+        "citation": "Hoyt Banks. (2026-12-24). When EEG artifact screening rejects the response under study. PRAYCG, public research draft 2.1. https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-screening-v2.1-20261224",
+        "pdf": {
+          "name": "Gamma_Scalpel_Screening_v2_1.pdf",
+          "digest": "sha256:884880f3fccb42d65cf4ffb8a25456d36e9c2b56c1dabe0ac9c505597fa4772f",
+          "size": 151732,
+          "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-screening-v2.1-20261224/Gamma_Scalpel_Screening_v2_1.pdf"
+        },
+        "supplements": []
+      }
     },
     {
       "family": "Gamma Scalpel correction",
@@ -159,13 +245,13 @@
       "title": "When timing errors turn gamma subtraction into a source of false detections",
       "author": "Hoyt Banks",
       "status": "public research draft",
-      "tag": "gamma-scalpel-correction-v0.3-20261224",
-      "release": "https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-correction-v0.3-20261224",
+      "tag": "praycg-research-edition-v1.0.0-20270102",
+      "release": "https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
       "pdf": {
-        "name": "Gamma_Correction_v0_3.pdf",
-        "digest": "sha256:6a574e75af8c67c9b99db1b704d063f90ba4ee1e573516ad4769d9c3e0bfb1f6",
-        "size": 211607,
-        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-correction-v0.3-20261224/Gamma_Correction_v0_3.pdf"
+        "name": "Gamma_Correction_v0_3_ed1.pdf",
+        "digest": "sha256:9f06e5c5b9c5be217d56a7f443f33fd8205af4ae05bdd6c0fd1271c4eb92f7da",
+        "size": 246303,
+        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/Gamma_Correction_v0_3_ed1.pdf"
       },
       "supplements": [],
       "result": "With two simulated clocks, recovery reached 53.22% and 34.04% at the two frequencies. Both missed the sham criterion.",
@@ -174,7 +260,19 @@
       "source": "Speech data from OpenNeuro ds005403 and two simulated clocks",
       "subtitle": "A fixed-window test with speech recordings and a separate two-clock simulation",
       "date": "2026-12-24",
-      "citation": "Hoyt Banks. (2026-12-24). When timing errors turn gamma subtraction into a source of false detections. A fixed-window test with speech recordings and a separate two-clock simulation. PRAYCG, public research draft 0.3. https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-correction-v0.3-20261224"
+      "citation": "Hoyt Banks. (2026-12-24). When timing errors turn gamma subtraction into a source of false detections. A fixed-window test with speech recordings and a separate two-clock simulation. PRAYCG, public research draft 0.3. Reading edition 1.0.0 (2027-01-02). https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
+      "original": {
+        "tag": "gamma-scalpel-correction-v0.3-20261224",
+        "release": "https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-correction-v0.3-20261224",
+        "citation": "Hoyt Banks. (2026-12-24). When timing errors turn gamma subtraction into a source of false detections. A fixed-window test with speech recordings and a separate two-clock simulation. PRAYCG, public research draft 0.3. https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-correction-v0.3-20261224",
+        "pdf": {
+          "name": "Gamma_Correction_v0_3.pdf",
+          "digest": "sha256:6a574e75af8c67c9b99db1b704d063f90ba4ee1e573516ad4769d9c3e0bfb1f6",
+          "size": 211607,
+          "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-correction-v0.3-20261224/Gamma_Correction_v0_3.pdf"
+        },
+        "supplements": []
+      }
     },
     {
       "family": "MRED",
@@ -182,13 +280,13 @@
       "title": "When the competing connection wins",
       "author": "Hoyt Banks",
       "status": "public research draft",
-      "tag": "mred-research-v0.6-20261224",
-      "release": "https://github.com/hbanks87/praycg-open/releases/tag/mred-research-v0.6-20261224",
+      "tag": "praycg-research-edition-v1.0.0-20270102",
+      "release": "https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
       "pdf": {
-        "name": "MRED_v0_6.pdf",
-        "digest": "sha256:a6fc203e6a03e0fd72effb103da69fb1659fa384b2c8cf9087caf3d61208dd79",
-        "size": 185221,
-        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/mred-research-v0.6-20261224/MRED_v0_6.pdf"
+        "name": "MRED_v0_6_ed1.pdf",
+        "digest": "sha256:f6c4a95aeb02eda31ca0f27b4d747ea52522ec7f0e834e939ec27a776273ecbe",
+        "size": 230933,
+        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/MRED_v0_6_ed1.pdf"
       },
       "supplements": [],
       "result": "Relationship ratings improved prediction of a later choice by 36.69%. The gain fell to 0.27% after removing eight observations and refitting.",
@@ -197,7 +295,19 @@
       "source": "Grob and colleagues’ animation study, 232 episodes from 61 viewers",
       "subtitle": "Does relationship preference predict a later story choice beyond general understanding?",
       "date": "2026-12-24",
-      "citation": "Hoyt Banks. (2026-12-24). When the competing connection wins. Does relationship preference predict a later story choice beyond general understanding? PRAYCG, public research draft 0.6. https://github.com/hbanks87/praycg-open/releases/tag/mred-research-v0.6-20261224"
+      "citation": "Hoyt Banks. (2026-12-24). When the competing connection wins. Does relationship preference predict a later story choice beyond general understanding? PRAYCG, public research draft 0.6. Reading edition 1.0.0 (2027-01-02). https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
+      "original": {
+        "tag": "mred-research-v0.6-20261224",
+        "release": "https://github.com/hbanks87/praycg-open/releases/tag/mred-research-v0.6-20261224",
+        "citation": "Hoyt Banks. (2026-12-24). When the competing connection wins. Does relationship preference predict a later story choice beyond general understanding? PRAYCG, public research draft 0.6. https://github.com/hbanks87/praycg-open/releases/tag/mred-research-v0.6-20261224",
+        "pdf": {
+          "name": "MRED_v0_6.pdf",
+          "digest": "sha256:a6fc203e6a03e0fd72effb103da69fb1659fa384b2c8cf9087caf3d61208dd79",
+          "size": 185221,
+          "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/mred-research-v0.6-20261224/MRED_v0_6.pdf"
+        },
+        "supplements": []
+      }
     },
     {
       "family": "NUPI",
@@ -205,13 +315,13 @@
       "title": "Timing sensitivity of paired heart-rate classifications",
       "author": "Hoyt Banks",
       "status": "public research draft",
-      "tag": "nupi-window-stability-20261224",
-      "release": "https://github.com/hbanks87/praycg-open/releases/tag/nupi-window-stability-20261224",
+      "tag": "praycg-research-edition-v1.0.0-20270102",
+      "release": "https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
       "pdf": {
-        "name": "NUPI_Window_Stability_20261224.pdf",
-        "digest": "sha256:f046476f2440b2fe891e414a75790aad966cf9f6a78bd25ce54dd200cde01a6c",
-        "size": 288567,
-        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/nupi-window-stability-20261224/NUPI_Window_Stability_20261224.pdf"
+        "name": "NUPI_Window_Stability_20261224_ed1.pdf",
+        "digest": "sha256:c97e98d30a7074eb3d6c41d8ec08896beedfaa76b2d90de1853bcb3c514b0deb",
+        "size": 303188,
+        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/NUPI_Window_Stability_20261224_ed1.pdf"
       },
       "supplements": [],
       "result": "In the quiet-rest comparison, five of 44 people met the rule at each of two starting times. Only one person met it at both.",
@@ -220,7 +330,19 @@
       "source": "Heart-rate comparisons across four datasets",
       "subtitle": "A NUPI methods study of changing windows and stable counts",
       "date": "2026-12-24",
-      "citation": "Hoyt Banks. (2026-12-24). Timing sensitivity of paired heart-rate classifications. A NUPI methods study of changing windows and stable counts. PRAYCG, public research draft 24 Dec 2026. https://github.com/hbanks87/praycg-open/releases/tag/nupi-window-stability-20261224"
+      "citation": "Hoyt Banks. (2026-12-24). Timing sensitivity of paired heart-rate classifications. A NUPI methods study of changing windows and stable counts. PRAYCG, public research draft 24 Dec 2026. Reading edition 1.0.0 (2027-01-02). https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
+      "original": {
+        "tag": "nupi-window-stability-20261224",
+        "release": "https://github.com/hbanks87/praycg-open/releases/tag/nupi-window-stability-20261224",
+        "citation": "Hoyt Banks. (2026-12-24). Timing sensitivity of paired heart-rate classifications. A NUPI methods study of changing windows and stable counts. PRAYCG, public research draft 24 Dec 2026. https://github.com/hbanks87/praycg-open/releases/tag/nupi-window-stability-20261224",
+        "pdf": {
+          "name": "NUPI_Window_Stability_20261224.pdf",
+          "digest": "sha256:f046476f2440b2fe891e414a75790aad966cf9f6a78bd25ce54dd200cde01a6c",
+          "size": 288567,
+          "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/nupi-window-stability-20261224/NUPI_Window_Stability_20261224.pdf"
+        },
+        "supplements": []
+      }
     },
     {
       "family": "CET-R",
@@ -228,13 +350,13 @@
       "title": "How much acoustic information survives an EEG encoding model?",
       "author": "Hoyt Banks",
       "status": "public research draft",
-      "tag": "cetr-research-v0.5-20261224",
-      "release": "https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.5-20261224",
+      "tag": "praycg-research-edition-v1.0.0-20270102",
+      "release": "https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
       "pdf": {
-        "name": "CET_R_v0_5.pdf",
-        "digest": "sha256:a23d9be1f72a114a0d6a9bc699830be894a803bf1e8a06058d1a62ce2d537db6",
-        "size": 216124,
-        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/cetr-research-v0.5-20261224/CET_R_v0_5.pdf"
+        "name": "CET_R_v0_5_ed1.pdf",
+        "digest": "sha256:40035ff786f3f41a075b1bac9c769f72af6ef05d87ce11228b0b851f0f442cd0",
+        "size": 265796,
+        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/CET_R_v0_5_ed1.pdf"
       },
       "supplements": [],
       "result": "The best mean error reduction was 0.23411% in continuous speech. Acoustic features still predicted residual activity.",
@@ -243,7 +365,19 @@
       "source": "Continuous speech and a separate degraded-speech comparison",
       "subtitle": "A calibration and residual-prediction audit with a separate degraded-speech comparison",
       "date": "2026-12-24",
-      "citation": "Hoyt Banks. (2026-12-24). How much acoustic information survives an EEG encoding model? A calibration and residual-prediction audit with a separate degraded-speech comparison. PRAYCG, public research draft 0.5. https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.5-20261224"
+      "citation": "Hoyt Banks. (2026-12-24). How much acoustic information survives an EEG encoding model? A calibration and residual-prediction audit with a separate degraded-speech comparison. PRAYCG, public research draft 0.5. Reading edition 1.0.0 (2027-01-02). https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
+      "original": {
+        "tag": "cetr-research-v0.5-20261224",
+        "release": "https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.5-20261224",
+        "citation": "Hoyt Banks. (2026-12-24). How much acoustic information survives an EEG encoding model? A calibration and residual-prediction audit with a separate degraded-speech comparison. PRAYCG, public research draft 0.5. https://github.com/hbanks87/praycg-open/releases/tag/cetr-research-v0.5-20261224",
+        "pdf": {
+          "name": "CET_R_v0_5.pdf",
+          "digest": "sha256:a23d9be1f72a114a0d6a9bc699830be894a803bf1e8a06058d1a62ce2d537db6",
+          "size": 216124,
+          "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/cetr-research-v0.5-20261224/CET_R_v0_5.pdf"
+        },
+        "supplements": []
+      }
     },
     {
       "family": "API-A",
@@ -251,13 +385,13 @@
       "title": "Does a cardiac index improve forecasts of game performance?",
       "author": "Hoyt Banks",
       "status": "public research draft",
-      "tag": "api-a-research-v0.4-20261224",
-      "release": "https://github.com/hbanks87/praycg-open/releases/tag/api-a-research-v0.4-20261224",
+      "tag": "praycg-research-edition-v1.0.0-20270102",
+      "release": "https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
       "pdf": {
-        "name": "API_A_v0_4.pdf",
-        "digest": "sha256:b5e080180be4e0d6a8cbfd9884499cc5c45d4d570d531d071dd4ff60d84658d2",
-        "size": 195124,
-        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/api-a-research-v0.4-20261224/API_A_v0_4.pdf"
+        "name": "API_A_v0_4_ed1.pdf",
+        "digest": "sha256:bb4049589cd85d01791bf896e4f573dbb8ad305b5f807f4df9006fd0ffd3d700",
+        "size": 210326,
+        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/API_A_v0_4_ed1.pdf"
       },
       "supplements": [],
       "result": "The index improved on a simpler training-selected rival by 0.062%, far short of the 5% target.",
@@ -266,7 +400,19 @@
       "source": "CEPAV game performance records",
       "subtitle": "A matched challenge to the fixed API-A score",
       "date": "2026-12-24",
-      "citation": "Hoyt Banks. (2026-12-24). Does a cardiac index improve forecasts of game performance? A matched challenge to the fixed API-A score. PRAYCG, public research draft 0.4. https://github.com/hbanks87/praycg-open/releases/tag/api-a-research-v0.4-20261224"
+      "citation": "Hoyt Banks. (2026-12-24). Does a cardiac index improve forecasts of game performance? A matched challenge to the fixed API-A score. PRAYCG, public research draft 0.4. Reading edition 1.0.0 (2027-01-02). https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
+      "original": {
+        "tag": "api-a-research-v0.4-20261224",
+        "release": "https://github.com/hbanks87/praycg-open/releases/tag/api-a-research-v0.4-20261224",
+        "citation": "Hoyt Banks. (2026-12-24). Does a cardiac index improve forecasts of game performance? A matched challenge to the fixed API-A score. PRAYCG, public research draft 0.4. https://github.com/hbanks87/praycg-open/releases/tag/api-a-research-v0.4-20261224",
+        "pdf": {
+          "name": "API_A_v0_4.pdf",
+          "digest": "sha256:b5e080180be4e0d6a8cbfd9884499cc5c45d4d570d531d071dd4ff60d84658d2",
+          "size": 195124,
+          "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/api-a-research-v0.4-20261224/API_A_v0_4.pdf"
+        },
+        "supplements": []
+      }
     },
     {
       "family": "Action or relationship",
@@ -274,13 +420,13 @@
       "title": "Does neural activity follow an action or its narrative relationship?",
       "author": "Hoyt Banks",
       "status": "public research draft",
-      "tag": "PRAYCG_Workbench_Public_A11.16.0",
-      "release": "https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.16.0",
+      "tag": "praycg-research-edition-v1.0.0-20270102",
+      "release": "https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
       "pdf": {
-        "name": "04_Action_or_Relationship_v0_2.pdf",
-        "digest": "sha256:e2c4caec7751fda67ab5db2af6cce5ff65130e29b7be4ed9777fec2e60fa77f1",
-        "size": 493232,
-        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/04_Action_or_Relationship_v0_2.pdf"
+        "name": "04_Action_or_Relationship_v0_2_ed1.pdf",
+        "digest": "sha256:c1358ae7c5ffc105d0ba1e1c11f5c442d25e1fadefdb0148afd5ff05eeb1c757",
+        "size": 528352,
+        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/04_Action_or_Relationship_v0_2_ed1.pdf"
       },
       "supplements": [],
       "result": "When each viewer had equal weight, two films pointed in opposite directions.",
@@ -289,7 +435,19 @@
       "source": "Two edits of each film in the same 34 viewers",
       "subtitle": "Does the result depend on how the two edits are weighted?",
       "date": "2026-12-15",
-      "citation": "Hoyt Banks. (2026-12-15). Does neural activity follow an action or its narrative relationship? Update. Does the result depend on how the two edits are weighted? PRAYCG, public research draft 0.2. https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.16.0"
+      "citation": "Hoyt Banks. (2026-12-15). Does neural activity follow an action or its narrative relationship? Update. Does the result depend on how the two edits are weighted? PRAYCG, public research draft 0.2. Reading edition 1.0.0 (2027-01-02). https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
+      "original": {
+        "tag": "PRAYCG_Workbench_Public_A11.16.0",
+        "release": "https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.16.0",
+        "citation": "Hoyt Banks. (2026-12-15). Does neural activity follow an action or its narrative relationship? Update. Does the result depend on how the two edits are weighted? PRAYCG, public research draft 0.2. https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A11.16.0",
+        "pdf": {
+          "name": "04_Action_or_Relationship_v0_2.pdf",
+          "digest": "sha256:e2c4caec7751fda67ab5db2af6cce5ff65130e29b7be4ed9777fec2e60fa77f1",
+          "size": 493232,
+          "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/04_Action_or_Relationship_v0_2.pdf"
+        },
+        "supplements": []
+      }
     }
   ],
   "summary_only": [
@@ -500,6 +658,147 @@
     "cetr-research-v0.1-20261128/CETR_Research_Snapshot_v0_1.pdf": {
       "reason": "Prior edition or its companion",
       "digest": "sha256:0d09e39657560a8a07fc1217a4b60ac61aa7e8fa0dfd1c973151be404186172f"
+    },
+    "labrecorder-timestamps-v0.5-20261224/Timestamp_recovery_v0_5.pdf": {
+      "reason": "Original wording before reading edition 1.0.0",
+      "digest": "sha256:1bd0c4a644d211071fbc64a1dae38c40e4f8f013caad93279a1301dac81c9d2a"
+    },
+    "labrecorder-timestamps-v0.5-20261224/S1_Recovery_limits.pdf": {
+      "reason": "Original wording before reading edition 1.0.0",
+      "digest": "sha256:6bdc95c4029188e57bb42a2185849487597c2819635135652a69d77550aa8041"
+    },
+    "timestamp-smoothing-v0.1-20261224/Timestamp_smoothing_v0_1.pdf": {
+      "reason": "Original wording before reading edition 1.0.0",
+      "digest": "sha256:0a056a706b498e80a70f8051b8deda1ec84d482bf7427d45a62d19f0fda5655f"
+    },
+    "timestamp-smoothing-v0.1-20261224/Bench_Protocol_v1_0.pdf": {
+      "reason": "Original wording before reading edition 1.0.0",
+      "digest": "sha256:d8053a5a4659a2cf7966012c8b1f15c35fa2cd1a019b501815c168e37048e20d"
+    },
+    "smed-timing-v0.3-20261224/SMED_Timing_v0_3.pdf": {
+      "reason": "Original wording before reading edition 1.0.0",
+      "digest": "sha256:d406cfb6f34e716785321c8eebdd569762c9dc615fc44364ff3963a0f0061b18"
+    },
+    "dual-optical-timing-v0.3-20261224/Dual_Optical_v0_3.pdf": {
+      "reason": "Original wording before reading edition 1.0.0",
+      "digest": "sha256:6e9d9c963c27a76c25058305094c5d6e082efd019efa3235127086c364007b3c"
+    },
+    "burst-morphology-v0.5-20261224/Burst_Morphology_v0_5.pdf": {
+      "reason": "Original wording before reading edition 1.0.0",
+      "digest": "sha256:3ee76a1b988e2a14d552e5a301f955868bea5f4d9fd8e682c16efff90bad9075"
+    },
+    "gamma-scalpel-screening-v2.1-20261224/Gamma_Scalpel_Screening_v2_1.pdf": {
+      "reason": "Original wording before reading edition 1.0.0",
+      "digest": "sha256:884880f3fccb42d65cf4ffb8a25456d36e9c2b56c1dabe0ac9c505597fa4772f"
+    },
+    "gamma-scalpel-correction-v0.3-20261224/Gamma_Correction_v0_3.pdf": {
+      "reason": "Original wording before reading edition 1.0.0",
+      "digest": "sha256:6a574e75af8c67c9b99db1b704d063f90ba4ee1e573516ad4769d9c3e0bfb1f6"
+    },
+    "mred-research-v0.6-20261224/MRED_v0_6.pdf": {
+      "reason": "Original wording before reading edition 1.0.0",
+      "digest": "sha256:a6fc203e6a03e0fd72effb103da69fb1659fa384b2c8cf9087caf3d61208dd79"
+    },
+    "nupi-window-stability-20261224/NUPI_Window_Stability_20261224.pdf": {
+      "reason": "Original wording before reading edition 1.0.0",
+      "digest": "sha256:f046476f2440b2fe891e414a75790aad966cf9f6a78bd25ce54dd200cde01a6c"
+    },
+    "cetr-research-v0.5-20261224/CET_R_v0_5.pdf": {
+      "reason": "Original wording before reading edition 1.0.0",
+      "digest": "sha256:a23d9be1f72a114a0d6a9bc699830be894a803bf1e8a06058d1a62ce2d537db6"
+    },
+    "api-a-research-v0.4-20261224/API_A_v0_4.pdf": {
+      "reason": "Original wording before reading edition 1.0.0",
+      "digest": "sha256:b5e080180be4e0d6a8cbfd9884499cc5c45d4d570d531d071dd4ff60d84658d2"
+    },
+    "PRAYCG_Workbench_Public_A11.16.0/04_Action_or_Relationship_v0_2.pdf": {
+      "reason": "Original wording before reading edition 1.0.0",
+      "digest": "sha256:e2c4caec7751fda67ab5db2af6cce5ff65130e29b7be4ed9777fec2e60fa77f1"
     }
-  }
+  },
+  "reading_edition": {
+    "version": "1.0.0",
+    "published": "2027-01-02",
+    "tag": "praycg-research-edition-v1.0.0-20270102",
+    "release": "https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
+    "bundle": {
+      "name": "PRAYCG_Research_Reading_Edition_1_0_0.zip",
+      "digest": "sha256:563858b5a9b69d2951f8d147b47a1f3d3725bdbec1cb7dee274b80223ffb437c",
+      "size": 4008303,
+      "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/PRAYCG_Research_Reading_Edition_1_0_0.zip"
+    },
+    "description": "Editorial revision. Individual study versions and scientific results are unchanged."
+  },
+  "theory_and_commentary": [
+    {
+      "title": "PRAYCG working theoretical paper",
+      "version": "0.6",
+      "category": "Historical working theory",
+      "tag": "praycg-research-edition-v1.0.0-20270102",
+      "release": "https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
+      "pdf": {
+        "name": "PRAYCG_Working_Theory_v0_6_ed1.pdf",
+        "digest": "sha256:42aacf7309a46aa9b41725aaddd3a5b15bccf0d5c0cc05cb09f447dd3a1f3054",
+        "size": 358019,
+        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/PRAYCG_Working_Theory_v0_6_ed1.pdf"
+      },
+      "description": "An early account of the three film conditions. The current theory guide tracks the later revisions."
+    },
+    {
+      "title": "State-locked handoff model",
+      "version": "1.0",
+      "category": "Theory note",
+      "tag": "praycg-research-edition-v1.0.0-20270102",
+      "release": "https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
+      "pdf": {
+        "name": "State_Locked_Handoff_Model_v1_0_ed1.pdf",
+        "digest": "sha256:a5822a11e009ddeba93d1f8b63ae9d2854cae0e8c23fe2b5a23a745445370c6f",
+        "size": 118926,
+        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/State_Locked_Handoff_Model_v1_0_ed1.pdf"
+      },
+      "description": "The hypothesis behind aligning responses to an individual transition."
+    },
+    {
+      "title": "State-locked handoff analysis",
+      "version": "1.0",
+      "category": "Analysis specification",
+      "tag": "praycg-research-edition-v1.0.0-20270102",
+      "release": "https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
+      "pdf": {
+        "name": "State_Locked_Handoff_Analysis_v1_0_ed1.pdf",
+        "digest": "sha256:fc3027a7f2061fc5177a78b9bf330447d3b3cc549ccd381185119f5e7847b409",
+        "size": 100481,
+        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/State_Locked_Handoff_Analysis_v1_0_ed1.pdf"
+      },
+      "description": "The rules for comparing transition time with film time, including failure criteria."
+    },
+    {
+      "title": "State-locked handoff compendium",
+      "version": "1.0",
+      "category": "Combined theory and analysis",
+      "tag": "praycg-research-edition-v1.0.0-20270102",
+      "release": "https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
+      "pdf": {
+        "name": "State_Locked_Handoff_Compendium_v1_0_ed1.pdf",
+        "digest": "sha256:ec41a7295197a2b07781c9b8cb75d88558d20770a195e73dfbb631bec99779fc",
+        "size": 149521,
+        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/State_Locked_Handoff_Compendium_v1_0_ed1.pdf"
+      },
+      "description": "Read this first for both the model and the analysis. The two shorter notes below present its parts separately."
+    },
+    {
+      "title": "Schrödinger’s Protocol",
+      "version": "1.1",
+      "category": "Conceptual essay",
+      "tag": "praycg-research-edition-v1.0.0-20270102",
+      "release": "https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102",
+      "pdf": {
+        "name": "Schrodingers_Protocol_v1_1_ed1.pdf",
+        "digest": "sha256:7af9e6ba2b8463e978545b365096a3b1dc4d2ec087896e715e46ffb74a06af01",
+        "size": 118655,
+        "browser_download_url": "https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/Schrodingers_Protocol_v1_1_ed1.pdf"
+      },
+      "description": "A personal essay on why it took so much equipment to ask whether care leaves a trace."
+    }
+  ]
 }

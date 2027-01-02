@@ -2,6 +2,8 @@
 
 Two people can follow the same story and leave with different ideas about what happened. Even the same viewer can recognize a familiar scene and understand it differently years later. Which relationship did that viewer see, and what happens when the next decision depends on it?
 
+[Download the papers](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/PRAYCG_Research_Reading_Edition_1_0_0.zip) · [Reading edition 1.0.0](https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102) · 2 January 2027
+
 ## Three ways into the research
 
 - [Read the papers](publications/README.md). Start with MRED for the story question, Gamma Scalpel for the signals or the timing studies for the clocks.

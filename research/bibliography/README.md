@@ -2,6 +2,8 @@
 
 Cite the exact paper version and the original dataset. The [publication index](../publications/README.md) links the current manuscripts and article-specific supplements. The [reproduction guide](../reproducibility/README.md) identifies the scope of earlier companions.
 
+For an edited quotation, include [Reading edition 1.0.0](https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102) and the original study version. [Catalog records](../publications/CATALOG.json) preserve citations and file hashes for both wordings.
+
 ## Dataset and method credits for the December papers
 
 The named studies reuse the sources below. Each paper lists its own datasets and methods.

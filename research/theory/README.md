@@ -21,6 +21,10 @@ A story can change your mind, settle an old question or feel deeply familiar wit
 | [Cue-locked prediction and CET-R](cetr/README.md) | How much acoustic information remains? |
 | [Gamma Scalpel and artifact screening](gamma-scalpel/README.md) | What does artifact screening leave in the sample? |
 
+## Theory notes and essay
+
+[State-locked handoff](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/State_Locked_Handoff_Compendium_v1_0_ed1.pdf) asks whether a response follows the film clock or a change in the viewer. [Schrödinger’s Protocol](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/Schrodingers_Protocol_v1_1_ed1.pdf) tells the story behind the experiment. The [reading collection](../publications/README.md#theory-and-commentary) also includes the two shorter handoff notes and working theory v0.6.
+
 ## Original framework and PDFs
 
 The [Master Theory and Protocol v1.1](originals/docs/PRAYCG_Master_Theory_and_Protocol_PUBLIC_v1_1_v095.md) and its [PDF](originals/docs/PRAYCG_Master_Theory_and_Protocol_PUBLIC_v1_1_v095.pdf) set out the original program. The [methods supplement](../protocols/originals/docs/PRAYCG_v0_93_to_v0_95_Protocols_Theory_and_Analysis_Methods.md), [foundations](foundations/README.md) and [earlier versions](historical-versions/README.md) support comparisons with later work. The [research archive](../archive/README.md) holds complete working-paper and formula-report collections.

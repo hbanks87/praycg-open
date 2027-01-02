@@ -13,7 +13,7 @@ Extract the ZIP into a new folder. Open **INSTALL**, choose **Offline study tool
 | Choose an experiment | [Protocol Atlas and guided studies](workbench/docs/benchmarks.md) |
 | Set up equipment | [Recording routes](workbench/docs/hardware-support.md) · [Hardware projects](hardware/README.md) |
 | Analyze an XDF | [Study workflow](workbench/docs/workflow.md) · [Gamma Scalpel](workbench/docs/gamma-scalpel.md) |
-| Find a paper or reproduce a result | [Publications](research/publications/README.md) · [Research materials](research/reproducibility/README.md) |
+| Find a paper or reproduce a result | [Publications](research/publications/README.md) · [Download papers](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/PRAYCG_Research_Reading_Edition_1_0_0.zip) · [Research materials](research/reproducibility/README.md) |
 | Follow the story behind PRAYCG | [Origin](research/origin.md) · [Theory](research/theory/README.md) · [Protocols](research/protocols/README.md) |
 
 [Workbench features](workbench/docs/features.md) · [Changelog](workbench/CHANGELOG.md) · [Research program](research/README.md) · [PRAYCG DATA](data/README.md) · [Documentation](docs/README.md)

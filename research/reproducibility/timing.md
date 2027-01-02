@@ -2,10 +2,10 @@
 
 | Where can the discrepancy enter? | Test | Read |
 | --- | --- | --- |
-| Writing the file | Compare the submitted clock and stored fields. Could two clocks produce the same fields? | [LabRecorder timestamps 0.5](https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.5-20261224/Timestamp_recovery_v0_5.pdf) |
-| Fitting the clock during analysis | Compare held-out light-edge rows before and after the fit. Count events that get worse as well as the mean error. | [Timestamp smoothing 0.1](https://github.com/hbanks87/praycg-open/releases/download/timestamp-smoothing-v0.1-20261224/Timestamp_smoothing_v0_1.pdf) |
-| Locating a sample | Compare the supplied zero-based sample column with the nearest original and smoothed timestamps. | [SMED timing 0.3](https://github.com/hbanks87/praycg-open/releases/download/smed-timing-v0.3-20261224/SMED_Timing_v0_3.pdf) |
-| Measuring a display transition | Fit one board to the other on alternate codes. Test the retained codes and compare markers to light separately. | [Dual optical timing 0.3](https://github.com/hbanks87/praycg-open/releases/download/dual-optical-timing-v0.3-20261224/Dual_Optical_v0_3.pdf) |
+| Writing the file | Compare the submitted clock and stored fields. Could two clocks produce the same fields? | [LabRecorder timestamps 0.5](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/Timestamp_recovery_v0_5_ed1.pdf) |
+| Fitting the clock during analysis | Compare held-out light-edge rows before and after the fit. Count events that get worse as well as the mean error. | [Timestamp smoothing 0.1](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/Timestamp_smoothing_v0_1_ed1.pdf) |
+| Locating a sample | Compare the supplied zero-based sample column with the nearest original and smoothed timestamps. | [SMED timing 0.3](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/SMED_Timing_v0_3_ed1.pdf) |
+| Measuring a display transition | Fit one board to the other on alternate codes. Test the retained codes and compare markers to light separately. | [Dual optical timing 0.3](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/Dual_Optical_v0_3_ed1.pdf) |
 
 ### One event, three rows
 
@@ -21,7 +21,7 @@ In this made-up example a marker occurs at 15 ms. The original EEG timestamps ar
 
 The first two rows use the original midpoint threshold and the worst bracket comparisons across thresholds. Each six-minute check fitted 11 odd barcodes and tested 11 even barcodes. The third row belongs to a [different equipment review](../../workbench/docs/validation.md). It retained 351 of 359 common windows. None of these comparisons identifies the absolute delay from a software marker to the screen.
 
-For the [new bench proposal](https://github.com/hbanks87/praycg-open/releases/download/timestamp-smoothing-v0.1-20261224/Bench_Protocol_v1_0.pdf), retain unmatched commands and edges and keep the barcode and flash-sequence recordings separate.
+For the [new bench proposal](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/Bench_Protocol_v1_0_ed1.pdf), retain unmatched commands and edges and keep the barcode and flash-sequence recordings separate.
 
 ### When the same count hides different people
 

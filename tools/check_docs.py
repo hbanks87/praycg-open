@@ -168,6 +168,14 @@ def audit(root):
         for asset in [p['pdf'], *p['supplements']]:
             if asset['browser_download_url'] not in index or not re.fullmatch(r'sha256:[0-9a-f]{64}', asset['digest']):
                 errors.append({'type': 'paper_reference', 'source': asset['name']})
+    if 'reading_edition' in papers:
+        edition = papers['reading_edition']
+        if edition['tag'] not in catalog['research_tags'] or edition['bundle']['browser_download_url'] not in index:
+            errors.append({'type': 'reading_edition'})
+        for p in papers.get('theory_and_commentary', []):
+            if (p['pdf']['browser_download_url'] not in index or p['tag'] != edition['tag']
+                    or not re.fullmatch(r'sha256:[0-9a-f]{64}', p['pdf']['digest'])):
+                errors.append({'type': 'theory_reference', 'source': p['pdf']['name']})
     cff = (root / 'CITATION.cff').read_text(encoding='utf8')
     version = catalog['workbench_tag'].split('_A')[-1]
     if (catalog['workbench_tag'] not in cff or 'version: "' + version + '"' not in cff

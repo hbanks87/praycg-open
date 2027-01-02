@@ -1,19 +1,8 @@
 {
-  "reviewed": "2027-01-01",
+  "reviewed": "2027-01-02",
   "workbench_tag": "PRAYCG_Workbench_Public_A12.1.0",
   "research_tags": [
-    "labrecorder-timestamps-v0.5-20261224",
-    "timestamp-smoothing-v0.1-20261224",
-    "smed-timing-v0.3-20261224",
-    "dual-optical-timing-v0.3-20261224",
-    "burst-morphology-v0.5-20261224",
-    "gamma-scalpel-screening-v2.1-20261224",
-    "gamma-scalpel-correction-v0.3-20261224",
-    "mred-research-v0.6-20261224",
-    "nupi-window-stability-20261224",
-    "cetr-research-v0.5-20261224",
-    "api-a-research-v0.4-20261224",
-    "PRAYCG_Workbench_Public_A11.16.0"
+    "praycg-research-edition-v1.0.0-20270102"
   ],
   "required_text": {
     "README.md": [
@@ -49,7 +38,8 @@
       "Public Workbench 12.1.0"
     ],
     "docs/release-history/README.md": [
-      "Current public release, Public Alpha 12.1.0",
+      "Current Workbench release, Public Alpha 12.1.0",
+      "Current research release, Reading edition 1.0.0",
       "gamma-scalpel-methods-v1.6-20261211",
       "cetr-research-v0.3-20261211",
       "api-a-research-v0.3-20261215"
@@ -133,18 +123,26 @@
       "review required"
     ],
     "research/publications/README.md": [
-      "Timestamp_recovery_v0_5.pdf",
-      "Timestamp_smoothing_v0_1.pdf",
-      "SMED_Timing_v0_3.pdf",
-      "Dual_Optical_v0_3.pdf",
-      "Burst_Morphology_v0_5.pdf",
-      "Gamma_Scalpel_Screening_v2_1.pdf",
-      "Gamma_Correction_v0_3.pdf",
-      "MRED_v0_6.pdf",
-      "NUPI_Window_Stability_20261224.pdf",
-      "CET_R_v0_5.pdf",
-      "API_A_v0_4.pdf",
-      "04_Action_or_Relationship_v0_2.pdf"
+      "Timestamp_recovery_v0_5_ed1.pdf",
+      "S1_Recovery_limits_ed1.pdf",
+      "Timestamp_smoothing_v0_1_ed1.pdf",
+      "Bench_Protocol_v1_0_ed1.pdf",
+      "SMED_Timing_v0_3_ed1.pdf",
+      "Dual_Optical_v0_3_ed1.pdf",
+      "Burst_Morphology_v0_5_ed1.pdf",
+      "Gamma_Scalpel_Screening_v2_1_ed1.pdf",
+      "Gamma_Correction_v0_3_ed1.pdf",
+      "MRED_v0_6_ed1.pdf",
+      "NUPI_Window_Stability_20261224_ed1.pdf",
+      "CET_R_v0_5_ed1.pdf",
+      "API_A_v0_4_ed1.pdf",
+      "04_Action_or_Relationship_v0_2_ed1.pdf",
+      "PRAYCG_Working_Theory_v0_6_ed1.pdf",
+      "State_Locked_Handoff_Model_v1_0_ed1.pdf",
+      "State_Locked_Handoff_Analysis_v1_0_ed1.pdf",
+      "State_Locked_Handoff_Compendium_v1_0_ed1.pdf",
+      "Schrodingers_Protocol_v1_1_ed1.pdf",
+      "PRAYCG_Research_Reading_Edition_1_0_0.zip"
     ],
     "docs/attribution/alpha-12.1.0/README.md": [
       "Public Workbench 12.1.0",
@@ -158,5 +156,6 @@
   },
   "released": "2027-01-01",
   "workbench_zip": "PRAYCG_Workbench_Public_Alpha_12_1_0.zip",
-  "workbench_sha256": "2b394ec0f52eef7295f86b0b7501b588daecd7e5a763e54f3c0545f454061529"
+  "workbench_sha256": "2b394ec0f52eef7295f86b0b7501b588daecd7e5a763e54f3c0545f454061529",
+  "latest_tag": "praycg-research-edition-v1.0.0-20270102"
 }

@@ -1,6 +1,8 @@
 # Release history
 
-**[Current public release, Public Alpha 12.1.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A12.1.0)**. Use the named Workbench ZIP and matching checksum. The [installation guide](../../workbench/docs/installation.md) covers manual installation and the signed companion required by Settings → Updates.
+**[Current Workbench release, Public Alpha 12.1.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A12.1.0)**. Use the named Workbench ZIP and matching checksum. The [installation guide](../../workbench/docs/installation.md) covers manual installation and the signed companion required by Settings → Updates.
+
+**[Current research release, Reading edition 1.0.0](https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102)** · [Find a paper](../../research/publications/README.md)
 
 ## Public Workbench · 1 January 2027
 
@@ -51,6 +53,10 @@
 This is a selected reading index. [All GitHub releases](https://github.com/hbanks87/praycg-open/releases), the [cumulative Workbench changelog](../../workbench/CHANGELOG.md) and the [complete snapshot directory](../../workbench/docs/releases/) retain the wider history. Packaged build reports describe the checks performed before their publication; later publication signatures and download verification are separate records.
 
 ## Research releases
+
+### 2 January 2027
+
+[Reading edition 1.0.0](https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102) collects [twelve studies, two supplements and five theory or commentary documents](../../research/publications/README.md). The wording has changed. Study versions and original deposits remain available. [Download all 19 PDFs](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/PRAYCG_Research_Reading_Edition_1_0_0.zip).
 
 ### 24 December 2026
 

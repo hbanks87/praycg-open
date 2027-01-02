@@ -4,7 +4,7 @@ Choose a [paper and edition](../publications/README.md) first. A GitHub tag can 
 
 ## What you can run
 
-- **Timestamp recovery.** [Supplement S1](https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.5-20261224/S1_Recovery_limits.pdf) extends the [v0.4 replay kit](https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.4-20261219/LabRecorder_Timestamps_v0_4_Reproducibility.zip). Run `python research/reproducibility/check_examples.py` with Python 3.11 for the integer counterexample, the 12-row ambiguity counts and three-chunk observation checks. The script also checks a worked SMED-style index example and the NUPI overlap arithmetic.
+- **Timestamp recovery.** [Supplement S1](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/S1_Recovery_limits_ed1.pdf) extends the [v0.4 replay kit](https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.4-20261219/LabRecorder_Timestamps_v0_4_Reproducibility.zip). Run `python research/reproducibility/check_examples.py` with Python 3.11 for the integer counterexample, the 12-row ambiguity counts and three-chunk observation checks. The script also checks a worked SMED-style index example and the NUPI overlap arithmetic.
 - **Timing and clocks.** The [timing guide](timing.md) separates the software writer, analysis smoothing, sample index and physical light sensor. The smoothing supplement proposes a new two-board experiment.
 - **Screening and correction.** The [December 19 companion](https://github.com/hbanks87/praycg-open/releases/tag/gamma-scalpel-studies-20261219) covers screening 2.0 and correction 0.2. For the new movement and two-clock results, follow the scope of the respective 2.1 and 0.3 papers.
 - **Earlier studies.** The [December 15 collection](https://github.com/hbanks87/praycg-open/releases/tag/praycg-six-studies-20261215) covers its six named editions. Check the version before comparing to newer results. SMED and the burst study share motor imagery recordings. The correction comparisons reuse speech recordings.
@@ -12,20 +12,22 @@ Choose a [paper and edition](../publications/README.md) first. A GitHub tag can 
 
 ## Current materials by paper
 
+The links open the [2 January reading edition](https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102). Study versions identify the underlying analysis. For the original wording and file hashes, see the original deposits listed in the [catalog](../publications/CATALOG.json).
+
 | Draft | Public coverage |
 | --- | --- |
-| [LabRecorder timestamps 0.5](https://github.com/hbanks87/praycg-open/releases/download/labrecorder-timestamps-v0.5-20261224/Timestamp_recovery_v0_5.pdf) | S1 and integer example. The v0.4 replay archive covers earlier work. |
-| [Timestamp smoothing 0.1](https://github.com/hbanks87/praycg-open/releases/download/timestamp-smoothing-v0.1-20261224/Timestamp_smoothing_v0_1.pdf) | Proposed bench protocol 1.0. Its new checks use simulations. |
-| [SMED timing 0.3](https://github.com/hbanks87/praycg-open/releases/download/smed-timing-v0.3-20261224/SMED_Timing_v0_3.pdf) | Event indexing guide and an illustrative example. Earlier tables belong to the December 15 companion. |
-| [Dual optical timing 0.3](https://github.com/hbanks87/praycg-open/releases/download/dual-optical-timing-v0.3-20261224/Dual_Optical_v0_3.pdf) | Relative timing table and separate marker-to-light protocol. |
-| [Burst morphology 0.5](https://github.com/hbanks87/praycg-open/releases/download/burst-morphology-v0.5-20261224/Burst_Morphology_v0_5.pdf) | Counterexample in the paper. The December 15 companion covers an earlier edition. |
-| [Gamma Scalpel screening 2.1](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-screening-v2.1-20261224/Gamma_Scalpel_Screening_v2_1.pdf) | The December 19 companion covers v2.0. |
-| [Gamma Scalpel correction 0.3](https://github.com/hbanks87/praycg-open/releases/download/gamma-scalpel-correction-v0.3-20261224/Gamma_Correction_v0_3.pdf) | The December 19 companion covers v0.2. |
-| [MRED 0.6](https://github.com/hbanks87/praycg-open/releases/download/mred-research-v0.6-20261224/MRED_v0_6.pdf) | Aggregate results and pilot design. Use the original data provider for reanalysis. |
-| [NUPI 24 Dec 2026](https://github.com/hbanks87/praycg-open/releases/download/nupi-window-stability-20261224/NUPI_Window_Stability_20261224.pdf) | Four external datasets. Aggregate overlap example in the timing guide. |
-| [CET-R 0.5](https://github.com/hbanks87/praycg-open/releases/download/cetr-research-v0.5-20261224/CET_R_v0_5.pdf) | Separate synthetic calibration example linked from the study guide. |
-| [API-A 0.4](https://github.com/hbanks87/praycg-open/releases/download/api-a-research-v0.4-20261224/API_A_v0_4.pdf) | Aggregate estimates with matched comparators. |
-| [Action or relationship 0.2](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A11.16.0/04_Action_or_Relationship_v0_2.pdf) | Original paper and update pages in the 11.16.0 deposit. |
+| [LabRecorder timestamps 0.5](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/Timestamp_recovery_v0_5_ed1.pdf) | S1 and integer example. The v0.4 replay archive covers earlier work. |
+| [Timestamp smoothing 0.1](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/Timestamp_smoothing_v0_1_ed1.pdf) | Proposed bench protocol 1.0. Its new checks use simulations. |
+| [SMED timing 0.3](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/SMED_Timing_v0_3_ed1.pdf) | Event indexing guide and an illustrative example. Earlier tables belong to the December 15 companion. |
+| [Dual optical timing 0.3](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/Dual_Optical_v0_3_ed1.pdf) | Relative timing table and separate marker-to-light protocol. |
+| [Burst morphology 0.5](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/Burst_Morphology_v0_5_ed1.pdf) | Counterexample in the paper. The December 15 companion covers an earlier edition. |
+| [Gamma Scalpel screening 2.1](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/Gamma_Scalpel_Screening_v2_1_ed1.pdf) | The December 19 companion covers v2.0. |
+| [Gamma Scalpel correction 0.3](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/Gamma_Correction_v0_3_ed1.pdf) | The December 19 companion covers v0.2. |
+| [MRED 0.6](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/MRED_v0_6_ed1.pdf) | Aggregate results and pilot design. Use the original data provider for reanalysis. |
+| [NUPI 24 Dec 2026](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/NUPI_Window_Stability_20261224_ed1.pdf) | Four external datasets. Aggregate overlap example in the timing guide. |
+| [CET-R 0.5](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/CET_R_v0_5_ed1.pdf) | Separate synthetic calibration example linked from the study guide. |
+| [API-A 0.4](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/API_A_v0_4_ed1.pdf) | Aggregate estimates with matched comparators. |
+| [Action or relationship 0.2](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/04_Action_or_Relationship_v0_2_ed1.pdf) | Original paper and update pages in the 11.16.0 deposit. |
 
 ### Historical companions
 

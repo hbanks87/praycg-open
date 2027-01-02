@@ -42,18 +42,34 @@ def check(rows, latest):
     issues = []
     catalog = json.loads(read("research/publications/CATALOG.json"))
     edition = json.loads(read("docs/release-history/current-releases.json"))
-    if latest != edition["workbench_tag"]:
-        issues.append("Latest release differs from the software index")
+    software = edition["workbench_tag"]
+    if latest != edition.get("latest_tag", software):
+        issues.append("Latest release differs from the release index")
+    # Research editions can be Latest while installation and updates use the software tag.
+    if not any(r["tag"] == software for r in rows):
+        issues.append("Missing current Workbench release")
     downloads = {(r["tag"], f["name"]): f for r in rows for f in r["assets"]}
     tags = {r["tag"] for r in rows}
     recorded = set()
-    for p in catalog["papers"]:
-        for f in [p["pdf"], *p["supplements"]]:
+    for p in [*catalog["papers"], *catalog.get("theory_and_commentary", [])]:
+        for f in [p["pdf"], *p.get("supplements", [])]:
             key = (p["tag"], f["name"])
             recorded.add(key)
             if key not in downloads or any(downloads[key].get(k) != f[k] for k in
                                             ("size", "digest", "browser_download_url")):
                 issues.append("Paper or supplement changed " + str(key))
+    if "reading_edition" in catalog:
+        reading = catalog["reading_edition"]
+        bundle = reading["bundle"]
+        attached = downloads.get((reading["tag"], bundle["name"]), {})
+        if any(attached.get(k) != bundle[k] for k in ("size", "digest", "browser_download_url")):
+            issues.append("Missing or changed collection ZIP")
+        for p in catalog["papers"]:
+            original = p["original"]
+            for document in [original["pdf"], *original["supplements"]]:
+                asset = downloads.get((original["tag"], document["name"]), {})
+                if any(asset.get(k) != document[k] for k in ("size", "digest", "browser_download_url")):
+                    issues.append("Missing or changed original " + document["name"])
     for key, meta in downloads.items():
         if key[1].lower().endswith(".pdf") and key not in recorded:
             digest = catalog["earlier_pdfs"].get(key[0] + "/" + key[1], {})
@@ -61,9 +77,9 @@ def check(rows, latest):
                 issues.append("Review new or changed paper " + str(key))
     app = edition["workbench_zip"]
     for suffix in ("", ".sha256", ".update.json"):
-        if (latest, app + suffix) not in downloads:
+        if (software, app + suffix) not in downloads:
             issues.append("Missing Workbench download " + suffix)
-    if downloads.get((latest, app), {}).get("digest") != "sha256:" + edition["workbench_sha256"]:
+    if downloads.get((software, app), {}).get("digest") != "sha256:" + edition["workbench_sha256"]:
         issues.append("Workbench archive digest differs")
     tracked = subprocess.check_output(["git", "-C", str(ROOT), "ls-files", "-z", "--", "*.md"])
     count = 0
