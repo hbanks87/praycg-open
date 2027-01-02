@@ -6,10 +6,12 @@
   ],
   "required_text": {
     "README.md": [
-      "Public Alpha 12.1.0",
-      "PRAYCG_Workbench_Public_Alpha_12_1_0.zip",
+      "The Meaning and Empathy Project",
+      "https://github.com/hbanks87/signalbarn",
       "research/publications/README.md",
-      "data/README.md"
+      "data/README.md",
+      "research/protocols/pilots.md",
+      "research/theory/README.md"
     ],
     "research/studies/gamma-scalpel/README.md": [
       "Gamma Scalpel correction 0.3",
@@ -38,7 +40,7 @@
       "Public Workbench 12.1.0"
     ],
     "docs/release-history/README.md": [
-      "Current Workbench release, Public Alpha 12.1.0",
+      "Archived Workbench release, Public Alpha 12.1.0",
       "Current research release, Reading edition 1.0.0",
       "gamma-scalpel-methods-v1.6-20261211",
       "cetr-research-v0.3-20261211",
@@ -152,10 +154,21 @@
       "0.001571",
       "predeclared",
       "participant did not see"
+    ],
+    "workbench/README.md": [
+      "PRAYCG_Workbench_Public_A12.1.1",
+      "PRAYCG_Workbench_Public_Alpha_12_1_0.zip",
+      "Protocol Atlas",
+      "SignalBarn"
     ]
   },
   "released": "2027-01-01",
   "workbench_zip": "PRAYCG_Workbench_Public_Alpha_12_1_0.zip",
   "workbench_sha256": "2b394ec0f52eef7295f86b0b7501b588daecd7e5a763e54f3c0545f454061529",
-  "latest_tag": "praycg-research-edition-v1.0.0-20270102"
+  "latest_tag": "praycg-research-edition-v1.0.0-20270102",
+  "historical_workbench_citation": "workbench/CITATION.cff",
+  "software_repository": "https://github.com/hbanks87/signalbarn",
+  "software_tag": "v13.0.0",
+  "software_commit": "0059c75d2a68df7543e05f540e3f1b7936945306",
+  "transition_tag": "PRAYCG_Workbench_Public_A12.1.1"
 }

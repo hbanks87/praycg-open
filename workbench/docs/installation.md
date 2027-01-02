@@ -1,5 +1,7 @@
 # Installation and first launch
 
+> This page records an earlier Workbench edition. [Current software and guides](https://github.com/hbanks87/signalbarn) · [Upgrade instructions](https://github.com/hbanks87/signalbarn/blob/v13.0.0/docs/UPGRADE.md)
+
 ## Public Alpha 12.1.0
 
 Use Windows x64. The ZIP includes Python 3.11 with Tcl/Tk. Finish recording and analysis before changing versions. Keep your settings, study folders, shared Zuna setup and previous installation in place while you check the new copy.

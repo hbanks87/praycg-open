@@ -1,6 +1,8 @@
 # Workbench development
 
-Download the application ZIP and its checksum from the [current public Workbench release](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A12.1.0). Verify the archive, then make a separate development copy. The release's build report identifies its tested scope.
+> This page records an earlier Workbench edition. [Current software and guides](https://github.com/hbanks87/signalbarn) · [Upgrade instructions](https://github.com/hbanks87/signalbarn/blob/v13.0.0/docs/UPGRADE.md)
+
+Download the application ZIP and its checksum from the [archived public Workbench release](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A12.1.0). Verify the archive, then make a separate development copy. The release's build report identifies its tested scope.
 
 Extract the complete package into a new local development folder. Its `app/` directory contains the Control Center, tools, configuration, documentation and deployment resources. Keep the public launchers beside that directory, and follow the [installation guide](../docs/installation.md). Use `INSTALL.bat` for setup and `START_PRAYCG.bat` for launch. Core, Live Monitor and Hardware Connectors use separate release-local environments; optional Zuna is installed separately.
 

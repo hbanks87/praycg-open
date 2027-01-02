@@ -1,6 +1,13 @@
-# PRAYCG — Master Citations and Attribution
+# Research, software and hardware credits
 
-**[Public Alpha 12.1.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A12.1.0)** · [Software citation](CITATION.cff) · [Study and component credits](docs/attribution/alpha-12.1.0/README.md) · [Papers](research/publications/README.md)
+Use the [paper index](research/publications/README.md) and [article citation records](research/publications/CATALOG.json) for individual manuscripts. For the full reading edition use [the collection citation](CITATION.cff).
+
+[SignalBarn citation](https://github.com/hbanks87/signalbarn/blob/v13.0.0/CITATION.cff) · [SignalBarn public source at release](https://github.com/hbanks87/signalbarn/tree/0059c75d2a68df7543e05f540e3f1b7936945306) · [Methods and component notices](https://github.com/hbanks87/signalbarn/blob/v13.0.0/source/Docs/CITATIONS.md)
+
+## Earlier PRAYCG Workbench credits
+
+
+**[Public Alpha 12.1.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A12.1.0)** · [Software citation](workbench/CITATION.cff) · [Study and component credits](docs/attribution/alpha-12.1.0/README.md) · [Papers](research/publications/README.md)
 
 Cite Hoyt Banks, PRAYCG Workbench Public Alpha 12.1.0 (2027), and the specific methods and sources used in your study. Use the original authors and version of each dataset. The [notices](THIRD_PARTY_NOTICES/README.md) and licenses packaged with the software apply to their respective components.
 
@@ -51,7 +58,7 @@ Revision 2.10 checks the published Public Alpha 11.12.0 archive's selected requi
 
 Revision 2.11 adds the 11.13.0 software citation and a focused byte comparison of retained attribution records against 11.12.0. The new PRAYCG method revisions retain their declared evidence limits.
 
-Revision 2.12 records the Gamma and Decoder Gate attribution fixes in 11.13.1. See the [11.13.0 erratum and verification](docs/attribution/README.md#11130-erratum) and [machine-readable software citation](CITATION.cff).
+Revision 2.12 records the Gamma and Decoder Gate attribution fixes in 11.13.1. See the [11.13.0 erratum and verification](docs/attribution/README.md#11130-erratum) and [machine-readable software citation](workbench/CITATION.cff).
 
 ## December research documentation supplement
 

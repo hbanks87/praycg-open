@@ -1,5 +1,7 @@
 # Public Workbench 12.1.0 features
 
+> This page records an earlier Workbench edition. [Current software and guides](https://github.com/hbanks87/signalbarn) · [Upgrade instructions](https://github.com/hbanks87/signalbarn/blob/v13.0.0/docs/UPGRADE.md)
+
 [Get the Windows ZIP](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.1.0/PRAYCG_Workbench_Public_Alpha_12_1_0.zip) · [Installation](installation.md) · [Workflow](workflow.md) · [Changelog](../CHANGELOG.md) · [Test results](validation.md)
 
 The Workbench supports study design, synchronized recording, signal review, analysis and research exchange on Windows. You can explore the application with synthetic data or start from an existing recording.

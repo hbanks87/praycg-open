@@ -1,5 +1,7 @@
 # Protocol Atlas and guided studies
 
+> This page records an earlier Workbench edition. [Current software and guides](https://github.com/hbanks87/signalbarn) · [Upgrade instructions](https://github.com/hbanks87/signalbarn/blob/v13.0.0/docs/UPGRADE.md)
+
 ## First session
 
 1. Open **Protocol Atlas** and choose **Guided tour**. It saves two generated visual P3 studies. One has an injected difference. The flat control must report insufficient support. Open the report, then use **Saved studies** to reopen the other example. **Verify ZIP** checks the private example export without extracting it.

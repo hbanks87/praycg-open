@@ -1,5 +1,7 @@
 # PRAYCG Workbench changelog
 
+> This page records an earlier Workbench edition. [Current software and guides](https://github.com/hbanks87/signalbarn) · [Upgrade instructions](https://github.com/hbanks87/signalbarn/blob/v13.0.0/docs/UPGRADE.md)
+
 ## Public Alpha 12.1.0 | 1 January 2027
 
 [Download the Windows ZIP](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.1.0/PRAYCG_Workbench_Public_Alpha_12_1_0.zip) · [Setup](docs/installation.md) · [Verification](docs/validation.md) · [Credits](../docs/attribution/alpha-12.1.0/README.md)

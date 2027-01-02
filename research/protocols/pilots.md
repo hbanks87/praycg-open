@@ -1,6 +1,6 @@
 # What does a reader carry away?
 
-The two supervised visits below belong to **Study tools → Study visits**. They use a separate investigator kit. A visitor trying the Workbench for the first time can use the [guided tour](../../workbench/docs/benchmarks.md) without those materials.
+The two supervised visits below belong to **Study tools → Study visits**. They use a separate investigator kit. A visitor trying the Workbench for the first time can use the [SignalBarn demo](https://github.com/hbanks87/signalbarn#install-on-windows) without those materials.
 
 ## Correct and Competing Relationship Recognition 1.0
 

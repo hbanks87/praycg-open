@@ -1,4 +1,6 @@
-# PRAYCG neuroscience research
+# The Meaning and Empathy Project
+
+[PRAYCG research overview](../README.md) · [SignalBarn software](https://github.com/hbanks87/signalbarn)
 
 Two people can follow the same story and leave with different ideas about what happened. Even the same viewer can recognize a familiar scene and understand it differently years later. Which relationship did that viewer see, and what happens when the next decision depends on it?
 

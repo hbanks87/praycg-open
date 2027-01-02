@@ -1,5 +1,7 @@
 # Research bibliography and software credits
 
+[Current software credits](https://github.com/hbanks87/signalbarn/blob/v13.0.0/source/Docs/CITATIONS.md) · [Research collection](../../CITATION.cff)
+
 Cite the exact paper version and the original dataset. The [publication index](../publications/README.md) links the current manuscripts and article-specific supplements. The [reproduction guide](../reproducibility/README.md) identifies the scope of earlier companions.
 
 For an edited quotation, include [Reading edition 1.0.0](https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102) and the original study version. [Catalog records](../publications/CATALOG.json) preserve citations and file hashes for both wordings.
@@ -29,7 +31,7 @@ API-A's other source comparisons retain the [Sugino gameplay dataset](https://ze
 The [theory topics](../theory/README.md) record the later reviews by construct. The [11.16.0 attribution guide](../../docs/attribution/README.md) remains the versioned reference for the shipped Workbench's NeuroKit2, EEGLAB, optical and Decoder Gate credits.
 
 
-**[Public Alpha 12.1.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A12.1.0)** · [Software citation](../../CITATION.cff)
+**[Public Alpha 12.1.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A12.1.0)** · [Software citation](../../workbench/CITATION.cff)
 
 Banks, H. (2027). *PRAYCG Workbench, Public edition*, Alpha 12.1.0. [Software and methods](../../docs/attribution/alpha-12.1.0/README.md).
 

@@ -1,5 +1,7 @@
 # Workbench roadmap
 
+> This page records an earlier Workbench edition. [Current software and guides](https://github.com/hbanks87/signalbarn) · [Upgrade instructions](https://github.com/hbanks87/signalbarn/blob/v13.0.0/docs/UPGRADE.md)
+
 These proposals identify useful next tests for the software. For shipped changes, read the [Workbench changelog](CHANGELOG.md). For research hypotheses and study design, see the [research program](../research/README.md).
 
 ## After 12.1.0

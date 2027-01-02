@@ -1,6 +1,8 @@
 # Release history
 
-**[Current Workbench release, Public Alpha 12.1.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A12.1.0)**. Use the named Workbench ZIP and matching checksum. The [installation guide](../../workbench/docs/installation.md) covers manual installation and the signed companion required by Settings → Updates.
+[SignalBarn 13.0.0](https://github.com/hbanks87/signalbarn/releases/tag/v13.0.0) · [Signed Workbench transition 12.1.1](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A12.1.1) · [Upgrade guide](https://github.com/hbanks87/signalbarn/blob/v13.0.0/docs/UPGRADE.md)
+
+**[Archived Workbench release, Public Alpha 12.1.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A12.1.0)**. Use the named Workbench ZIP and matching checksum. The [installation guide](../../workbench/docs/installation.md) covers manual installation and the signed companion required by Settings → Updates.
 
 **[Current research release, Reading edition 1.0.0](https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102)** · [Find a paper](../../research/publications/README.md)
 

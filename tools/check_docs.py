@@ -176,12 +176,15 @@ def audit(root):
             if (p['pdf']['browser_download_url'] not in index or p['tag'] != edition['tag']
                     or not re.fullmatch(r'sha256:[0-9a-f]{64}', p['pdf']['digest'])):
                 errors.append({'type': 'theory_reference', 'source': p['pdf']['name']})
-    cff = (root / 'CITATION.cff').read_text(encoding='utf8')
+    collection = (root / 'CITATION.cff').read_text(encoding='utf8')
+    if catalog['latest_tag'] not in collection or catalog['software_repository'] not in (root / 'README.md').read_text(encoding='utf8'):
+        errors.append({'type': 'research_identity_or_software_link'})
+    cff = (root / catalog['historical_workbench_citation']).read_text(encoding='utf8')
     version = catalog['workbench_tag'].split('_A')[-1]
     if (catalog['workbench_tag'] not in cff or 'version: "' + version + '"' not in cff
             or 'date-released: ' + catalog['released'] not in cff):
         errors.append({'type': 'software_citation'})
-    for name in ('README.md', 'workbench/README.md', 'workbench/docs/installation.md',
+    for name in ('workbench/README.md', 'workbench/docs/installation.md',
                  'workbench/docs/workflow.md', 'workbench/docs/benchmarks.md'):
         body = (root / name).read_text(encoding='utf8')
         if 'Protocol Atlas' not in body or re.search(r'(?i)(open|choose|click) (?:the )?\*{0,2}neuroscience benchmarks', body):

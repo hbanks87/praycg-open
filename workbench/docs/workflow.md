@@ -1,5 +1,7 @@
 # Study workflow
 
+> This page records an earlier Workbench edition. [Current software and guides](https://github.com/hbanks87/signalbarn) · [Upgrade instructions](https://github.com/hbanks87/signalbarn/blob/v13.0.0/docs/UPGRADE.md)
+
 After [installing the Workbench](installation.md), choose an example, a saved recording or a new study. Use the [feature list](features.md) to find a tool. If you already have an XDF, skip the acquisition steps.
 
 ## Start with a guided task

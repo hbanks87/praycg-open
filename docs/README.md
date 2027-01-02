@@ -1,5 +1,9 @@
 # Documentation
 
+[The Meaning and Empathy Project](../README.md) · [SignalBarn software, installation and workflow](https://github.com/hbanks87/signalbarn)
+
+## Historical Workbench documentation
+
 [Public Workbench 12.1.0](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A12.1.0) · [Features](../workbench/docs/features.md) · [Installation](../workbench/docs/installation.md) · [Workflow](../workbench/docs/workflow.md) · [Study record](../workbench/docs/study-record.md)
 
 | Read | Contents |

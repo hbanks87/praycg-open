@@ -1,19 +1,8 @@
-# Contributing to PRAYCG
+# Contributing to The Meaning and Empathy Project
 
-PRAYCG welcomes software contributions, reproducible research, critical review and negative results. The Workbench and the Neuro Research Program have related but distinct contribution routes.
+We welcome corrections, negative results and replication attempts. Link the paper version and identify the table, claim, protocol, code revision or data record involved. Describe the expected and observed result. For an alternative explanation, tell us which observation would distinguish it. Keep identifying material and restricted data out of public issues.
 
-## Workbench contributions
-
-Start with [development orientation](workbench/development/README.md). Useful contributions include:
-
-- Acquisition reliability, stream metadata and timing checks.
-- Clearer setup, recovery and analysis workflows.
-- Tests using synthetic data and explicit failure cases.
-- Reproducible analysis, environment descriptions and bundle verification.
-- Hardware route documentation with precise device and validation boundaries.
-- Accessibility, documentation and attribution corrections.
-
-Identify the exact application version and entry point affected. Repository rearrangement does not change the versioned application ZIP. Do not quietly mix new development source with historical release evidence.
+For software changes, installation and device connectors, see [SignalBarn contributions](https://github.com/hbanks87/signalbarn/blob/main/CONTRIBUTING.md).
 
 ## Research contributions
 

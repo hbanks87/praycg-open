@@ -1,11 +1,19 @@
 cff-version: 1.2.0
-message: "Please cite this release when using the PRAYCG Public Workbench."
-type: software
-title: "PRAYCG Workbench, Public edition"
+title: "The Meaning and Empathy Project (PRAYCG), research reading edition"
+message: "For a specific result, cite its manuscript and source version in research/publications/CATALOG.json. Use this citation for the complete research collection."
 authors:
   - family-names: "Banks"
     given-names: "Hoyt"
-version: "12.1.0"
-date-released: 2027-01-01
+version: "1.0.0"
+date-released: 2027-01-02
+url: "https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102"
 repository-code: "https://github.com/hbanks87/praycg-open"
-url: "https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A12.1.0"
+preferred-citation:
+  type: collection
+  title: "The Meaning and Empathy Project (PRAYCG), research reading edition"
+  authors:
+    - family-names: "Banks"
+      given-names: "Hoyt"
+  year: 2027
+  version: "1.0.0"
+  url: "https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102"

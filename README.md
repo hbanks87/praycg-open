@@ -1,21 +1,35 @@
-# PRAYCG
+# The Meaning and Empathy Project
 
-PRAYCG is a Windows workbench for running neuroscience studies and examining the recordings they produce. Our research asks how the same story can mean different things to different people, and what they carry away from it.
+**How do we tell when we understand someone else and when we are projecting our own experience onto them?**
 
-**[Download Public Alpha 12.1.0 for Windows x64](https://github.com/hbanks87/praycg-open/releases/download/PRAYCG_Workbench_Public_A12.1.0/PRAYCG_Workbench_Public_Alpha_12_1_0.zip)** · [Install or update](workbench/docs/installation.md) · [Release and checksums](https://github.com/hbanks87/praycg-open/releases/tag/PRAYCG_Workbench_Public_A12.1.0)
+This project began with a joke about putting someone in a Faraday cage, showing them *The Notebook* and trying to quantify empathy. The hard part was deciding what to measure. A person can follow every event in a story and still misunderstand why someone acted.
 
-## Try it
+[Read how it started](research/origin.md) · [Try the thought experiment](#which-connection-did-you-see) · [Browse the papers](research/publications/README.md)
 
-Extract the ZIP into a new folder. Open **INSTALL**, choose **Offline study tools only**, then open **START_PRAYCG**. Select **Protocol Atlas → Guided tour**. One simulated recording contains a P3 response. The other is flat. Compare their reports to see how the software handles each.
+## Which connection did you see?
 
-| I want to… | Start here |
+Imagine that someone turns down a ride home. Do they want to be alone, or do they think the driver has somewhere else to be? If the driver later offers to stay, which explanation changes what you expect to happen next?
+
+The [twelve-story pilot](research/protocols/pilots.md) tests whether the relationship a reader favors predicts a later choice, even when the reader favors the competing explanation. It compares that prediction with what we can already infer from comprehension and confidence.
+
+In the [earlier analysis](research/publications/README.md#mred), eight observations accounted for almost all the improvement. The pilot asks whether that pattern holds across more readers and stories. Recognizing a relationship is one part of understanding another person. The question of how to measure empathy remains open.
+
+## Explore the work
+
+| Start with | What you’ll find |
 | --- | --- |
-| Choose an experiment | [Protocol Atlas and guided studies](workbench/docs/benchmarks.md) |
-| Set up equipment | [Recording routes](workbench/docs/hardware-support.md) · [Hardware projects](hardware/README.md) |
-| Analyze an XDF | [Study workflow](workbench/docs/workflow.md) · [Gamma Scalpel](workbench/docs/gamma-scalpel.md) |
-| Find a paper or reproduce a result | [Publications](research/publications/README.md) · [Download papers](https://github.com/hbanks87/praycg-open/releases/download/praycg-research-edition-v1.0.0-20270102/PRAYCG_Research_Reading_Edition_1_0_0.zip) · [Research materials](research/reproducibility/README.md) |
-| Follow the story behind PRAYCG | [Origin](research/origin.md) · [Theory](research/theory/README.md) · [Protocols](research/protocols/README.md) |
+| [Evidence](research/publications/README.md) | Research drafts, competing explanations, negative results and the [materials for checking them](research/reproducibility/README.md). |
+| [Experiments](research/protocols/README.md) | Story interpretation, physically identical endings and the original PR-AYC-G film protocols. |
+| [Methods](research/methods.md) | [Gamma Scalpel](research/studies/gamma-scalpel/README.md), [signal measures](research/measures/README.md), [algorithms](research/algorithms/README.md) and [hardware validation](hardware/README.md). |
+| [Theory](research/theory/README.md) | The central hypotheses, their revisions and the original theory documents. |
+| [PRAYCG DATA](data/README.md) | The public catalog, privacy rules and instructions for verification. |
 
-[Workbench features](workbench/docs/features.md) · [Changelog](workbench/CHANGELOG.md) · [Research program](research/README.md) · [PRAYCG DATA](data/README.md) · [Documentation](docs/README.md)
+**[Download the research reading edition](https://github.com/hbanks87/praycg-open/releases/tag/praycg-research-edition-v1.0.0-20270102)** · [Citation records](research/publications/CATALOG.json) · [Propose a correction or replication](CONTRIBUTING.md)
 
-Developed by Hoyt Banks. [Cite the project](CITATIONS_AND_ATTRIBUTION.md) · [Contribute](CONTRIBUTING.md) · [Privacy](PRIVACY.md) · [License](LICENSE.md) · [Third-party notices](THIRD_PARTY_NOTICES/README.md)
+## Looking for the software?
+
+**[SignalBarn](https://github.com/hbanks87/signalbarn)** is the new home of PRAYCG Workbench. [Get the Windows release](https://github.com/hbanks87/signalbarn/releases/tag/v13.0.0) or [move from an older version](workbench/README.md). The study identifiers and earlier releases remain here so existing papers stay traceable.
+
+PRAYCG is the project's historical name. [Research guide](research/README.md) · [Research roadmap](research/roadmap.md) · [Release history](docs/release-history/README.md) · [Credits](CITATIONS_AND_ATTRIBUTION.md) · [Privacy](PRIVACY.md) · [Licenses](LICENSE.md) · [Upstream notices](THIRD_PARTY_NOTICES/README.md)
+
+Hoyt Banks
